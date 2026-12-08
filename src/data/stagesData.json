@@ -1,0 +1,374 @@
+{
+  "id": "STAGES-GENERAL",
+  "title": "Article 6 — The General Framework",
+  "summary": "Criminal liability attaches to a felony in any of the three stages, but ONLY where the specific offense is legally capable of that stage. Formal crimes and crimes by omission are consummated by a single act.",
+  "nodes": [
+    {
+      "id": "N1",
+      "label": "Have overt acts of execution commenced?",
+      "question": "Are there acts of execution — not mere acts of preparation — that would logically and directly produce the felony?",
+      "noOutcome": {
+        "answer": "NO — acts of preparation only.",
+        "rule": "Acts of preparation are not punishable UNLESS the law expressly penalizes them (e.g., attempted coup d'état, conspiracy to commit treason, proposing to commit rebellion).",
+        "authority": "Art. 6, RPC; U.S. v. Javier; People v. Lamahang."
+      },
+      "yesNodeId": "N2"
+    },
+    {
+      "id": "N2",
+      "label": "Were ALL acts of execution performed?",
+      "question": "Did the offender complete every act necessary to produce the felony?",
+      "noOutcome": {
+        "answer": "NO — two possibilities.",
+        "rule": "(a) If the offender voluntarily desisted (SPONTANEOUS DESISTANCE), there is NO criminal liability for the attempted felony beyond what was already committed. (b) If an EXTERNAL cause or accident prevented completion, the felony is ATTEMPTED.",
+        "authority": "Art. 6, RPC; People v. Ubiña (desistance); Art. 3, RPC."
+      },
+      "yesNodeId": "N3"
+    },
+    {
+      "id": "N3",
+      "label": "Was the felony produced?",
+      "question": "Did the intended result occur?",
+      "yesOutcome": {
+        "answer": "YES — CONSUMMATED.",
+        "rule": "The felony is consummated when all the elements necessary for its execution and accomplishment are present.",
+        "authority": "Art. 6, RPC."
+      },
+      "noOutcome": {
+        "answer": "NO — test for FRUSTRATED.",
+        "rule": "Frustrated requires: (1) the offender performed ALL acts of execution; (2) the felony was NOT produced; (3) the cause of the failure is INDEPENDENT of the offender's will; (4) the victim was in danger of death and the offender believed he had accomplished the crime. If the first act is not consummated and the last is not reached, the crime is only ATTEMPTED.",
+        "authority": "Art. 6; People v. Kalalo; People v. Sy Pio. NOTE: frustrated is NOT possible for formal crimes, nor for theft (Valenzuela v. People), nor for rape (People v. Orita)."
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "rule": "No attempted or frustrated stage for formal crimes.",
+      "explanation": "Formal crimes (e.g., slander, grave threats, illegal exaction, usurpation of official functions) are consummated by the performance of the act itself, regardless of the consequence. Attempt is impossible because the act and the felony coincide.",
+      "examples": [
+        "Grave Threats (Art. 282) — consummated by the threat",
+        "Direct Assault (Art. 148) — consummated by the attack on the person in authority",
+        "Unjust Vexation (Art. 287)"
+      ]
+    },
+    {
+      "id": "R2",
+      "rule": "No frustrated stage for crimes that do not require a material consequence.",
+      "explanation": "Frustrated presupposes a material result that was not produced. Where the crime is consummated by the act, there is no frustrated stage."
+    },
+    {
+      "id": "R3",
+      "rule": "Theft has no frustrated stage.",
+      "explanation": "Theft is consummated the moment the offender has the property in his physical or juridical possession, with intent to gain and without the owner's consent, even if he is immediately caught. Valenzuela v. People, G.R. No. 160188.",
+      "authority": "Valenzuela v. People"
+    },
+    {
+      "id": "R4",
+      "rule": "Rape has no frustrated stage.",
+      "explanation": "Rape is consummated by the slightest penetration of the labia. If penetration is not achieved, the crime is attempted; if the elements of force are complete but no penetration occurred, only attempted rape.",
+      "authority": "People v. Orita"
+    },
+    {
+      "id": "R5",
+      "rule": "Complex crimes and special complex crimes are consummated as a whole.",
+      "explanation": "Under Art. 48, there is no attempted or frustrated compound crime; the offense is consummated when both the constituent felonies are consummated. Special complex crimes likewise have their own stage rules."
+    },
+    {
+      "id": "R6",
+      "rule": "The stages are measured by the OBJECT of the felony, not the result of the means.",
+      "explanation": "The test is whether the intended felony was produced. E.g., in an attempted stabbing that fails, the stage is measured by the intended homicide, not by the physical injury actually produced."
+    }
+  ],
+  "crimeProfiles": [
+    {
+      "crimeId": "RPC-114",
+      "crime": "Treason",
+      "attempted": "Impossible",
+      "frustrated": "Impossible",
+      "consummated": "Any overt act of levying war or of adhering with aid/comfort, once established with two witnesses or confession.",
+      "note": "Formal crime of allegiance. The success of the aid to the enemy is NOT required for consummation.",
+      "source": "Art. 114; People v. Alarcon; People v. Perez"
+    },
+    {
+      "crimeId": "RPC-124",
+      "crime": "Arbitrary Detention",
+      "attempted": "Impossible",
+      "frustrated": "Impossible",
+      "consummated": "By the actual detention without legal grounds.",
+      "note": "A formal crime as to detention; the grievance is the deprivation of liberty itself, which is instantaneous.",
+      "source": "Art. 124; Milo v. Salanga"
+    },
+    {
+      "crimeId": "RPC-125",
+      "crime": "Delay in the Delivery of Detained Persons",
+      "attempted": "Impossible",
+      "frustrated": "Impossible",
+      "consummated": "By the lapse of the statutory period (12/18/36 working hours) without delivery to the proper judicial authority.",
+      "note": "A continuing offense measured by the expiration of the statutory period.",
+      "source": "Art. 125; Soria v. Desierto"
+    },
+    {
+      "crimeId": "RPC-128",
+      "crime": "Violation of Domicile",
+      "attempted": "Possible (attempted entry)",
+      "frustrated": "Impossible",
+      "consummated": "By the actual entry against the owner's will, or by the search without consent, or by the surreptitious entry with refusal to leave.",
+      "note": "Each of the three modes has its own consummation point; an unsuccessful search is thus a distinct problem.",
+      "source": "Art. 128"
+    },
+    {
+      "crimeId": "RPC-148",
+      "crime": "Direct Assault",
+      "attempted": "Possible (attempted direct assault)",
+      "frustrated": "Impossible",
+      "consummated": "By the employment of force or intimidation upon a person in authority or agent in the performance of duties.",
+      "note": "Formal as to the assault. Where the assault produces homicide, the compound crime is Direct Assault with Murder.",
+      "source": "Art. 148; U.S. v. Bataclan"
+    },
+    {
+      "crimeId": "RPC-139",
+      "crime": "Sedition",
+      "attempted": "Possible (attempted sedition)",
+      "frustrated": "Impossible",
+      "consummated": "By the public and tumultuous uprising with force or intimidation for the object described in the article.",
+      "note": "The object need not be achieved; the uprising itself consummates the felony.",
+      "source": "Art. 139"
+    },
+    {
+      "crimeId": "RPC-134",
+      "crime": "Rebellion",
+      "attempted": "Possible (attempted rebellion, but only if the offender also took arms or conspired)",
+      "frustrated": "Impossible",
+      "consummated": "By rising publicly and taking arms against the government with the prescribed object.",
+      "note": "The mere planning or conspiring is punished separately by the article's own conspiracy clause.",
+      "source": "Art. 134"
+    },
+    {
+      "crimeId": "RPC-246",
+      "crime": "Parricide",
+      "attempted": "Possible",
+      "frustrated": "Frustrated is technically possible but the more relevant classification is frustrated/attempted murder/homicide; parricide is consummated by the death.",
+      "consummated": "By the death of the parent, child, or spouse.",
+      "note": "No frustrated parricide is recognized in practice; the offense is consummated by death. A killing that fails is attempted or frustrated (subject to the ruling on the absence of frustrated homicide where the wounds are not mortal)."
+    },
+    {
+      "crimeId": "RPC-248",
+      "crime": "Murder",
+      "attempted": "Possible (attempted murder)",
+      "frustrated": "Possible (frustrated murder) — where all acts of execution were performed and death did not result from an independent cause, and the wounds would have been mortal.",
+      "consummated": "By the death of the victim.",
+      "note": "Frustrated murder/homicide requires a mortal wound. If the wound is not mortal, the crime is only attempted. People v. Sy Pio.",
+      "source": "Art. 248; People v. Sy Pio"
+    },
+    {
+      "crimeId": "RPC-266-A",
+      "crime": "Rape",
+      "attempted": "Possible (attempted rape) — where the offender commences the act of sexual intercourse but penetration is not achieved.",
+      "frustrated": "IMPOSSIBLE — no frustrated rape (People v. Orita).",
+      "consummated": "By the slightest penetration of the labia, or in the sexual assault mode, by the slightest insertion into the orifice.",
+      "note": "The Orita rule removes the frustrated stage entirely for rape.",
+      "source": "Art. 266-A; People v. Orita"
+    },
+    {
+      "crimeId": "RPC-267",
+      "crime": "Kidnapping and Serious Illegal Detention",
+      "attempted": "Possible (attempted kidnapping)",
+      "frustrated": "Impossible in the classic sense; the deprivation of liberty is the result, and once it occurs the crime is consummated.",
+      "consummated": "By the actual deprivation of liberty of the victim.",
+      "note": "The duration of detention for Art. 267 is not a stage element but the qualifying element that distinguishes serious from slight illegal detention.",
+      "source": "Art. 267"
+    },
+    {
+      "crimeId": "RPC-269",
+      "crime": "Unlawful Arrest",
+      "attempted": "Impossible",
+      "frustrated": "Impossible",
+      "consummated": "By the arrest without reasonable ground for the purpose of delivering the person to the proper authorities.",
+      "note": "The arrest itself consummates; it is a formal crime.",
+      "source": "Art. 269"
+    },
+    {
+      "crimeId": "RPC-282",
+      "crime": "Grave Threats",
+      "attempted": "Impossible",
+      "frustrated": "Impossible",
+      "consummated": "By the making of the threat (with or without condition), regardless of whether the condition is attained.",
+      "note": "The article expressly penalizes the threat whether the condition is achieved or not. A formal crime.",
+      "source": "Art. 282"
+    },
+    {
+      "crimeId": "RPC-286",
+      "crime": "Grave Coercions",
+      "attempted": "Impossible",
+      "frustrated": "Impossible",
+      "consummated": "By the violence, threat, or intimidation that prevents or compels the act.",
+      "note": "The compulsion itself is the consummation; a formal crime.",
+      "source": "Art. 286"
+    },
+    {
+      "crimeId": "RPC-293",
+      "crime": "Robbery",
+      "attempted": "Possible (attempted robbery)",
+      "frustrated": "Possible (frustrated robbery) — where the offender performed all acts of execution but the property was not taken, due to an independent cause.",
+      "consummated": "By the taking of the property with the use of violence/intimidation or force upon things.",
+      "note": "Robbery requires the taking of property. Unlike theft, the taking must be completed with the violent means.",
+      "source": "Arts. 293–299"
+    },
+    {
+      "crimeId": "RPC-308",
+      "crime": "Theft",
+      "attempted": "Possible (attempted theft) — where the offender begins the taking but does not obtain possession.",
+      "frustrated": "IMPOSSIBLE — no frustrated theft (Valenzuela v. People).",
+      "consummated": "By the taking with intent to gain and without the owner's consent, even if the offender is immediately caught.",
+      "note": "The Valenzuela rule is a fixture of Bar questions and the KPB reviewer.",
+      "source": "Art. 308; Valenzuela v. People"
+    },
+    {
+      "crimeId": "RPC-294",
+      "crime": "Robbery with Homicide",
+      "attempted": "Impossible as a special complex crime; it is consummated when both the robbery and the homicide are accomplished.",
+      "frustrated": "Impossible",
+      "consummated": "By the robbery and the homicide on the occasion.",
+      "note": "Theft/Robbery with homicide is not divisible into stages. If the robbery is frustrated but a killing occurs, the offender may be liable for frustrated robbery and a separate homicide.",
+      "source": "Art. 294; People v. De Leon"
+    },
+    {
+      "crimeId": "RPC-315",
+      "crime": "Estafa",
+      "attempted": "Possible (attempted estafa) — where the deceit is executed but the damage is not produced.",
+      "frustrated": "Possible (frustrated estafa) — where all acts are performed but the damage is not produced.",
+      "consummated": "By the defraudation causing damage.",
+      "note": "Damage is an essential element; without it the crime is only attempted or frustrated, depending on the completion of the acts.",
+      "source": "Art. 315"
+    },
+    {
+      "crimeId": "RPC-365",
+      "crime": "Quasi-offenses (Imprudence and Negligence)",
+      "attempted": "Impossible — there is no attempted or frustrated quasi-offense.",
+      "frustrated": "Impossible",
+      "consummated": "By the material damage or injury resulting from the negligent act.",
+      "note": "The Ivler rule: a quasi-offense is a single indivisible offense with its own penalty structure and cannot be split across informations.",
+      "source": "Art. 365; Ivler v. Modesto-San Pedro"
+    },
+    {
+      "crimeId": "RPC-336",
+      "crime": "Acts of Lasciviousness",
+      "attempted": "Attempted acts of lasciviousness is generally not recognized separately; the lewd act is itself the consummation.",
+      "frustrated": "Impossible",
+      "consummated": "By the lewd act with lewd design under an Article 266-A(1) circumstance.",
+      "note": "The offense is consummated by the lewd act, not by any further consequence.",
+      "source": "Art. 336"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "STG-EX-1",
+      "crime": "Homicide/Murder",
+      "variableTested": "Completion of acts of execution",
+      "scenarios": [
+        {
+          "label": "A",
+          "facts": "A aims a gun at B and pulls the trigger, but the gun jams. He is arrested immediately.",
+          "stage": "Attempted Homicide/Murder",
+          "why": "Not all acts of execution were performed — the firearm did not discharge — and an external cause prevented completion. Attempt requires that not all acts of execution be performed, or that some external cause prevent the felony."
+        },
+        {
+          "label": "B",
+          "facts": "A fires five shots at B, hits him in the chest, and leaves him for dead. B is rushed to hospital and survives because of emergency surgery.",
+          "stage": "Frustrated Homicide/Murder",
+          "why": "All acts of execution were performed, the death was not produced, and the failure was due to a cause independent of the offender's will (medical intervention). The wound must be shown to have been mortal — otherwise the crime is only attempted."
+        },
+        {
+          "label": "C",
+          "facts": "Same as B, but B dies two days later.",
+          "stage": "Consummated Homicide/Murder",
+          "why": "The death of the victim consummates the crime. The death must be the direct and proximate result of the offender's acts."
+        }
+      ]
+    },
+    {
+      "id": "STG-EX-2",
+      "crime": "Theft",
+      "variableTested": "Whether the stage of frustrated exists",
+      "scenarios": [
+        {
+          "label": "A",
+          "facts": "A reaches into B's pocket, takes the wallet, and is arrested immediately after.",
+          "stage": "Consummated Theft",
+          "why": "Theft is consummated the moment the offender obtains possession of the property with intent to gain. Valenzuela v. People: there is no frustrated theft."
+        },
+        {
+          "label": "B",
+          "facts": "A reaches into B's pocket but B feels the hand and catches it before the wallet is removed.",
+          "stage": "Attempted Theft",
+          "why": "The offender did not obtain possession of the property. Attempted theft is proper because some but not all acts of execution were performed."
+        }
+      ]
+    },
+    {
+      "id": "STG-EX-3",
+      "crime": "Rape",
+      "variableTested": "Legal possibility of the frustrated stage",
+      "scenarios": [
+        {
+          "label": "A",
+          "facts": "A pins B down, removes her clothing, and positions himself but penetration does not occur because B successfully knees him and escapes.",
+          "stage": "Attempted Rape",
+          "why": "No penetration occurred. Since frustrated rape does not exist (Orita), the proper classification is attempted rape."
+        },
+        {
+          "label": "B",
+          "facts": "A pins B down and achieves the slightest penetration of the labia before B escapes.",
+          "stage": "Consummated Rape",
+          "why": "The slightest penetration consummates rape; full penetration or ejaculation is not required."
+        }
+      ]
+    },
+    {
+      "id": "STG-EX-4",
+      "crime": "Grave Threats",
+      "variableTested": "Whether attempted/frustrated stages apply to formal crimes",
+      "scenarios": [
+        {
+          "label": "A",
+          "facts": "A sends a text message to B: 'I will kill you tomorrow.' B does not believe it and nothing happens.",
+          "stage": "Consummated Grave Threats",
+          "why": "Grave Threats is a formal crime; it is consummated by the making of the threat, whether or not the condition is attained or believed. There is no attempted or frustrated grave threats."
+        }
+      ]
+    },
+    {
+      "id": "STG-EX-5",
+      "crime": "Quasi-offense",
+      "variableTested": "Whether a quasi-offense has stages",
+      "scenarios": [
+        {
+          "label": "A",
+          "facts": "A drives recklessly and hits B, causing serious physical injuries.",
+          "stage": "Consummated Reckless Imprudence Resulting in Serious Physical Injuries",
+          "why": "A quasi-offense is consummated by the resulting material damage. There is no attempted or frustrated quasi-offense because there is no criminal intent."
+        }
+      ]
+    },
+    {
+      "id": "STG-EX-6",
+      "crime": "Estafa",
+      "variableTested": "Whether the damage occurred",
+      "scenarios": [
+        {
+          "label": "A",
+          "facts": "A falsely pretends to be a licensed broker and induces B to hand over P100,000 for an investment, but B discovers the fraud before paying.",
+          "stage": "Attempted Estafa",
+          "why": "No damage was produced. Estafa requires damage as an element; without it, the offense is only attempted."
+        },
+        {
+          "label": "B",
+          "facts": "Same facts, but B pays the P100,000 before discovering the fraud.",
+          "stage": "Consummated Estafa",
+          "why": "Damage was produced. All elements of estafa are present."
+        }
+      ]
+    }
+  ]
+}

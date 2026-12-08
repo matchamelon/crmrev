@@ -1,0 +1,523 @@
+[
+  {
+    "id": "PQ-035",
+    "level": 3,
+    "module": "Module 6 — National Security & Public Order (Arts. 114, 134, 134-A, 139)",
+    "topic": "Treason (Art. 114) — elements and the two-witness rule",
+    "question": "A senator claimed that Filipino executives of a Chinese-affiliated corporation could be prosecuted for treason for facilitating Chinese activities in the West Philippine Sea. During the period invoked, the Philippines was not at war with China. Is the senator correct?",
+    "choices": [
+      "A. Yes, because the executives gave aid and comfort to a foreign power.",
+      "B. No. Treason requires that the Philippines be AT WAR with the foreign power, that the offender owe allegiance, and either two witnesses to the same overt act or a confession in open court.",
+      "C. Yes, because levying war does not require a state of war.",
+      "D. No, but they may be liable for Treason by adhering to the enemy without war."
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — No. Treason requires a state of war in which the Philippines is involved; absent war, the crime cannot be committed.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 114, RPC, as amended: \"Any person who, owing allegiance to (the United States or) the Government of the Philippine Islands, not being a foreigner, levies war against them or adheres to their enemies, giving them aid or comfort within the Philippine Islands or elsewhere, shall be punished by reclusion temporal to death and shall pay a fine not to exceed P4,000,000. No person shall be convicted of treason unless on the testimony of two witnesses at least to the same overt act or on confession of the accused in open court.\" Article 114, par. 2 extends liability to an alien residing in the Philippines.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Mode 1 (levying war) — (1) the offender is a Filipino citizen or a resident alien owing allegiance; (2) there is a war in which the Philippines is involved; (3) the offender levies war against the Government, i.e., actual assembling of men for a treasonable purpose. Mode 2 (adherence with aid or comfort) — (1) allegiance; (2) a state of war; (3) adherence to the enemy; (4) giving aid or comfort. In both modes, conviction requires two witnesses to the same overt act or a confession in open court.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 2 fails in both modes. There was no war between the Philippines and China during the period invoked. Absent war, there is no treason regardless of how damaging the conduct is. The senator's claim is therefore legally wrong; other offenses (e.g., under RA 11479 or RA 10168 where the elements are met) would be a different question.",
+      "conclusion": "5. SHORT CONCLUSION: No treason is committed because the Philippines was not at war with the foreign power involved.",
+      "memoryAid": "6. MEMORY AID: \"No war, no treason.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Yes, because the executives gave aid and comfort to a foreign power.",
+        "why": "Aid and comfort to an enemy presupposes an ENEMY — a foreign power at war with the Philippines. Without war, there is no enemy in the Article 114 sense."
+      },
+      {
+        "choice": "C. Yes, because levying war does not require a state of war.",
+        "why": "Both modes of Article 114 require that there be a war in which the Philippines is involved; this is settled and expressly reflected in the statutory text."
+      },
+      {
+        "choice": "D. No, but they may be liable for Treason by adhering to the enemy without war.",
+        "why": "There is no such offense. Adherence under Article 114 is inseparable from an existing state of war."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the Philippines were at war with the foreign country, and two witnesses testified to the same overt act of giving ammunition to enemy troops.",
+      "answer": "Yes — the crime would change: Treason under Article 114 would lie.",
+      "why": "The one changed fact supplies the missing element of a state of war, and the two-witness rule is satisfied by testimony to the same overt act."
+    },
+    "tags": [
+      "Art. 114",
+      "Treason",
+      "Two-witness rule",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2025F Q27 (Senator Tolentino / Infinity executives)",
+    "relatedCrimeIds": [
+      "RPC-114"
+    ]
+  },
+  {
+    "id": "PQ-036",
+    "level": 4,
+    "module": "Module 6 — National Security & Public Order (Arts. 114, 134, 134-A, 139)",
+    "topic": "Coup d'état (Art. 134-A) vs. Sedition (Art. 139) vs. Direct Assault/Murder",
+    "question": "A Scout Ranger, recipient of a medal of valor, was slapped by a policeman in the presence of their townmates. Humiliated, he went home, donned his uniform, took his M-16 rifle, and strafed the police station, killing the policeman and two companions who were on duty. What crime did he commit?",
+    "choices": [
+      "A. Sedition for inflicting an act of hate or revenge upon the person of a public officer",
+      "B. Sedition by inflicting an act of hate or revenge against a private person",
+      "C. Direct Assault (with Murder)",
+      "D. Murder only"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "answer": "1. ANSWER: C — Direct Assault, compounded with Murder under Article 48 (Direct Assault with Murder); and where the facts support murder as to the two companions, the complex crime accounts for all the killings. Not sedition, because he acted alone and from personal motive.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Sedition (Art. 139) requires a PUBLIC AND TUMULTUOUS UPRISING by force or intimidation, with at least four persons, for any of the objects enumerated in Article 139 — including inflicting an act of hate or revenge upon the person or property of any public officer or employee. Coup d'état (Art. 134-A) requires a swift attack by persons belonging to the military or police or holding public office, to seize or diminish state power. Direct Assault (Art. 148) requires force or intimidation upon a person in authority or his agent in the performance of duties, without public uprising.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Sedition — (1) at least four persons rise publicly and tumultuously; (2) by force or intimidation; (3) for any of the objects in Article 139. Coup d'état — (1) the offender is a member of the military or police or a public officer; (2) a swift attack accompanied by violence, intimidation, strategy or stealth; (3) against the authorities, military camps/installations/utilities; (4) to seize or diminish state power. Direct Assault — (1) force or intimidation; (2) on a person in authority or agent; (3) in the performance of duties or on the occasion thereof; (4) the offender knows the victim's identity; (5) without public uprising.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: There is no public uprising (element 1 of sedition fails) and the offender acted alone, from a private motive of personal humiliation. Coup d'état fails because the purpose was vengeance, not seizing or diminishing state power. The victim is a person in authority/police officer acting in the performance of duties; the attack was directed at him; there was no public uprising. Hence Direct Assault, with the resulting deaths compounded under Article 48 as Direct Assault with Murder.",
+      "conclusion": "5. SHORT CONCLUSION: The Scout Ranger committed Direct Assault with Murder, not Sedition.",
+      "memoryAid": "6. MEMORY AID: \"Alone + personal grudge = no sedition, no coup; it's 148 with 248.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Sedition for inflicting an act of hate or revenge upon the person of a public officer",
+        "why": "Sedition requires a public and tumultuous uprising by at least four persons. One man acting alone cannot commit sedition."
+      },
+      {
+        "choice": "B. Sedition by inflicting an act of hate or revenge against a private person",
+        "why": "The victim was a police officer on duty, and sedition requires the public uprising that is entirely absent."
+      },
+      {
+        "choice": "D. Murder only",
+        "why": "Murder alone ignores the specific element of attacking a person in authority in the performance of duties — the Direct Assault component that must be compounded."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the Scout Ranger and 20 other soldiers seized the provincial police headquarters and broadcast demands for the President to resign.",
+      "answer": "The crime would become Coup d'état under Article 134-A.",
+      "why": "The changed facts supply a military offender, a swift attack on a police installation, and the purpose of diminishing state power."
+    },
+    "tags": [
+      "Art. 134-A",
+      "Art. 139",
+      "Art. 148",
+      "Level 4"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2018F MCQ #18 (Scout Ranger)",
+    "relatedCrimeIds": [
+      "RPC-134-A",
+      "RPC-139",
+      "RPC-148",
+      "RPC-248"
+    ]
+  },
+  {
+    "id": "PQ-037",
+    "level": 4,
+    "module": "Module 6 — National Security & Public Order (Arts. 114, 134, 134-A, 139)",
+    "topic": "Sedition (Art. 139) and its non-absorption of Murder",
+    "question": "Ten members of an armed group, protesting the outcome of an autonomy plebiscite, simultaneously bombed a cathedral, killing 20 people and injuring 102. They acted publicly and tumultuously to prevent the execution of the plebiscite law, without any intention of overthrowing the entire national government. What crimes were committed?",
+    "choices": [
+      "A. Rebellion only, absorbing the killings",
+      "B. Sedition only, absorbing the killings",
+      "C. Sedition plus separate counts of Murder",
+      "D. Coup d'état only"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "answer": "1. ANSWER: C — Sedition under Article 139, PLUS separate counts of Murder for the killings.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 139 penalizes a public and tumultuous uprising, by force or intimidation, for any of the objects stated in the article — including preventing the promulgation or execution of any law or the holding of any popular election. The doctrine in People v. Hernandez and Enrile v. Salazar treats common crimes as ABSORBED by rebellion and treason when committed in furtherance of those political crimes. People v. Cabrera holds that the absorption doctrine DOES NOT extend to sedition — the killing of a person during a seditious uprising is a separate offense.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Sedition — (1) at least four persons rise publicly and tumultuously; (2) by force or intimidation; (3) for any of the objects enumerated in Article 139, e.g., preventing the promulgation or execution of a law or the holding of a popular election. Murder — (1) a person is killed; (2) the offender caused the death; (3) a qualifying circumstance in Article 248 attended; (4) not parricide or infanticide.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1 and 2 of sedition are satisfied — ten armed persons rose publicly and tumultuously with bombs. Element 3 is satisfied — the object was to prevent the execution of the plebiscite law. The insurgents did not seek to overthrow the entire government, which is why it is sedition and not rebellion. Because the absorption doctrine does not extend to sedition, the 20 killings remain separate counts of Murder. The decisive fact is the object of the uprising — limited political goals, not the removal of the government.",
+      "conclusion": "5. SHORT CONCLUSION: Sedition plus separate counts of Murder; the killings are not absorbed.",
+      "memoryAid": "6. MEMORY AID: \"Rebellion absorbs murder; sedition does NOT (Cabrera).\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Rebellion only, absorbing the killings",
+        "why": "Rebellion requires rising publicly and taking arms to remove the offender from allegiance to the government or deprive the President or Congress of their powers. The object here was the plebiscite, and no absorption could occur anyway because the crime is sedition, not rebellion."
+      },
+      {
+        "choice": "B. Sedition only, absorbing the killings",
+        "why": "Cabrera is directly to the contrary: sedition does not absorb murder."
+      },
+      {
+        "choice": "D. Coup d'état only",
+        "why": "Coup d'état requires a swift attack by military or police, accompanied by strategy or stealth, against the authorities and facilities, to seize or diminish state power. No military offenders and no seizure of state power appear here."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the same group's declared objective was to overthrow the government and install a revolutionary council.",
+      "answer": "The crime would become Rebellion under Article 134, and the killings would be ABSORBED (Hernandez doctrine).",
+      "why": "The one changed fact — the political objective — moves the crime from sedition to rebellion and therefore re-activates absorption."
+    },
+    "tags": [
+      "Art. 139",
+      "Art. 134",
+      "Absorption",
+      "Cabrera",
+      "Level 4"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2019F Q2 (Jolo Cathedral bombing)",
+    "relatedCrimeIds": [
+      "RPC-139",
+      "RPC-134",
+      "RPC-248"
+    ]
+  },
+  {
+    "id": "PQ-038",
+    "level": 2,
+    "module": "Module 7 — Custody, Escape & Quasi-Offenses (Arts. 156, 157, 224, 365)",
+    "topic": "Delivering Prisoners from Jail (Art. 156) vs. Evasion of Service of Sentence (Art. 157) vs. Infidelity in Custody (Art. 224)",
+    "question": "Jun No, a drug suspect in PDEA custody awaiting trial, escaped from the hospital where he was confined for an appendectomy. He was guarded by one PDEA operative and one PNP-DEG operative; at the moment of escape one was sleeping and the other was having breakfast. Jun No's Filipina companion had given him P3,000 before the escape. What are the respective liabilities?",
+    "choices": [
+      "A. Jun No, Evasion of Service of Sentence; companion, no liability; guards, no liability",
+      "B. Jun No, no liability for evasion because he was a detention prisoner; companion, Delivering Prisoners from Jail under Article 156; guards, Evasion through Negligence under Article 224",
+      "C. Jun No, Slight Illegal Detention; companion, Estafa; guards, no liability",
+      "D. Jun No, no liability; companion, no liability; guards, Evasion through Negligence under Article 224"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Jun No incurs no liability under Article 157 because he was a detention prisoner, not a convict by final judgment; the companion is liable under Article 156; the two guards are liable under Article 224.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 157 (Evasion of Service of Sentence) requires that the offender be a CONVICTED prisoner serving a sentence by final judgment who escapes during the term of imprisonment. Article 156 (Delivering Prisoners from Jail) penalizes any person who shall remove from any jail, or other place of confinement, or help to escape, any person confined therein — and it covers BOTH detention prisoners and convicts, and the crime is consummated even if the escape fails. Article 224 (Evasion through Negligence) penalizes the public officer charged with the custody of a prisoner who, through negligence, permits the escape. A hospital room under guard is treated as an extension of the place of confinement.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 157 — (1) the offender is a convict by final judgment; (2) he is serving a sentence involving deprivation of liberty (including destierro); (3) he evades the service of his sentence by escaping during the term. Art. 156 — (1) the offender is a private person or outsider; (2) he removes or helps a prisoner escape from jail or another place of confinement; (3) the prisoner is confined by reason of a crime. Art. 224 — (1) the offender is a public officer; (2) he is charged with the custody of a prisoner; (3) he permits the prisoner to escape through negligence.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Jun No was never convicted by final judgment; he was a detention prisoner, so element 1 of Article 157 fails and he commits no evasion. The companion gave him P3,000 which facilitated the escape from a guarded hospital place of confinement — that is Article 156; her liability does not depend on Jun No's own liability. The two guards were charged with custody and their sleeping and having breakfast beyond the prisoners' reach is exactly the negligence contemplated in Article 224.",
+      "conclusion": "5. SHORT CONCLUSION: Jun No — no liability under Article 157; companion — Article 156; guards — Article 224.",
+      "memoryAid": "6. MEMORY AID: \"Detention prisoner: no 157 for him, but 156 for the helper and 224 for the guards.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Jun No, Evasion of Service of Sentence; companion, no liability; guards, no liability",
+        "why": "Jun No was not a convict by final judgment, and Article 157 does not reach detention prisoners; conversely, the companion and the guards do incur liability."
+      },
+      {
+        "choice": "C. Jun No, Slight Illegal Detention; companion, Estafa; guards, no liability",
+        "why": "Jun No did not detain anyone — he was the one detained. The companion's act was facilitating a jail escape, not a defraudation."
+      },
+      {
+        "choice": "D. Jun No, no liability; companion, no liability; guards, Evasion through Negligence under Article 224",
+        "why": "This correctly exonerates Jun No and correctly charges the guards but wrongly exonerates the companion, who actively facilitated the escape from a place of confinement."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Jun No had already been convicted by final judgment and was serving his sentence when he walked out of the hospital.",
+      "answer": "Yes — Jun No would then be liable under Article 157 in addition to the companion's Article 156 and the guards' Article 224.",
+      "why": "The one changed fact supplies the final judgment that Article 157 requires."
+    },
+    "tags": [
+      "Art. 156",
+      "Art. 157",
+      "Art. 224",
+      "Level 2"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2017F Essay Q1 (Jun No hospital escape)",
+    "relatedCrimeIds": [
+      "RPC-156",
+      "RPC-157",
+      "RPC-224"
+    ]
+  },
+  {
+    "id": "PQ-039",
+    "level": 2,
+    "module": "Module 7 — Custody, Escape & Quasi-Offenses (Arts. 156, 157, 224, 365)",
+    "topic": "Escapee's liability (Art. 157) and use of a fictitious name (Art. 178)",
+    "question": "A man who escaped from prison 29 years ago was arrested by the NBI. In all those years he had been using a different name and had never been arrested again. What crimes may be charged against him?",
+    "choices": [
+      "A. Evasion of Service of Sentence only",
+      "B. Evasion of Service of Sentence under Article 157 and Using a Fictitious Name / Concealing True Name under Article 178",
+      "C. No crime, because the prescription of the penalty has already set in",
+      "D. Evasion of Service of Sentence and Prescription of the crime of escape"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Evasion of Service of Sentence under Article 157 and Concealing True Name / Using a Fictitious Name under Article 178 (subject to proof of the specific acts), with the question of the escapee's actual liability governed by whether he was a convict by final judgment and whether he served the sentence.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 157 penalizes the convict by final judgment who escapes during the term of his sentence. Article 178 penalizes the person who publicly conceals his true name and uses another name — the offense of concealment of true name assumes that the use of the fictitious name is intended to conceal the identity for a criminal purpose.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 157 — (1) the offender is a convict by final judgment; (2) serving a sentence involving deprivation of liberty; (3) he evades the service of the sentence during its term. Art. 178 — (1) the offender conceals his true name; (2) he uses a fictitious name; (3) the use is not merely incidental but designed to conceal his identity.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The facts state that the man escaped from prison; if the escape was made while serving a sentence by final judgment, Article 157 is complete from the moment of escape. His subsequent use of another name over decades is the separate concealment offense under Article 178. Note that a lapse of 29 years raises a distinct question of prescription of the penalty, which must be resolved on the actual judgment and penalty — that issue should not be assumed either way.",
+      "conclusion": "5. SHORT CONCLUSION: Article 157 and Article 178 may be charged, subject to the prescriptive issue being resolved on the record.",
+      "memoryAid": "6. MEMORY AID: \"Escape = 157; assume another name = 178.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Evasion of Service of Sentence only",
+        "why": "This omits the thirty years of using a fictitious name, which is the separate wrong under Article 178."
+      },
+      {
+        "choice": "C. No crime, because the prescription of the penalty has already set in",
+        "why": "Prescription of the penalty is not automatic or assumed; it depends on the nature and duration of the penalty imposed and requires proof, not speculation."
+      },
+      {
+        "choice": "D. Evasion of Service of Sentence and Prescription of the crime of escape",
+        "why": "Prescription is a defense, not a crime; it cannot be charged alongside the offense."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the man had escaped while merely a detention prisoner awaiting trial.",
+      "answer": "Article 157 would not apply at all, and he could be liable only for the concrete acts shown (e.g., Article 178 if the fictitious name was used to commit a crime).",
+      "why": "The change removes the element of final judgment required by Article 157."
+    },
+    "tags": [
+      "Art. 157",
+      "Art. 178",
+      "Level 2"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2016F Q2 (escape 29 years ago)",
+    "relatedCrimeIds": [
+      "RPC-157",
+      "RPC-178"
+    ]
+  },
+  {
+    "id": "PQ-040",
+    "level": 3,
+    "module": "Module 7 — Custody, Escape & Quasi-Offenses (Arts. 156, 157, 224, 365)",
+    "topic": "Reckless imprudence resulting in physical injuries (Art. 365) and abandonment of one's own victim",
+    "question": "Juan drove the wrong way into a one-way street. Pedro, crossing from the side where he did not expect vehicles, was run over and suffered serious physical injuries. Instead of helping him, Juan made a U-turn and sped away. What is Juan's liability?",
+    "choices": [
+      "A. Reckless Imprudence Resulting in Serious Physical Injuries only",
+      "B. Simple Imprudence Resulting in Serious Physical Injuries",
+      "C. Abandonment of Person in Danger and Abandonment of One's Victim only",
+      "D. Reckless Imprudence Resulting in Serious Physical Injuries, with the failure to help his own victim raising the penalty one degree higher under the last paragraph of Article 365"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "answer": "1. ANSWER: D — Reckless Imprudence Resulting in Serious Physical Injuries under Article 365, with the penalty raised one degree higher because Juan failed to render help to his own victim.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 365 penalizes reckless imprudence — a voluntary act or omission without malice, with inexcusable lack of precaution, producing material damage — and provides that the offender who fails to lend on-the-spot help to the injured victim shall be punished with a penalty one degree higher. Article 275(2) (Abandonment of One's Own Victim) penalizes the same failure as a distinct offense; jurisprudence treats the last paragraph of Article 365 as the specific and controlling rule where the quasi-offense is itself established. Crucially, a felony committed by dolo cannot be complexed under Article 48 with a culpable quasi-offense — hence there can be no 'complex crime' of reckless imprudence and abandonment.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Reckless imprudence — (1) the offender does or fails to do an act; (2) there is inexcusable lack of precaution, taking into account his employment, degree of intelligence, physical condition, and other circumstances; (3) the act is voluntary but without malice; (4) material damage results. The qualifying last paragraph — (5) the offender fails to lend on-the-spot help to the injured party.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Driving the wrong way down a one-way street, when the shortest route was chosen deliberately and the risk was manifest, is an inexcusable lack of precaution — reckless, not simple imprudence. Serious physical injuries resulted. Juan's flight, leaving his victim bleeding, is the exact failure described in the last paragraph of Article 365. The decisive fact is the combination of an inexcusable precaution failure and the abandonment of his own victim. There can be no Article 48 complexing of a quasi-offense with a dolo offense.",
+      "conclusion": "5. SHORT CONCLUSION: Juan is liable for Reckless Imprudence Resulting in Serious Physical Injuries with the penalty one degree higher for failing to help his victim.",
+      "memoryAid": "6. MEMORY AID: \"Hit, run, and leave your own victim = 365 plus one degree.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Reckless Imprudence Resulting in Serious Physical Injuries only",
+        "why": "This omits the last paragraph of Article 365, which raises the penalty one degree higher for failing to help the victim."
+      },
+      {
+        "choice": "B. Simple Imprudence Resulting in Serious Physical Injuries",
+        "why": "Simple imprudence involves a situation where the danger is not immediate and the precaution is a matter of skill or good judgment. Driving into a one-way street against oncoming traffic is manifest danger — reckless."
+      },
+      {
+        "choice": "C. Abandonment of Person in Danger and Abandonment of One's Victim only",
+        "why": "This ignores the serious physical injuries caused by the imprudent driving, which is the primary offense; and no Article 48 complexing is possible because a culpable quasi-offense cannot be complexed with a dolo felony — the correct treatment is the penalty escalation in Article 365."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Juan stopped, helped Pedro into his car, and drove him to the nearest hospital before surrendering.",
+      "answer": "Yes — the crime changes: only Reckless Imprudence Resulting in Serious Physical Injuries under Article 365, in its ordinary penalty.",
+      "why": "The one changed fact removes the failure to lend help, and therefore removes the one-degree-higher escalation."
+    },
+    "tags": [
+      "Art. 365",
+      "Art. 275",
+      "Art. 48",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2018F MCQ #26 (Juan / one-way street)",
+    "relatedCrimeIds": [
+      "RPC-365",
+      "RPC-275"
+    ]
+  },
+  {
+    "id": "PQ-041",
+    "level": 4,
+    "module": "Module 7 — Custody, Escape & Quasi-Offenses (Arts. 156, 157, 224, 365)",
+    "topic": "Reckless imprudence resulting in homicide vs. simple imprudence",
+    "question": "At a beach resort, a group of guests collapsed after breathing fumes from a generator placed near their sleeping quarters. The resort's event organizers had positioned the generator without checking ventilation. Five people, including a foreign national, died. Which is the correct classification?",
+    "choices": [
+      "A. Reckless Imprudence Resulting in Homicide under Article 365",
+      "B. Simple Imprudence Resulting in Homicide under Article 365",
+      "C. Murder under Article 248",
+      "D. No crime, because there was no intent to kill"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "answer": "1. ANSWER: A — Reckless Imprudence Resulting in Homicide under Article 365 (subject to the factual findings on the degree of negligence).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 365 distinguishes reckless imprudence — voluntary act or omission without malice, with INEXCUSABLE lack of precaution where the danger is manifest and immediate — from simple imprudence, where the damage impending is not immediate nor the danger clearly manifest, and the precaution omitted is one that a reasonably prudent person exercising ordinary care would have taken. Both may result in homicide.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the offender did or failed to do an act; (2) the act was voluntary but without malice; (3) there was lack of precaution (inexcusable for reckless, ordinary-care standard for simple); (4) material damage — here, death — resulted.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Placing a generator near sleeping quarters without ventilation creates a MANIFEST and IMMEDIATE danger — carbon monoxide poisoning in an enclosed or semi-enclosed space is a known hazard. Choosing to do so anyway is the inexcusable lack of precaution that makes the negligence reckless. Five deaths resulted. The uploaded model answer classifies the event organizers' negligence under simple imprudence; this deck flags the classification as fact-dependent: where the danger was manifest and the precaution obvious, the correct characterization is reckless imprudence. Either way, the offense is a quasi-offense under Article 365, not a dolo felony.",
+      "conclusion": "5. SHORT CONCLUSION: The offense is a quasi-offense resulting in homicide under Article 365, correctly characterized as reckless rather than simple imprudence where the danger was manifest.",
+      "memoryAid": "6. MEMORY AID: \"Manifest, immediate danger ignored = reckless; foreseeable-but-remote = simple.\""
+    },
+    "distractors": [
+      {
+        "choice": "B. Simple Imprudence Resulting in Homicide under Article 365",
+        "why": "Simple imprudence presupposes the damage is not immediate and the danger is not clearly manifest. A generator ventilating into sleeping quarters is a manifest hazard, which is the reckless standard."
+      },
+      {
+        "choice": "C. Murder under Article 248",
+        "why": "Murder requires a willful killing with a qualifying circumstance. There is no intent to kill here."
+      },
+      {
+        "choice": "D. No crime, because there was no intent to kill",
+        "why": "Article 365 penalizes culpable felonies even absent intent to kill, provided the negligence is inexcusable or fails the ordinary care standard."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the generator was properly placed but a guest secretly moved it next to the quarters, and the organizers could not have known.",
+      "answer": "The criminal negligence of the organizers would likely fail, and liability would shift to the guest if his act was negligent.",
+      "why": "The one changed fact removes the foreseeability on which criminal negligence rests."
+    },
+    "tags": [
+      "Art. 365",
+      "Level 4"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2016F Q8 (generator deaths)",
+    "relatedCrimeIds": [
+      "RPC-365"
+    ]
+  },
+  {
+    "id": "PQ-042",
+    "level": 3,
+    "module": "Module 7 — Custody, Escape & Quasi-Offenses (Arts. 156, 157, 224, 365)",
+    "topic": "Reckless imprudence resulting in homicide — parent's failure and alternative liability",
+    "question": "Ignacio, one year and six months old, was left alone in his bedroom while his mother Elisa went downstairs to cook. The child climbed a window screen that gave way, fell, and died. What is Elisa's liability?",
+    "choices": [
+      "A. No liability; the child's own act was the proximate cause",
+      "B. Parricide under Article 246",
+      "C. Reckless Imprudence Resulting in Homicide under Article 365 (or, under the uploaded model answer, reckless imprudence resulting in physical injuries depending on the outcome)",
+      "D. Murder under Article 248"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "answer": "1. ANSWER: C — Reckless Imprudence Resulting in Homicide under Article 365 (the model answer in the upload labels the offense as reckless imprudence resulting in physical injuries; the controlling classification follows the actual result — here, death).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 365 penalizes reckless imprudence — voluntary act or omission, without malice, with inexcusable lack of precaution, resulting in material damage. Leaving a toddler alone beside an unsecured window screen is a manifest risk; a parent is bound to exercise the care demanded by the child's age and helplessness. Article 246 (parricide) requires a willful killing; where the death arises from negligence, the offense is a quasi-offense.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the offender did or failed to do an act; (2) the act was voluntary but without malice; (3) there was inexcusable lack of precaution; (4) material damage — the death — resulted.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elisa voluntarily left a 1-year-6-month-old alone in a room with an unsecured window screen. The danger was manifest and immediate; the precaution required was obvious and easily taken. The death followed. All four elements are present. Parricide requires a willful killing and is unavailable; the child's own act does not break the causal chain because the child's helplessness is precisely what made the omission negligent.",
+      "conclusion": "5. SHORT CONCLUSION: Elisa is liable for a culpable felony under Article 365 resulting from her inexcusable lack of precaution.",
+      "memoryAid": "6. MEMORY AID: \"Toddler + open window + no supervision = reckless imprudence.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. No liability; the child's own act was the proximate cause",
+        "why": "A toddler of one year and six months is legally incapable of contributory negligence in this sense; the parent's omission is the proximate cause of the fatal fall."
+      },
+      {
+        "choice": "B. Parricide under Article 246",
+        "why": "Parricide requires a willful killing of the relative. There was no intent to kill, only negligence, so the offense is culpable under Article 365."
+      },
+      {
+        "choice": "D. Murder under Article 248",
+        "why": "No qualifying circumstance and no intent to kill are shown. This is a pure negligence case."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Elisa had left the child with a competent babysitter and the screen gave way because the landlord installed defective materials.",
+      "answer": "Yes — liability would shift, and Elisa's criminal negligence would likely fail while the landlord's own negligence would be examined.",
+      "why": "The one changed fact removes the personal omission that constitutes Elisa's negligence."
+    },
+    "tags": [
+      "Art. 365",
+      "Art. 246",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2019F Q5 (Ignacio / Elisa)",
+    "relatedCrimeIds": [
+      "RPC-365",
+      "RPC-246"
+    ]
+  },
+  {
+    "id": "PQ-043",
+    "level": 3,
+    "module": "Module 7 — Custody, Escape & Quasi-Offenses (Arts. 156, 157, 224, 365)",
+    "topic": "Usurpation of Civil Status (Art. 347) vs. Using a Fictitious Name (Art. 178)",
+    "question": "A young man claimed to be a child who had disappeared eight years earlier. He gave a false name and a false story, and told authorities he had escaped from captors, in order to be reunited with the missing child's family. A DNA test proved he was not the missing child, and he admitted he had seen the story on the news and wanted to escape his own family. What crime did he commit?",
+    "choices": [
+      "A. Using a Fictitious Name under Article 178 only",
+      "B. Usurpation of Civil Status under Article 347",
+      "C. Perjury under Article 183",
+      "D. No crime, because no one suffered damage"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Usurpation of Civil Status under Article 347, RPC.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 347: \"The usurpation of the civil status of another shall be punished by prision mayor.\" The offense is committed by one who assumes the civil status of another — his name, his family relations, his identity — with the intent to enjoy the rights and benefits attached to that status.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the offender assumes or usurps the civil status of another person; (2) the offender is aware that the status belongs to another; (3) the assumption is made with intent to enjoy the rights or benefits of that civil status.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The offender assumed the identity of a specific missing child (element 1). He knew the identity belonged to another (element 2). He did it to be reunited with that child's family and to escape his own — i.e., to enjoy the benefits of the assumed status (element 3). The decisive fact is the assertion of a COMPLETE CIVIL STATUS of a specific, named person, not merely a fictitious name. Article 178 covers concealment of one's true name while using another; Article 347 is the specific and more appropriate provision where an entire civil status of another is usurped.",
+      "conclusion": "5. SHORT CONCLUSION: The offender committed Usurpation of Civil Status under Article 347, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Taking another's whole identity = 347; hiding your name = 178.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Using a Fictitious Name under Article 178 only",
+        "why": "Article 178 addresses the concealment of one's true name by using a fictitious one. Here the offender adopted the identity and family relations of a SPECIFIC living person, which is the more specific Article 347 offense."
+      },
+      {
+        "choice": "C. Perjury under Article 183",
+        "why": "Perjury requires a false statement under oath in a proceeding or required by law. The facts do not establish a sworn statement."
+      },
+      {
+        "choice": "D. No crime, because no one suffered damage",
+        "why": "Article 347 does not require pecuniary damage; the usurpation itself is the offense, and the false claim caused distress to the family of the missing child."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the offender, upon being asked his name by a guard, gave a false name to avoid being identified after shoplifting.",
+      "answer": "The crime becomes Concealing True Name under Article 178 (or Article 178 in relation to the other offense).",
+      "why": "The one changed fact reduces the conduct from assuming an entire civil status to merely concealing a name."
+    },
+    "tags": [
+      "Art. 347",
+      "Art. 178",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2019F Q3 (Rini / Timothy)",
+    "relatedCrimeIds": [
+      "RPC-347",
+      "RPC-178"
+    ]
+  },
+  {
+    "id": "PQ-044",
+    "level": 4,
+    "module": "Module 7 — Custody, Escape & Quasi-Offenses (Arts. 156, 157, 224, 365)",
+    "topic": "Falsification of Public Documents (Art. 171/172) + Estafa (Art. 315)",
+    "question": "A man, using a pre-signed blank deed of sale, caused a corporate property to be transferred to a buyer. He received no money himself, but the corporation was deprived of its land and the buyer obtained a new title. What charge or charges should be filed?",
+    "choices": [
+      "A. Falsification of Public Documents under Article 171/172 only",
+      "B. Falsification of Public Documents under Article 171/172, complexed with Estafa under Article 315 under Article 48",
+      "C. Estafa only",
+      "D. Theft under Article 308"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Falsification of a public document (the forged use of a pre-signed deed of sale, and the resulting title) complexed with Estafa under Article 48, if the facts establish the necessary-means relationship and damage.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 171 penalizes the falsification of public, official, or commercial documents; Article 172 penalizes the falsification of private documents. Article 315 penalizes swindling/estafa. Where the falsified PUBLIC or OFFICIAL document is the necessary means of committing the estafa, the two are complexed under Article 48 as Estafa through Falsification of a Public Document. Where the document is PRIVATE, no complex crime lies — the offender is charged with falsification of a private document alone if the falsification was for the purpose of defrauding, or with estafa alone if the falsification was merely to conceal. Note that the deed's acknowledgment before a notary public would make it a public document.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Falsification of a public document under Article 171(1) — (1) the document is public/official; (2) the offender falsifies it by counterfeiting, imitating, altering, or intercalating a material matter; (3) he does so with intent to cause damage. Estafa under Article 315(2)(a) — (1) a false pretense; (2) made prior to or simultaneously with delivery; (3) reliance; (4) damage. For Article 48 complexing, the falsification must be a NECESSARY MEANS of the estafa.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The pre-signed blank deed was used to make it appear that the corporation's president executed a sale he never authorized. That is the falsification of an official/accredited document — a public document in the technical sense because the notarial acknowledgment is essential. The falsification was needed to consummate the fraudulent transfer that deprived the corporation of its property. The necessary-means relationship is present, so Article 48 complexing is proper. The decisive fact is that the falsified document was both the vehicle of the fraud and a PUBLIC document — if it were private, no complex crime would lie.",
+      "conclusion": "5. SHORT CONCLUSION: Estafa through Falsification of a Public/ Official Document, as a complex crime under Article 48, is the appropriate charge.",
+      "memoryAid": "6. MEMORY AID: \"Public doc + fraud = Art. 48 complex; private doc + fraud = one or the other, never both.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Falsification of Public Documents under Article 171/172 only",
+        "why": "This ignores the fraudulent transfer and the pecuniary damage, which is the estafa component that should be complexed."
+      },
+      {
+        "choice": "C. Estafa only",
+        "why": "This ignores that the falsified public document is the indispensable vehicle of the fraud. Where a public document is falsified, the falsification is a necessary means and must be complexed."
+      },
+      {
+        "choice": "D. Theft under Article 308",
+        "why": "There was no physical taking of personal property; the property interest was transferred through a forged document, which is estafa through falsification."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the falsified document was a private letter, not a notarized deed of sale.",
+      "answer": "Yes — the crime changes: no complex crime is possible, and the offender is charged with Falsification of a Private Document (Art. 172) if the purpose was to defraud, or Estafa alone if the falsification merely concealed a prior estafa.",
+      "why": "The one changed fact — the public character of the document — is what unlocks Article 48 complexing."
+    },
+    "tags": [
+      "Art. 171",
+      "Art. 172",
+      "Art. 315",
+      "Art. 48",
+      "Level 4"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2017F Essay Q6–Q12 (Pakwan Estate / Pedrosa / Dalisay)",
+    "relatedCrimeIds": [
+      "RPC-171",
+      "RPC-172",
+      "RPC-315",
+      "RPC-308"
+    ]
+  }
+]

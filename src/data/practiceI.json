@@ -1,0 +1,524 @@
+[
+  {
+    "id": "PQ-061",
+    "level": 4,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Absorption — Rebellion and the Hernandez doctrine",
+    "question": "A rebel commander's unit ambushed an Army truck, killing six soldiers, and burned the municipal hall before retreating. All acts were done to further the rebellion. What crimes may be charged?",
+    "choices": [
+      "A. Six counts of murder and arson, in addition to rebellion",
+      "B. Rebellion only, with the murders and arson absorbed under the political-crime doctrine",
+      "C. Sedition with separate murders",
+      "D. Complex crime of rebellion with multiple murder and arson under Article 48"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Rebellion only; the common crimes are absorbed.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 134 penalizes rebellion. Under People v. Hernandez and Enrile v. Salazar, common crimes committed in furtherance of treason, rebellion, or coup d'état are absorbed by the political crime and cannot be the subject of a separate prosecution; they may only be appreciated as aggravating circumstances. Article 48 does not apply because Article 135 expressly states that rebellion cannot be complexed with common crimes.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Rebellion — (1) there is a public uprising; (2) the offenders take arms against the government; (3) the purpose is to remove the offender or any part of the national territory from allegiance to the government, or to deprive the President or Congress of their powers. The absorption reaches acts performed in furtherance of that purpose.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1–3 of rebellion are satisfied by the armed ambush and burning. The killings and the arson were committed in furtherance of the rebellion — the commander's unit acted as part of the uprising. The decisive fact is the political purpose; the common crimes therefore do not generate separate criminal liability (though they may be pleaded as aggravating circumstances under Article 135).",
+      "conclusion": "5. SHORT CONCLUSION: Rebellion only; the murders and arson are absorbed.",
+      "memoryAid": "6. MEMORY AID: \"Rebellion absorbs; Art. 48 can't complex it.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Six counts of murder and arson, in addition to rebellion",
+        "why": "This violates the Hernandez doctrine and Article 135's prohibition against complexing rebellion with common crimes."
+      },
+      {
+        "choice": "C. Sedition with separate murders",
+        "why": "The stated purpose — an armed uprising against the government, not a limited political object — makes this rebellion, not sedition."
+      },
+      {
+        "choice": "D. Complex crime of rebellion with multiple murder and arson under Article 48",
+        "why": "Article 135 expressly provides that rebellion cannot be complexed with common crimes, and the proper treatment is absorption."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose one of the rebels killed a soldier for a purely personal reason — an old land dispute — during the retreat.",
+      "answer": "Yes — that killing would be a separate murder/homicide, because it was not in furtherance of the rebellion.",
+      "why": "The one change removes the political purpose for that particular act, which is the element the absorption doctrine depends on."
+    },
+    "tags": [
+      "Art. 134",
+      "Art. 135",
+      "Art. 48",
+      "Hernandez",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-134",
+      "RPC-139",
+      "RPC-248",
+      "RPC-320"
+    ]
+  },
+  {
+    "id": "PQ-062",
+    "level": 4,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Special complex crime — carnapping with homicide",
+    "question": "Two men flagged down a cargo truck, stabbed the driver to death, and drove away with the truck. They were arrested the next day. What crime?",
+    "choices": [
+      "A. Carnapping and homicide, charged separately",
+      "B. Per the controlling statute: if the taking was of a MOTOR VEHICLE under R.A. 6539, the special complex crime of carnapping with homicide",
+      "C. Robbery with homicide under Article 294",
+      "D. Murder only"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Carnapping with homicide under R.A. 6539, as amended, because the object taken is a motor vehicle and a killing occurred by reason or on the occasion of the carnapping.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 14 of R.A. 6539, as amended by R.A. 10883, penalizes carnapping; where the owner or driver is killed on the occasion, the statute provides for a heavier penalty, and jurisprudence treats the killing as part of the special complex crime. The Anti-Carnapping Act prevails over the RPC for the taking of a motor vehicle.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Carnapping with homicide — (1) taking of a motor vehicle; (2) belonging to another; (3) with intent to gain; (4) accompanied by violence or intimidation of persons; (5) homicide committed by reason or on the occasion of the carnapping.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: A motor vehicle was taken (element 1) from its owner, the cargo company (element 2). Intent to gain from the truck and cargo (element 3). Violence was used — the driver was stabbed (element 4). The driver's death occurred on the occasion of the carnapping (element 5). The decisive fact is the OBJECT of the taking: a motor vehicle.",
+      "conclusion": "5. SHORT CONCLUSION: Carnapping with homicide under R.A. 6539, as amended.",
+      "memoryAid": "6. MEMORY AID: \"Car taken + death on occasion = carnapping with homicide.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Carnapping and homicide, charged separately",
+        "why": "The statute treats the killing on the occasion as part of the special complex crime; separate charging is wrong."
+      },
+      {
+        "choice": "C. Robbery with homicide under Article 294",
+        "why": "Robbery under the RPC would apply if the object were not a motor vehicle. R.A. 6539 specifically governs motor vehicles."
+      },
+      {
+        "choice": "D. Murder only",
+        "why": "This ignores the taking of the vehicle and the intent to gain."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose a man killed the truck driver during a road rage incident, then fled in the truck only because he needed a ride home.",
+      "answer": "The crimes would be Murder and separate Theft (or carnapping), because the original design was not to take the vehicle.",
+      "why": "The one change moves the intent to take after the killing, which defeats the special complex crime."
+    },
+    "tags": [
+      "R.A. 6539",
+      "Art. 294",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "SPL",
+      "RPC-294"
+    ]
+  },
+  {
+    "id": "PQ-063",
+    "level": 3,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Art. 48 complex crime proper — necessity of the means",
+    "question": "A used a falsified notarized deed of sale to induce B to pay him P2,000,000 for land that A did not own. What is the proper charge?",
+    "choices": [
+      "A. Falsification of a public document only",
+      "B. Complex crime of Estafa through Falsification of a Public Document under Article 48",
+      "C. Estafa only",
+      "D. Theft by estafa"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Complex crime proper of Estafa through Falsification of a Public Document under Article 48, if the facts establish that the falsification was the necessary means of the defraudation.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 48, second clause: when an offense is a necessary means for committing the other, a complex crime results. Falsification of a public or official document is a necessary means of committing estafa where the document itself is the vehicle of the fraud. Where the document is PRIVATE, no complex crime lies (falsification of a private document alone if the purpose was to defraud, or estafa alone if the falsification merely concealed).",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Estafa through Falsification — (1) a public or official document is falsified; (2) the falsification is the necessary means to commit the estafa; (3) the estafa is consummated with damage; (4) both offenses are punishable under the same statute (RPC).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: A notarized deed is a public document (element 1). Without the falsified deed, B would not have parted with P2,000,000 — the falsification was the necessary means (element 2). Estafa was consummated because B paid and suffered damage (element 3). Both are RPC offenses (element 4). The decisive fact is the public character of the falsified document.",
+      "conclusion": "5. SHORT CONCLUSION: Estafa through Falsification of a Public Document, a complex crime proper under Article 48.",
+      "memoryAid": "6. MEMORY AID: \"Public doc as vehicle of fraud = Art. 48; private doc = no complex.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Falsification of a public document only",
+        "why": "This ignores the completed defraudation and the damage of P2,000,000."
+      },
+      {
+        "choice": "C. Estafa only",
+        "why": "This ignores that the falsified public document was the indispensable means of the fraud."
+      },
+      {
+        "choice": "D. Theft by estafa",
+        "why": "There is no such crime; the theories are mutually exclusive, and no physical taking occurred."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the falsified instrument was an unnotarized private letter, not a deed.",
+      "answer": "The complex crime disappears; the charge would be Falsification of a Private Document under Article 172 (if the purpose was to defraud), or Estafa alone (if the falsification was only to conceal).",
+      "why": "The one change — public vs. private document — is the factor that determines whether Article 48 may be used at all."
+    },
+    "tags": [
+      "Art. 48",
+      "Art. 171",
+      "Art. 172",
+      "Art. 315",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-315",
+      "RPC-171",
+      "RPC-172"
+    ]
+  },
+  {
+    "id": "PQ-064",
+    "level": 2,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Falsification of public documents — modes",
+    "question": "A private individual made it appear in a public document that a person who never appeared before a notary had acknowledged the instrument. What article applies and under which mode?",
+    "choices": [
+      "A. Article 171(2) — causing it to appear that persons have participated in an act when they did not",
+      "B. Article 172 — falsification by a private individual of a private document",
+      "C. Article 183 — perjury",
+      "D. Article 226 — removal of documents"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "answer": "1. ANSWER: A — Article 171, paragraph 2, RPC: causing it to appear that persons have participated in any act or proceeding when they did not in fact so participate.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 171, paragraph 2 penalizes the act of causing it to appear that persons have participated in any act or proceeding when they did not in fact so participate. Under Article 172, a private individual who commits any of the acts of falsification enumerated in Article 171 on a public or official document is liable under Article 172(1).",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 171(2) — (1) the document is public or official; (2) the offender causes it to appear that persons participated in an act or proceeding when they did not; (3) there is intent to cause damage. For a PRIVATE individual committing this on a public document, Art. 172(1) supplies the liability.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The document is public (a notarized instrument). The offender made it appear that a person acknowledged before a notary when he did not — exactly the mode in Article 171(2). Intent to cause damage is presumed from the falsehood in a public document. Because the offender is a private individual, the applicable article is Article 172(1), which adopts the acts in Article 171.",
+      "conclusion": "5. SHORT CONCLUSION: Article 171(2) as the mode, with liability under Article 172(1) for a private individual.",
+      "memoryAid": "6. MEMORY AID: \"Fake acknowledgment = 171(2); private individual = 172(1).\""
+    },
+    "distractors": [
+      {
+        "choice": "B. Article 172 — falsification by a private individual of a private document",
+        "why": "Article 172 covers private documents as well, but the document here is public (notarized), so the mode is supplied by Article 171 and the liability by Article 172(1)."
+      },
+      {
+        "choice": "C. Article 183 — perjury",
+        "why": "Perjury requires a false statement under oath in a proceeding. A false acknowledgment is falsification, not perjury."
+      },
+      {
+        "choice": "D. Article 226 — removal of documents",
+        "why": "Article 226 requires the removal, concealment, or destruction of a document with an illicit purpose; the facts involve fabrication, not removal."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the private individual falsified a private letter to defraud a friend.",
+      "answer": "The article becomes Article 172(2) — falsification of a private document — and the purpose must be to cause damage.",
+      "why": "The one change — private document — moves the offense from the Article 171 modes to Article 172(2)."
+    },
+    "tags": [
+      "Art. 171",
+      "Art. 172",
+      "Level 2"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-171",
+      "RPC-172",
+      "RPC-183"
+    ]
+  },
+  {
+    "id": "PQ-065",
+    "level": 3,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Use of falsified documents (Art. 172, last paragraph)",
+    "question": "A man presented a falsified barangay clearance to a government office to obtain a permit. He had not created the falsified document. What is his liability?",
+    "choices": [
+      "A. No liability, because he did not falsify anything",
+      "B. Liability for use of a falsified document under the last paragraph of Article 172, provided he knew the document was falsified",
+      "C. Estafa only",
+      "D. Perjury"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Liability for using a falsified document under the last paragraph of Article 172, RPC, if he knew it was falsified.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: The last paragraph of Article 172 penalizes any person who shall knowingly use a falsified document. The use must be with knowledge of the falsity; without such knowledge, there is no offense on the part of the user.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the document is falsified; (2) the offender uses it; (3) the use is with knowledge of the falsification; (4) the use is in a manner that could cause damage.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The clearance was falsified (element 1). The offender presented it to a government office (element 2). Knowledge must be established — if he knew, element 3 is satisfied. Presenting a falsified document to obtain a permit creates the possibility of damage (element 4). The decisive fact is his KNOWLEDGE of the falsity.",
+      "conclusion": "5. SHORT CONCLUSION: Liability for use of a falsified document under Article 172, last paragraph, if knowledge is proved.",
+      "memoryAid": "6. MEMORY AID: \"Knowingly using a fake = 172 last par.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. No liability, because he did not falsify anything",
+        "why": "The last paragraph of Article 172 specifically penalizes the knowing USER of a falsified document, independently of the falsifier."
+      },
+      {
+        "choice": "C. Estafa only",
+        "why": "If no damage was caused and no property was obtained by deceit, estafa is not made out; the use of the falsified document is itself the offense."
+      },
+      {
+        "choice": "D. Perjury",
+        "why": "No sworn statement is involved in the presentation of the clearance."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the offender genuinely believed the clearance was authentic because a fixer had given it to him.",
+      "answer": "Yes — the charge of knowingly using a falsified document would fail, because knowledge is an essential element.",
+      "why": "The one change removes the knowledge element, which is indispensable under the last paragraph of Article 172."
+    },
+    "tags": [
+      "Art. 172",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-172",
+      "RPC-183"
+    ]
+  },
+  {
+    "id": "PQ-066",
+    "level": 5,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Delito continuado vs. separate crimes",
+    "question": "A entered a single chicken coop at midnight and stole three roosters — two belonging to X and one belonging to Y. What is his liability?",
+    "choices": [
+      "A. Two counts of theft, one for each owner",
+      "B. One count of theft under the delito continuado rule, with the value aggregated for the penalty",
+      "C. Robbery",
+      "D. No liability, because different owners are involved"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — One count of theft under the delito continuado rule.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Delito continuado (continued crime) exists where there is a plurality of acts performed separately, a unity of penal provision violated, and a unity of criminal intent or purpose (single criminal impulse). Jurisprudence holds that a series of thefts from the same coop under a single impulse constitutes one crime, with the amounts aggregated for purposes of the penalty.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Delito continuado — (1) plurality of acts; (2) performed separately; (3) unity of the penal provision violated; (4) unity of criminal intent or purpose (single criminal impulse).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: There were three separate takings (element 1), each performed separately (element 2), all violating Article 308 (element 3), and all arising from a single criminal impulse — one entry into one coop at one time (element 4). The different ownership does NOT split the crime. The decisive fact is the SINGLE IMPULSE.",
+      "conclusion": "5. SHORT CONCLUSION: One count of theft; values aggregated.",
+      "memoryAid": "6. MEMORY AID: \"One impulse + same provision = one crime.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Two counts of theft, one for each owner",
+        "why": "The delito continuado rule treats the series as a single crime regardless of the number of owners, when a single criminal impulse is shown."
+      },
+      {
+        "choice": "C. Robbery",
+        "why": "There was no violence, intimidation, or force upon things."
+      },
+      {
+        "choice": "D. No liability, because different owners are involved",
+        "why": "Different owners do not erase the criminal taking; they merely affect the evidence and the penalty computation."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose A entered three different coops on three separate nights, each time after planning the next one.",
+      "answer": "The crimes would be three separate counts of theft, because there is no single criminal impulse.",
+      "why": "The one change — separate planning and separate occasions — removes the unity of intent that delito continuado requires."
+    },
+    "tags": [
+      "Delito continuado",
+      "Art. 308",
+      "Level 5"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-308",
+      "RPC-310"
+    ]
+  },
+  {
+    "id": "PQ-067",
+    "level": 4,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Loose firearm — absorbed or separate",
+    "question": "A gunman used an unlicensed .45 pistol to shoot a barangay chairman dead. What is the proper charge?",
+    "choices": [
+      "A. Murder and a separate charge of illegal possession of firearms",
+      "B. Murder, with the use of a loose firearm appreciated in accordance with Section 29 of R.A. 10591 rather than charged as a separate offense",
+      "C. Illegal possession of firearms only",
+      "D. Illegal possession absorbed by murder with no effect on the penalty"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Murder with the use of a loose firearm treated under Section 29 of R.A. 10591, not as a separate offense.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 29 of R.A. 10591 (the Comprehensive Firearms and Ammunition Regulation Act) provides that the use of a loose firearm in the commission of a crime is to be appreciated as an aggravating circumstance; it is not charged as a separate offense. Where the firearm is merely possessed and not used in the commission of the crime, illegal possession is a separate and distinct offense.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Murder — (1) a person is killed; (2) the offender caused the death; (3) a qualifying circumstance in Article 248 attended; (4) not parricide or infanticide. For the firearm aspect, the elements of Section 29 are the use of a loose/unlicensed firearm in the commission of a crime.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The victim was killed; the gunman caused the death; treachery or another qualifying circumstance attends; the killing is not parricide or infanticide. The firearm was USED in the killing, which brings Section 29 into play as an aggravating circumstance rather than a separate charge. The decisive fact is the USE of the loose firearm.",
+      "conclusion": "5. SHORT CONCLUSION: Murder with the aggravating circumstance of use of a loose firearm under Section 29.",
+      "memoryAid": "6. MEMORY AID: \"Use the loose gun = aggravating; just hold it = separate offense.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Murder and a separate charge of illegal possession of firearms",
+        "why": "Section 29 directs that the use of a loose firearm in the commission of a crime be appreciated as an aggravating circumstance, not a separate offense."
+      },
+      {
+        "choice": "C. Illegal possession of firearms only",
+        "why": "This ignores the killing, which is the more serious offense."
+      },
+      {
+        "choice": "D. Illegal possession absorbed by murder with no effect on the penalty",
+        "why": "Section 29 expressly directs that the use of a loose firearm be appreciated, meaning it does affect the penalty as an aggravating circumstance."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the gunman was arrested carrying the unlicensed pistol a week before the killing, and never used it.",
+      "answer": "Yes — illegal possession of firearms becomes a separate and distinct offense, because it was not used in a crime.",
+      "why": "The one change — no use — moves the case from Section 29's aggravating-circumstance rule to a separate prosecution."
+    },
+    "tags": [
+      "R.A. 10591",
+      "Art. 248",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — modeled on the Blue Notes p. 246 emphasis",
+    "relatedCrimeIds": [
+      "SPL-A",
+      "RPC-248"
+    ]
+  },
+  {
+    "id": "PQ-068",
+    "level": 3,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Continuing crime vs. transitory crime",
+    "question": "A kidnapped B in Quezon City, drove through Bulacan, and held B in Pampanga for five days. Where may the information be filed and how many crimes were committed?",
+    "choices": [
+      "A. Only in Quezon City, and five separate kidnappings",
+      "B. In Quezon City, Bulacan, or Pampanga under the rules on continuing/transitory crimes, and one count of kidnapping",
+      "C. Only in Pampanga, and one count",
+      "D. Five counts, one for each day"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — The information may be filed in any of the places the crime was committed (or where the effects were felt), and there is ONE count of kidnapping.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Kidnapping and serious illegal detention under Article 267 is a CONTINUING (transitory) crime — it is committed in every place the victim is detained and where the deprivation of liberty began. Rule 110, Section 15 of the Rules of Court permits the filing of the information in any territory or place where any of the essential ingredients occurred. The duration of detention beyond three days is a QUALIFYING circumstance, not a multiplier of the offense.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 267 — (1) the offender is a private individual; (2) he kidnaps or detains another or deprives him of liberty; (3) any of the qualifying circumstances is present (detention exceeding three days, simulation of authority, etc.).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: A private individual detained another (elements 1–2). The detention exceeded three days (element 3). The continuing nature of the crime allows venue in any of the territories involved. The decisive fact is the CONTINUING nature of the deprivation of liberty, which prevents splitting into per-day counts.",
+      "conclusion": "5. SHORT CONCLUSION: One count of kidnapping and serious illegal detention, fileable in any of the named jurisdictions.",
+      "memoryAid": "6. MEMORY AID: \"Continuing crime = one count, multi-venue.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Only in Quezon City, and five separate kidnappings",
+        "why": "Venue may lie in any of the places the crime continued, and the detention duration is a single qualifying element, not five offenses."
+      },
+      {
+        "choice": "C. Only in Pampanga, and one count",
+        "why": "The number of counts is right but venue is not limited to Pampanga."
+      },
+      {
+        "choice": "D. Five counts, one for each day",
+        "why": "The continuing nature of the deprivation of liberty precludes splitting it into per-day counts."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose B escaped on the first day, after only 12 hours of detention.",
+      "answer": "The crime becomes Slight Illegal Detention under Article 268, and continuing-crime rules would still apply to venue.",
+      "why": "The one change removes the >3 day qualifying circumstance, downgrading the offense to the slight form."
+    },
+    "tags": [
+      "Art. 267",
+      "Art. 268",
+      "Continuing crime",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-267",
+      "RPC-268"
+    ]
+  },
+  {
+    "id": "PQ-069",
+    "level": 2,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Falsification and estafa as separate crimes",
+    "question": "A forger created a counterfeit certificate of title and sold it to an unsuspecting buyer as genuine, receiving P1,000,000 for land that the title did not cover. What crime?",
+    "choices": [
+      "A. Falsification of a public document only",
+      "B. Complex crime of Estafa through Falsification of a Public Document",
+      "C. Estafa only",
+      "D. No crime because the buyer did not verify"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Estafa through Falsification of a Public Document (a complex crime proper under Article 48).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: A certificate of title issued by the Registry of Deeds is a public document. Where the falsified public document is the necessary means of committing estafa, Article 48 compounds the two offenses. The failure of the buyer to verify does not negate the deceit.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) a public or official document is falsified; (2) the falsification is a necessary means of the estafa; (3) the estafa is consummated with damage to the buyer; (4) both are RPC offenses.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: A public document was falsified (element 1). The forged title was the vehicle of the fraud (element 2). The buyer paid P1,000,000 and received worthless title (element 3). Both offenses are under the RPC (element 4). The decisive fact is the PUBLIC character of the falsified document plus the completed damage.",
+      "conclusion": "5. SHORT CONCLUSION: Estafa through Falsification of a Public Document.",
+      "memoryAid": "6. MEMORY AID: \"Fake title + sale = 48 complex.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Falsification of a public document only",
+        "why": "This ignores the completed defraudation and the damage to the buyer."
+      },
+      {
+        "choice": "C. Estafa only",
+        "why": "This ignores the indispensable role of the falsified public document."
+      },
+      {
+        "choice": "D. No crime because the buyer did not verify",
+        "why": "A buyer is not required to distrust; the deceit is the offender's wrong, not the victim's failure to investigate."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the offender had used a forged private deed of sale, not a certificate of title.",
+      "answer": "The complex crime disappears; the charge would be Falsification of a Private Document under Article 172 (if the purpose was to defraud), or Estafa alone.",
+      "why": "The one change — private vs. public document — controls whether Article 48 can be used."
+    },
+    "tags": [
+      "Art. 171",
+      "Art. 172",
+      "Art. 315",
+      "Level 2"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-171",
+      "RPC-315"
+    ]
+  },
+  {
+    "id": "PQ-070",
+    "level": 4,
+    "module": "Module 10 — Absorption, Complex Crimes & Falsification",
+    "topic": "Absorption — direct assault with serious physical injuries",
+    "question": "A slapped a barangay captain while the latter was directing traffic during a fiesta, causing slight physical injuries. What crime?",
+    "choices": [
+      "A. Complex crime of Direct Assault with Slight Physical Injuries under Article 48",
+      "B. Direct Assault under Article 148, with the slight physical injuries INHERENTLY ABSORBED",
+      "C. Slight Physical Injuries under Article 266 only",
+      "D. Simple External Malicious Mischief"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Direct Assault under Article 148, with the slight physical injuries absorbed.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Under Article 148, first mode, an attack on a person in authority or his agent in the performance of duties, without public uprising, is Direct Assault. Where the same act results in SLIGHT physical injuries, the rule is that the slight physical injuries are inherently absorbed. Article 48 requires two or more GRAVE or LESS GRAVE felonies — SLIGHT physical injuries is a LIGHT felony, and light felonies are NEVER complexed.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Direct Assault — (1) force or intimidation; (2) upon a person in authority or his agent; (3) in the actual performance of duties or on the occasion thereof; (4) the offender knows the victim's identity; (5) without public uprising. Slight Physical Injuries (Art. 266) — injuries requiring one to nine days of healing, or no medical treatment.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The barangay captain is a person in authority directing traffic (element 2 and 3). The slap is force (element 1), directed knowingly at him (element 4), with no public uprising (element 5). The injury was slight — a LIGHT felony, which cannot be complexed under Article 48. The decisive fact is the LIGHT nature of the resulting injury.",
+      "conclusion": "5. SHORT CONCLUSION: Direct Assault with the slight physical injuries absorbed.",
+      "memoryAid": "6. MEMORY AID: \"Light felony can't be complexed — it is absorbed in 148.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Complex crime of Direct Assault with Slight Physical Injuries under Article 48",
+        "why": "Article 48 canvasses grave and less grave felonies; light felonies like slight physical injuries cannot be complexed."
+      },
+      {
+        "choice": "C. Slight Physical Injuries only",
+        "why": "This ignores the status of the victim as a person in authority attacked during the performance of duties."
+      },
+      {
+        "choice": "D. Simple External Malicious Mischief",
+        "why": "Malicious mischief involves damage to property, not a physical injury to a person."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the slap caused injuries requiring 30 days of healing — LESS SERIOUS physical injuries.",
+      "answer": "The crime becomes a complex crime of Direct Assault with Less Serious Physical Injuries under Article 48.",
+      "why": "The one change upgrades the resulting injury from a light felony to a less grave felony, which Article 48 CAN complex."
+    },
+    "tags": [
+      "Art. 148",
+      "Art. 48",
+      "Art. 266",
+      "Art. 265",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — modeled on the Vallente 2018F Q7 light-felony trap",
+    "relatedCrimeIds": [
+      "RPC-148",
+      "RPC-266",
+      "RPC-265"
+    ]
+  }
+]

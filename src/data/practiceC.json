@@ -1,0 +1,368 @@
+[
+  {
+    "id": "PQ-014",
+    "level": 2,
+    "module": "Module 3 — Property Crimes: Theft, Estafa, Robbery (Arts. 293, 294, 308, 310, 315)",
+    "topic": "Theft (Art. 308) vs. Estafa (Art. 315) — material vs. juridical possession",
+    "question": "A foreigner asked a street vendor if he could look at and hold a P1,000 bill to compare it with his own. The vendor brought out P7,000 in bills. The foreigner took the wad, folded it, handed back P5,000, and sped away with P2,000. What crime did he commit?",
+    "choices": [
+      "A. Estafa under Article 315, paragraph 1(b), because the vendor entrusted the money to him",
+      "B. Theft under Article 308",
+      "C. Robbery under Article 293",
+      "D. No crime, because the vendor voluntarily handed over the money"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Theft under Article 308, RPC.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 308: \"Whoever, with intent to gain, but without violence against or intimidation of persons nor force upon things, shall take personal property of another without the latter's consent\" commits Theft. Estafa under Article 315(1)(b) requires that the offender received the property in trust, or on commission, or for administration, or under any obligation to return it — i.e., JURIDICAL possession. Where only MATERIAL or physical possession was transferred (e.g., handing over an item merely to be examined), taking it is Theft.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Theft — (1) there is taking of personal property; (2) the property belongs to another; (3) the taking is with intent to gain (animus lucrandi); (4) the taking is without the owner's consent; (5) the taking is accomplished without the use of violence against or intimidation of persons or force upon things. Estafa (1)(b) — (1) the offender receives the property in trust/commission/administration or under an obligation to return; (2) he misappropriates or converts it; (3) there is prejudice to another; (4) there is a demand, in the case of money or fungibles.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The vendor retained juridical possession; she merely allowed the foreigner to handle the bills momentarily for inspection. All five elements of Theft are present: there was taking (element 1), of the vendor's money (2), with intent to gain presumed from the unlawful taking (3), without her consent (4), and without violence or force upon things (5). Estafa fails at its first element because no juridical possession was transferred. The decisive fact is the NATURE OF THE POSSESSION handed over.",
+      "conclusion": "5. SHORT CONCLUSION: The foreigner committed Theft under Article 308, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Hold to look = material possession = Theft.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Estafa under Article 315, paragraph 1(b), because the vendor entrusted the money to him",
+        "why": "Estafa (1)(b) requires JURIDICAL possession — a right to hold the property as one's own until a duty to return arises. Handing bills over for momentary inspection transfers only material possession."
+      },
+      {
+        "choice": "C. Robbery under Article 293",
+        "why": "There was no violence against or intimidation of persons and no force upon things. Without either, the taking cannot be robbery."
+      },
+      {
+        "choice": "D. No crime, because the vendor voluntarily handed over the money",
+        "why": "Consent was limited to inspection, not to taking. Exceeding the scope of the consent given is taking without the owner's consent."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the vendor had instead consigned P7,000 worth of jewelry to the foreigner under a receipt obliging him to sell on commission and remit the proceeds or return the items.",
+      "answer": "The crime would become Estafa under Article 315, paragraph 1(b).",
+      "why": "The changed fact transfers JURIDICAL possession, which moves the case from Theft to Estafa."
+    },
+    "tags": [
+      "Art. 308",
+      "Art. 315",
+      "Material vs. juridical possession",
+      "Level 2"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2024F Q2 (folding bills)",
+    "relatedCrimeIds": [
+      "RPC-308",
+      "RPC-315"
+    ]
+  },
+  {
+    "id": "PQ-015",
+    "level": 3,
+    "module": "Module 3 — Property Crimes: Theft, Estafa, Robbery (Arts. 293, 294, 308, 310, 315)",
+    "topic": "Qualified Theft (Art. 310) vs. Estafa — cashier, teller, domestic",
+    "question": "Mika, a cashier in a grocery store, took P20,000 from the cash register she was manning and spent it. She was not a manager, had no authority to sign for withdrawals, and simply pocketed the cash. What crime did she commit?",
+    "choices": [
+      "A. Estafa under Article 315, paragraph 1(b), because the money was entrusted to her",
+      "B. Qualified Theft under Article 310",
+      "C. Malversation under Article 217",
+      "D. Simple Theft under Article 308"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Qualified Theft under Article 310, RPC, by reason of grave abuse of confidence.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 310: \"The crime of theft shall be punished by the penalties next higher by two degrees than those specified in Article 309 if the property stolen is ... or if the theft is committed with grave abuse of confidence.\" Jurisprudence holds that a cashier, teller, or domestic servant acquires only MATERIAL possession of the money and holds it as an extension of the employer's possession; taking it is theft, not estafa, qualified by grave abuse of confidence (see also Vallente 2025F Q28).",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Qualified Theft — (1) taking of personal property; (2) belonging to another; (3) with intent to gain; (4) without the owner's consent; (5) without violence/intimidation or force upon things; and (6) with grave abuse of confidence (or one of the other qualifying circumstances in Article 310).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1–5 are satisfied. As to element 6, Mika held the cash register by virtue of her position as cashier — that is precisely the confidence reposed by the employer which she gravely abused. The decisive fact is her role as a custodian whose custody is only an extension of the owner's possession. She is not an accountable public officer, so Article 217 is unavailable.",
+      "conclusion": "5. SHORT CONCLUSION: Mika committed Qualified Theft under Article 310, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Cashier's custody = employer's possession = Qualified Theft.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Estafa under Article 315, paragraph 1(b), because the money was entrusted to her",
+        "why": "Jurisprudence treats the cashier's relationship to the till as material possession of the employer. The duty is custody, not juridical possession, so estafa is not made out."
+      },
+      {
+        "choice": "C. Malversation under Article 217",
+        "why": "Malversation requires an ACCOUNTABLE PUBLIC OFFICER. Mika is a private employee."
+      },
+      {
+        "choice": "D. Simple Theft under Article 308",
+        "why": "Simple theft omits the qualifying circumstance; the employer's confidence, gravely abused, is exactly what raises the offense to Article 310."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Mika had been authorized to collect payments from customers, deposit them in the company bank, and she instead kept a collection for herself.",
+      "answer": "The offense could be Estafa under Article 315(1)(b), and the theory in jurisprudence treats diversion of collected funds under an explicit duty to deposit/return as misappropriation with prejudice.",
+      "why": "The changed fact gives her a duty with a legal obligation to return/deposit, which is the hallmark of juridical possession."
+    },
+    "tags": [
+      "Art. 310",
+      "Art. 315",
+      "Grave abuse of confidence",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — aligned with Vallente 2025F Q28 (Qualified Theft) and the KPB possession-rule emphasis",
+    "relatedCrimeIds": [
+      "RPC-310",
+      "RPC-308",
+      "RPC-315"
+    ]
+  },
+  {
+    "id": "PQ-016",
+    "level": 3,
+    "module": "Module 3 — Property Crimes: Theft, Estafa, Robbery (Arts. 293, 294, 308, 310, 315)",
+    "topic": "Theft (Art. 308) — Article 332 exempting circumstance",
+    "question": "Jason, heavily addicted to shabu and out of money, visited his brother's house. The house help let him in. While pretending to use the bathroom, he entered his brother's room and took P1,000 from the drawer. What is his criminal liability?",
+    "choices": [
+      "A. No liability, because the theft was committed against a brother",
+      "B. Swindling under Article 315",
+      "C. Robbery under Article 293",
+      "D. Theft under Article 308, subject to the exemption of Article 332 unless the circumstances negate the relationship or the property was taken with the use of force"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "answer": "1. ANSWER: D — Theft under Article 308 (the taking is complete), with the Article 332 exemption as the critical follow-up issue. The answer in the uploaded model exam marks the crime as Theft, but this deck flags that the degree of relationship and Article 332 must be addressed expressly.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 308 defines Theft. Article 332 provides: \"No criminal, but only civil liability, shall result from the commission of the crime of theft, swindling or malicious mischief committed or caused mutually by the following persons: 1. Spouses, ascendants and descendants, or relatives by affinity in the same line; 2. The widowed spouse with respect to the property which belonged to the deceased spouse before the same shall have passed into the possession of another; 3. Brothers and sisters and brothers-in-law and sisters-in-law, if living together.\"",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Theft — (1) taking of personal property; (2) belonging to another; (3) with intent to gain; (4) without the owner's consent; (5) without violence/intimidation or force upon things. For Article 332 (siblings) — (1) the offender and the offended party are brothers or sisters; and (2) they are LIVING TOGETHER.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The elements of Theft are all present; the taking was without consent, without violence, and with intent to gain. The decisive fact is the relationship: the offender is the owner's brother. But Article 332 requires that they be LIVING TOGETHER. If the brother is merely a visitor from another household, the exemption does not apply on its face and needs express verification against the fact of cohabitation.",
+      "conclusion": "5. SHORT CONCLUSION: Theft under Article 308 is committed; whether Article 332 extinguishes criminal liability depends on whether the brothers were living together.",
+      "memoryAid": "6. MEMORY AID: \"Sibling theft: civil only — but only if living together.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. No liability, because the theft was committed against a brother",
+        "why": "Too absolute. Article 332 exempts from CRIMINAL liability only when the statutory relationship exists AND, for brothers and sisters, they are living together. It does not automatically erase the offense."
+      },
+      {
+        "choice": "B. Swindling under Article 315",
+        "why": "There was no deceit and no transfer of property induced by false pretenses; the offender simply took the money."
+      },
+      {
+        "choice": "C. Robbery under Article 293",
+        "why": "No violence, intimidation, or force upon things was employed. Entering through a door opened by the house help is not force upon things."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the brothers were not living together and Jason pushed the house help aside to enter the room.",
+      "answer": "Article 332 would be unavailable and the taking may escalate to Robbery (Art. 293/294) because force was used.",
+      "why": "The changed facts (a) remove the cohabitation requirement of Article 332 and (b) introduce force, which converts the taking into robbery."
+    },
+    "tags": [
+      "Art. 308",
+      "Art. 332",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2018F MCQ #27 (Jason, brother's P1,000)",
+    "relatedCrimeIds": [
+      "RPC-308",
+      "RPC-332",
+      "RPC-293"
+    ]
+  },
+  {
+    "id": "PQ-017",
+    "level": 4,
+    "module": "Module 3 — Property Crimes: Theft, Estafa, Robbery (Arts. 293, 294, 308, 310, 315)",
+    "topic": "Theft vs. Robbery with Homicide — intent at inception",
+    "question": "Kendrick's car ran out of fuel on the highway. He flagged down a motorist, stabbed him, pushed the body into a ditch, and drove off with the car. He later claimed he only wanted the vehicle. What crime did he commit?",
+    "choices": [
+      "A. Theft under Article 308",
+      "B. Robbery with Homicide under Article 294, paragraph 1",
+      "C. Homicide or Murder only, with the taking of the car as an afterthought",
+      "D. Carnapping under R.A. 6539 only"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Robbery with Homicide under Article 294, paragraph 1, RPC (or carnapping with homicide under R.A. 6539 as a special complex crime, since a motor vehicle is involved).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 294, paragraph 1 penalizes robbery with homicide where \"by reason or on the occasion\" of the robbery a homicide is committed. The controlling question is the ORIGINAL CRIMINAL DESIGN: if the intent to take property existed from the start and violence was the means, the killing is integrated into the special complex crime. If the killing came first and the taking was an afterthought, they are separate crimes. Where the property taken is a motor vehicle, R.A. 6539 (Anti-Carnapping Act) creates the special complex crime of carnapping with homicide, with a higher penalty (see also R.A. 10883).",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Robbery with Homicide — (1) taking of personal property belonging to another; (2) with intent to gain; (3) by means of violence against or intimidation of persons; (4) homicide is committed by reason or on the occasion of the robbery. For carnapping with homicide, the property taken is a motor vehicle and the taking is with intent to gain, with the killing on the occasion.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The taking (the car) was the purpose from the very beginning — Kendrick needed a vehicle. He used violence (stabbing) as the means. The killing occurred on the occasion of the taking. All elements are present. The decisive fact is that the design to take preceded or coincided with the violence; there is no afterthought.",
+      "conclusion": "5. SHORT CONCLUSION: The crime is Robbery with Homicide under Article 294(1), or Carnapping with Homicide under R.A. 6539, not simple Theft.",
+      "memoryAid": "6. MEMORY AID: \"Take first, kill during = special complex; kill first, take after = separate.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Theft under Article 308",
+        "why": "Theft requires the absence of violence against persons. Stabbing the motorist negates that element entirely."
+      },
+      {
+        "choice": "C. Homicide or Murder only, with the taking of the car as an afterthought",
+        "why": "This would be correct only if the offender formed the intent to take after the killing. The facts show the design to take the vehicle as the very reason for the attack."
+      },
+      {
+        "choice": "D. Carnapping under R.A. 6539 only",
+        "why": "Where a homicide is committed on the occasion, the special complex crime of carnapping with homicide is charged, not simple carnapping."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Kendrick killed the motorist in a road rage altercation and only afterwards noticed the keys in the ignition and drove away.",
+      "answer": "The crimes would then be Homicide (or Murder) and Theft — separately punishable.",
+      "why": "The changed fact moves the intent to take AFTER the killing, which breaks the unity required for the special complex crime."
+    },
+    "tags": [
+      "Art. 294",
+      "Art. 308",
+      "R.A. 6539",
+      "Level 4"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2021F Q5 (Kendrick, South Superhighway)",
+    "relatedCrimeIds": [
+      "RPC-294",
+      "RPC-308",
+      "SPL"
+    ]
+  },
+  {
+    "id": "PQ-018",
+    "level": 2,
+    "module": "Module 3 — Property Crimes: Theft, Estafa, Robbery (Arts. 293, 294, 308, 310, 315)",
+    "topic": "Estafa (Art. 315) — abuse of confidence vs. deceit",
+    "question": "Jean, an LTFRB officer, offered Rogelio a taxicab franchise for P175,000. Rogelio paid in her office and submitted the documents for a certificate of public convenience. No CPC ever issued despite follow-ups. What crime should the prosecutor file?",
+    "choices": [
+      "A. Estafa under Article 315, paragraph 2(a), by false pretenses",
+      "B. Estafa under Article 315, paragraph 1(b), by misappropriation",
+      "C. Direct Bribery under Article 210",
+      "D. Violation of R.A. 3019 only"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "answer": "1. ANSWER: A — Estafa under Article 315, paragraph 2(a), by false pretenses or fraudulent acts executed prior to or simultaneously with the commission of the fraud.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 315(2)(a): Estafa is committed by \"using fictitious name, or falsely pretending to possess power, influence, qualifications, property, credit, agency, business or imaginary transactions, or by means of other similar deceits.\" The offender must have made the false representation prior to or simultaneously with the delivery of the thing, and the defraudation must cause damage.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) The offender makes a false pretense or fraudulent representation as to his power, influence, qualifications, property, credit, agency, or business; (2) the representation is made prior to or simultaneously with the delivery of the thing or money; (3) the offended party relies on the representation and delivers the money/property; (4) the defraudation causes damage or prejudice.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 is satisfied — Jean represented that she could deliver a franchise (power/influence/agency). Element 2 is satisfied — the offer and representation were made before Rogelio paid. Element 3 is satisfied — Rogelio relied and delivered P175,000 and documents. Element 4 is satisfied — no CPC was ever issued and the money was never returned. The decisive fact is the PRE-EXISTING misrepresentation, which is the hallmark of estafa by deceit rather than by mere abuse of confidence.",
+      "conclusion": "5. SHORT CONCLUSION: The proper charge is Estafa under Article 315, paragraph 2(a), RPC.",
+      "memoryAid": "6. MEMORY AID: \"Lie first, then take the money = 315(2)(a).\""
+    },
+    "distractors": [
+      {
+        "choice": "B. Estafa under Article 315, paragraph 1(b), by misappropriation",
+        "why": "Article 315(1)(b) requires that the offender received the property in trust or under a duty to return it. The crux here is the prior false representation, which is paragraph 2(a), not abuse of confidence."
+      },
+      {
+        "choice": "C. Direct Bribery under Article 210",
+        "why": "Bribery requires an agreement to perform or omit an official act in consideration of a gift or promise. The facts involve a purported franchise transaction, not a quid pro quo for a specific official act."
+      },
+      {
+        "choice": "D. Violation of R.A. 3019 only",
+        "why": "R.A. 3019 requires an element of bad faith or manifest partiality in the performance of official functions along with causing undue injury or giving unwarranted benefit. The specific penal provision for the deceit is Estafa, and administrative/anti-graft liability may be additional, not exclusive."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Rogelio had actually been issued the CPC, then entrusted Jean with P175,000 to pay the LTO registration fees, and she spent it.",
+      "answer": "The crime would become Estafa under Article 315, paragraph 1(b), or Qualified Theft depending on the nature of the possession.",
+      "why": "The changed fact removes the false pretense and introduces a trust/obligation to return, which shifts the theory to misappropriation."
+    },
+    "tags": [
+      "Art. 315",
+      "Art. 210",
+      "Level 2"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2018F Essay Q2 (Rogelio v. Jean, LTFRB franchise)",
+    "relatedCrimeIds": [
+      "RPC-315",
+      "RPC-210",
+      "SPL"
+    ]
+  },
+  {
+    "id": "PQ-019",
+    "level": 3,
+    "module": "Module 3 — Property Crimes: Theft, Estafa, Robbery (Arts. 293, 294, 308, 310, 315)",
+    "topic": "Estafa (Art. 315, 2[d]) vs. B.P. Blg. 22",
+    "question": "Dale issued a check to a supplier as payment for goods delivered that same day. The check was dishonored for insufficient funds. The supplier wants to file Estafa under Article 315, paragraph 2(d), and also a B.P. Blg. 22 case. Which is correct?",
+    "choices": [
+      "A. Only Estafa may be filed; B.P. 22 is absorbed",
+      "B. Only B.P. 22 may be filed; Estafa is barred",
+      "C. Both may be filed, because Estafa is a mala in se offense requiring deceit and damage while B.P. 22 is mala prohibita and the two are distinct offenses with different elements",
+      "D. Neither may be filed without prior demand"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "answer": "1. ANSWER: C — Both Estafa under Article 315(2)(d) and B.P. Blg. 22 may be prosecuted, subject to the elements of each.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 315(2)(d) penalizes the issuance of a check in payment of an obligation contracted at the time the check was issued, where the drawer fails to deposit funds to cover it, causing damage — a mala in se offense requiring deceit. B.P. Blg. 22 penalizes the mere making or drawing and issuing of a check without sufficient funds or credit — a mala prohibita offense requiring only the fact of dishonor and lack of funds, with knowledge. Under Lozano v. Martinez, 146 SCRA 323, the two offenses are distinct and may be prosecuted separately without violating double jeopardy.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 315(2)(d) — (1) the offender issues a check in payment of a pre-existing obligation; (2) the check is later dishonored for insufficient funds; (3) the offender fails to deposit funds to cover it after notice; (4) there is damage to the payee. B.P. 22 — (1) a check is drawn and issued for value; (2) the drawer knows at the time of issuance that he has insufficient funds; (3) the check is dishonored; (4) the drawer fails to pay within three days of notice.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The check was issued in payment of goods delivered that same day — an obligation contemporaneous with issuance, which is the Article 315(2)(d) situation. The dishonor for insufficient funds satisfies the B.P. 22 element of insufficient funds at issuance. Since the elements and the nature (mala in se vs. mala prohibita) differ, both may be filed. The decisive fact is that the check was issued SIMULTANEOUSLY with the obligation.",
+      "conclusion": "5. SHORT CONCLUSION: Both Estafa and B.P. Blg. 22 may be filed, provided each offense's elements are established.",
+      "memoryAid": "6. MEMORY AID: \"Mala in se + mala prohibita = two cases, no double jeopardy.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Only Estafa may be filed; B.P. 22 is absorbed",
+        "why": "B.P. 22 is a separate special law; it is not absorbed by Estafa and has no double jeopardy bar."
+      },
+      {
+        "choice": "B. Only B.P. 22 may be filed; Estafa is barred",
+        "why": "Estafa 2(d) is committed contemporaneously with the issuance, where deceit and damage exist. Choosing B.P. 22 alone does not extinguish the Estafa."
+      },
+      {
+        "choice": "D. Neither may be filed without prior demand",
+        "why": "A demand is required for the misappropriation theory in Article 315(1)(b), not for Article 315(2)(d) or B.P. 22, which turn on dishonor and notice of dishonor."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the check was issued to pay a debt contracted three months earlier.",
+      "answer": "Only B.P. Blg. 22 would apply; there is no Estafa under Article 315(2)(d) for a pre-existing debt.",
+      "why": "The changed fact shifts the check from contemporaneous payment to payment of a pre-existing obligation, which excludes Article 315(2)(d)."
+    },
+    "tags": [
+      "Art. 315",
+      "B.P. 22",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — integrates the KPB/Bar emphasis on Estafa vs. B.P. 22 (see also Vallente 2018F MCQ #8 distractor set)",
+    "relatedCrimeIds": [
+      "RPC-315",
+      "SPL"
+    ]
+  },
+  {
+    "id": "PQ-020",
+    "level": 5,
+    "module": "Module 3 — Property Crimes: Theft, Estafa, Robbery (Arts. 293, 294, 308, 310, 315)",
+    "topic": "Theft (Art. 308) vs. Robbery (Art. 293) — force upon things / violence upon persons",
+    "question": "Tasio smashed the padlock of a closed sari-sari store at midnight, entered through the door, and took P15,000 from the counter. The store owner was asleep in the adjacent room and was not seen. What crime did Tasio commit?",
+    "choices": [
+      "A. Theft under Article 308",
+      "B. Robbery under Article 293, by force upon things",
+      "C. Trespass to dwelling merged with Theft",
+      "D. Robbery with Intimidation of Persons under Article 294, paragraph 5"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Robbery under Article 293, RPC, by force upon things.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 293: \"Any person who, with intent to gain, shall take any personal property belonging to another, by means of violence against or intimidation of any person, or using force upon anything, shall be guilty of robbery.\" Breaking a padlock and entering a store through a door is force upon things under Article 299(a) — breaking doors, windows, locks, and similar barriers.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Robbery (Art. 293) — (1) taking of personal property; (2) belonging to another; (3) with intent to gain; (4) by means of violence against or intimidation of persons, or force upon things. Art. 299(a) — robbery by entering a closed place through an opening not intended for entrance, or by breaking a door/window/lock.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1–3 are satisfied. For element 4, the padlock was smashed — this is force upon things. There was no violence against any person, so Article 294(5) is not the right mode. The decisive fact is the breaking of the padlock and the closed place; absent that, taking property from an open store would be theft.",
+      "conclusion": "5. SHORT CONCLUSION: Tasio committed Robbery with Force Upon Things under Articles 293 and 299, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Break in = force upon things = Robbery; walk in = Theft.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Theft under Article 308",
+        "why": "Theft expressly requires the taking to be done WITHOUT violence against or intimidation of persons AND WITHOUT force upon things. Smashing a padlock satisfies force upon things."
+      },
+      {
+        "choice": "C. Trespass to dwelling merged with Theft",
+        "why": "The force upon things used to enter is the very element that makes the taking robbery; it is not a separate trespass."
+      },
+      {
+        "choice": "D. Robbery with Intimidation of Persons under Article 294, paragraph 5",
+        "why": "There was no victim present and no intimidation of any person; that mode requires violence against or intimidation of persons."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the store was open, the owner was present behind the counter, and Tasio grabbed the money and ran without any force or threat.",
+      "answer": "The crime would be Theft under Article 308, RPC.",
+      "why": "Removing the force upon things and the violence/intimidation removes the robbery element, leaving the taking of personal property without consent."
+    },
+    "tags": [
+      "Art. 293",
+      "Art. 299",
+      "Art. 308",
+      "Level 5"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-293",
+      "RPC-299",
+      "RPC-308"
+    ]
+  }
+]

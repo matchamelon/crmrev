@@ -1,0 +1,413 @@
+[
+  {
+    "id": "PQ-053",
+    "level": 2,
+    "module": "Module 9 — Stages of Execution (Art. 6)",
+    "topic": "Attempted vs. frustrated homicide",
+    "question": "A shot B five times at close range, hitting him twice in the chest. A believed B was dead and left. B survived because of emergency surgery. What stage was reached?",
+    "choices": [
+      "A. Attempted homicide",
+      "B. Frustrated homicide",
+      "C. Consummated homicide",
+      "D. Attempted murder"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Frustrated homicide (or frustrated murder, depending on the qualifying circumstances actually established).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 6, RPC: a felony is frustrated when the offender performs all the acts of execution which would produce the felony as a consequence but which, nevertheless, do not produce it by reason of causes independent of the will of the perpetrator. Jurisprudence (People v. Sy Pio) requires that the wound inflicted be mortal — otherwise the offense is only attempted.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Frustrated homicide — (1) the offender performs all the acts of execution; (2) the felony is not produced; (3) the non-production is due to a cause independent of the offender's will; (4) the injury inflicted is of a character that would have caused death had it not been for a timely intervention or an independent cause.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: All acts of execution were performed — five shots fired at close range with two chest hits (element 1). Death was not produced (element 2). The reason was emergency medical intervention, an independent cause (element 3). The two chest wounds are, on the facts, potentially fatal and required surgery (element 4). The decisive fact is the mortal nature of the wounds combined with the completion of every act of execution.",
+      "conclusion": "5. SHORT CONCLUSION: The stage is frustrated, not attempted, because the wounds were mortal and all acts were performed.",
+      "memoryAid": "6. MEMORY AID: \"All acts done + mortal wound + survived = frustrated.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Attempted homicide",
+        "why": "Attempt requires that NOT all acts of execution were performed or that some external cause prevented completion before the last act. Here every act was performed and the wound was mortal."
+      },
+      {
+        "choice": "C. Consummated homicide",
+        "why": "Consummation requires the death of the victim, which did not occur."
+      },
+      {
+        "choice": "D. Attempted murder",
+        "why": "The facts establish a completed series of acts with a mortal wound, so attempted murder understates the stage."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose only one of the five shots struck the victim in the arm.",
+      "answer": "The stage would be attempted homicide, because the wound would not be mortal and the felony was not produced for reasons that show the act could not have caused death.",
+      "why": "The change removes the mortal character of the injury, which is precisely what distinguishes frustrated from attempted."
+    },
+    "tags": [
+      "Art. 6",
+      "Art. 249",
+      "Frustrated",
+      "Level 2"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-249",
+      "RPC-248"
+    ]
+  },
+  {
+    "id": "PQ-054",
+    "level": 3,
+    "module": "Module 9 — Stages of Execution (Art. 6)",
+    "topic": "No frustrated theft (Valenzuela)",
+    "question": "A slipped his hand into B's bag, pulled out a wallet, and was immediately collared by a security guard three meters away. What crime and stage?",
+    "choices": [
+      "A. Frustrated theft",
+      "B. Consummated theft",
+      "C. Attempted theft",
+      "D. Robbery"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Consummated theft.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Theft is consummated the moment the offender obtains physical or juridical possession of the property, with intent to gain and without the owner's consent, even if he is immediately caught. Valenzuela v. People, G.R. No. 160188, holds that there is NO frustrated theft under Philippine law.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) taking of personal property; (2) belonging to another; (3) with intent to gain; (4) without the owner's consent; (5) without violence against or intimidation of persons or force upon things.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The wallet was extracted from the bag — the offender obtained possession (element 1). It belonged to B (element 2). Intent to gain is presumed (element 3). There was no consent (element 4) and no violence or force upon things (element 5). The subsequent apprehension does not undo the consummation. There is no frustrated theft in any event.",
+      "conclusion": "5. SHORT CONCLUSION: Theft is consummated.",
+      "memoryAid": "6. MEMORY AID: \"Wallet out = consummated theft. No frustrated theft.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Frustrated theft",
+        "why": "Valenzuela v. People abolished the frustrated stage of theft; the choice does not exist in Philippine law."
+      },
+      {
+        "choice": "C. Attempted theft",
+        "why": "Attempt would require that the offender did NOT obtain possession. He did."
+      },
+      {
+        "choice": "D. Robbery",
+        "why": "No violence, intimidation, or force upon things was used."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the guard grabbed the offender's wrist before the wallet left the bag.",
+      "answer": "The crime would be ATTEMPTED theft, because possession was never obtained.",
+      "why": "The one change prevents the completion of the taking, which is the act that consummates theft."
+    },
+    "tags": [
+      "Art. 308",
+      "Valenzuela",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — tests the Valenzuela rule",
+    "relatedCrimeIds": [
+      "RPC-308",
+      "RPC-310"
+    ]
+  },
+  {
+    "id": "PQ-055",
+    "level": 4,
+    "module": "Module 9 — Stages of Execution (Art. 6)",
+    "topic": "No frustrated rape (Orita)",
+    "question": "A forcibly removed B's clothes, pinned her down, and positioned himself, but B kicked him and escaped before any penetration occurred. What crime and stage?",
+    "choices": [
+      "A. Frustrated rape",
+      "B. Attempted rape",
+      "C. Acts of Lasciviousness",
+      "D. Consummated rape by sexual assault"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Attempted rape.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Rape is consummated by the slightest penetration of the labia majora. People v. Orita holds that there is NO frustrated rape. Where the offender commences the act of sexual intercourse but penetration is not achieved, the crime is attempted rape.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Rape under Article 266-A(1)(a) — (1) the offender is a man; (2) he has carnal knowledge of a woman; (3) the carnal knowledge is accomplished by force or intimidation. For ATTEMPTED rape: the offender commenced the acts of execution but penetration was not achieved.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The offender is a man (element 1). Force was used — pinning the victim down (element 3). Carnal knowledge, however, was NOT achieved; there was no penetration (element 2 fails). Because the acts of execution had begun but not completed, and no penetration occurred, the offense is attempted rape. Frustrated rape does not exist.",
+      "conclusion": "5. SHORT CONCLUSION: The crime is attempted rape, not frustrated rape.",
+      "memoryAid": "6. MEMORY AID: \"No penetration, no consummation; and no frustrated rape at all.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Frustrated rape",
+        "why": "Orita expressly rules out frustrated rape. The choice is legally unavailable."
+      },
+      {
+        "choice": "C. Acts of Lasciviousness",
+        "why": "Article 336 applies only where the acts do not amount to rape. Here the offender commenced the act of intercourse itself — the intent and execution reached the rape level."
+      },
+      {
+        "choice": "D. Consummated rape by sexual assault",
+        "why": "Sexual assault under Article 266-A(2) requires insertion of the penis into another's mouth or of any instrument/object into the genital or anal orifice. Neither is alleged."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the slightest penetration of the labia occurred before the victim escaped.",
+      "answer": "The crime would become CONSUMMATED rape.",
+      "why": "The one change — the slightest penetration — is exactly the act that consummates rape."
+    },
+    "tags": [
+      "Art. 266-A",
+      "Orita",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — tests the Orita rule",
+    "relatedCrimeIds": [
+      "RPC-266-A",
+      "RPC-336"
+    ]
+  },
+  {
+    "id": "PQ-056",
+    "level": 3,
+    "module": "Module 9 — Stages of Execution (Art. 6)",
+    "topic": "Spontaneous desistance",
+    "question": "A pointed a gun at B, cocked it, and was about to fire when he changed his mind, lowered the weapon, and walked away. What is A's liability?",
+    "choices": [
+      "A. Attempted homicide",
+      "B. Frustrated homicide",
+      "C. No criminal liability for the intended homicide, absent another offense already committed (such as grave threats or illegal possession of firearms)",
+      "D. Consummated grave threats only"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "answer": "1. ANSWER: C — No criminal liability for the intended homicide because of spontaneous desistance, subject to any separate offense already consummated.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 6 requires that the non-performance of all acts of execution, in the case of an attempt, be due to a cause other than the offender's own spontaneous desistance. Where the offender voluntarily desists, the attempt is not punishable. However, acts already committed — such as a consummated grave threat or illegal possession of a firearm — remain punishable on their own.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: For attempt — (1) the offender commences the commission of the felony directly by overt acts; (2) he does not perform all the acts of execution which should produce the felony; (3) the non-performance is NOT due to his own spontaneous desistance. Element 3 is what fails here.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The offender commenced execution (element 1), did not complete it (element 2), but the reason was his own change of mind (element 3 fails). The decisive fact is the VOLUNTARINESS of the desistance. Any completed independent offense remains chargeable.",
+      "conclusion": "5. SHORT CONCLUSION: No liability for attempted homicide; only any consummated independent offense.",
+      "memoryAid": "6. MEMORY AID: \"Change of heart = no attempt; but what you already finished still counts.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Attempted homicide",
+        "why": "Attempt requires the non-completion to be caused by something other than the offender's own desistance. Here the desistance was spontaneous."
+      },
+      {
+        "choice": "B. Frustrated homicide",
+        "why": "Frustrated requires that all acts of execution were performed. They were not."
+      },
+      {
+        "choice": "D. Consummated grave threats only",
+        "why": "This may be correct as to the threat itself, but it is stated as though the analysis stops there; the question asks about liability for the intended homicide, which is extinguished by desistance."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose A pulled the trigger but the gun jammed.",
+      "answer": "The crime becomes ATTEMPTED homicide, because the non-completion was due to an external cause rather than desistance.",
+      "why": "The one change replaces the voluntary desistance with an external cause, which is the element that converts the situation into an attempt."
+    },
+    "tags": [
+      "Art. 6",
+      "Desistance",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-249",
+      "RPC-282"
+    ]
+  },
+  {
+    "id": "PQ-057",
+    "level": 4,
+    "module": "Module 9 — Stages of Execution (Art. 6)",
+    "topic": "Formal crimes have no stages",
+    "question": "A sent B a text message: 'I will burn your house tonight.' B ignored it. A did nothing further. What crime and stage?",
+    "choices": [
+      "A. Attempted arson",
+      "B. Consummated grave threats, with no attempted or frustrated stage available",
+      "C. Frustrated grave threats",
+      "D. No crime"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Consummated grave threats under Article 282; a formal crime has no attempted or frustrated stages.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 282 penalizes any person who threatens another with a wrong amounting to a crime. The offense is consummated by the making of the threat, whether or not the condition is attained and whether or not the threat is carried out. Formal crimes are consummated by the act itself and are not divisible into stages.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the offender threatens another with a wrong; (2) the wrong amounts to a crime; (3) the threat is made with deliberate intent (or, where made in the heat of anger without persistence, the lesser Article 285 applies).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: A wrong was threatened (burning a house) — elements 1 and 2 are satisfied because arson is a crime. The threat was made deliberately by text — element 3 is satisfied. The threat itself consummates the offense. Because grave threats is a formal crime, there is no attempted or frustrated version.",
+      "conclusion": "5. SHORT CONCLUSION: Consummated grave threats.",
+      "memoryAid": "6. MEMORY AID: \"The threat IS the crime; no stages.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Attempted arson",
+        "why": "No act of execution of arson was performed; arson was merely threatened, and the threat is itself a distinct formal crime."
+      },
+      {
+        "choice": "C. Frustrated grave threats",
+        "why": "Formal crimes are consummated by the act; frustrated is impossible."
+      },
+      {
+        "choice": "D. No crime",
+        "why": "The threat of a crime, deliberately made, is itself punished by Article 282."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose A had actually bought gasoline and was caught at B's gate carrying it.",
+      "answer": "The charge would shift toward attempted arson (acts of execution commenced), while the threat itself remains a separate formal crime already consummated.",
+      "why": "The one change moves the conduct from a pure threat to acts of execution toward the threatened crime."
+    },
+    "tags": [
+      "Art. 282",
+      "Art. 6",
+      "Formal crime",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-282",
+      "RPC-320"
+    ]
+  },
+  {
+    "id": "PQ-058",
+    "level": 5,
+    "module": "Module 9 — Stages of Execution (Art. 6)",
+    "topic": "Robbery with homicide — no stages, and the intent problem",
+    "question": "Three men planned to rob a jewelry store. They entered, shot the guard dead, and fled empty-handed because the safe was locked. What crimes were committed?",
+    "choices": [
+      "A. Attempted robbery only",
+      "B. Robbery with homicide (consummated as to the killing and the special complex crime) plus an analysis of whether the robbery itself was consummated or merely attempted",
+      "C. Homicide only",
+      "D. Frustrated robbery with homicide"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Robbery with homicide is the appropriate charge, with careful analysis of the consummation of the robbery and the killing.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 294(1) penalizes robbery with homicide where a homicide is committed by reason or on the occasion of the robbery. The crime is a SPECIAL COMPLEX CRIME and is not divisible into stages as such. Jurisprudence holds that when a killing is committed on the occasion of a robbery, the special complex crime is consummated even if the robbery itself was not completed, provided the original design was to rob and the killing was by reason or on the occasion of the robbery.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) taking of personal property; (2) belonging to another; (3) with intent to gain; (4) by means of violence against or intimidation of persons; (5) homicide is committed by reason or on the occasion of the robbery. For the special complex crime, the controlling intent is the ROBBERY — the taking must be the design from the outset.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The original design was to rob (the plan to take jewelry from the store). Violence was used — the guard was shot. The homicide was committed by reason or on the occasion of the robbery. That the safe was locked and the men fled empty-handed affects the completeness of the robbery as a separate taking, but the special complex crime of robbery with homicide is established because the killing was on the occasion of the robbery. The decisive fact is the ORIGINAL ROBBERY DESIGN.",
+      "conclusion": "5. SHORT CONCLUSION: The crime is robbery with homicide; there is no frustrated robbery with homicide.",
+      "memoryAid": "6. MEMORY AID: \"Robbery design + death on occasion = special complex, no stages.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Attempted robbery only",
+        "why": "This ignores the killing, which converts the offense into the special complex crime under Article 294(1)."
+      },
+      {
+        "choice": "C. Homicide only",
+        "why": "This ignores the original design to rob and the fact that the killing occurred by reason of the robbery."
+      },
+      {
+        "choice": "D. Frustrated robbery with homicide",
+        "why": "Special complex crimes are not divided into stages; there is no such offense as frustrated robbery with homicide."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the men had a grudge against the guard, killed him first, and only afterwards decided to take jewelry from the display cases.",
+      "answer": "The crime changes to Homicide (or Murder) plus Theft, charged separately.",
+      "why": "The one changed fact moves the intent to take AFTER the killing, which defeats the special complex crime."
+    },
+    "tags": [
+      "Art. 294",
+      "Special complex crime",
+      "Level 5"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-294",
+      "RPC-249",
+      "RPC-308"
+    ]
+  },
+  {
+    "id": "PQ-059",
+    "level": 3,
+    "module": "Module 9 — Stages of Execution (Art. 6)",
+    "topic": "Estafa — stage when damage does not occur",
+    "question": "A induced B to invest P500,000 in a non-existent business. B withdrew the cash and delivered it to A's office reception area, but the office manager grew suspicious and refused to release the funds to A. What stage was reached?",
+    "choices": [
+      "A. No crime",
+      "B. Attempted estafa",
+      "C. Frustrated estafa",
+      "D. Consummated estafa"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Attempted estafa.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Estafa requires damage or prejudice to the offended party as an element. Where the deceit is executed but the damage is not produced because of a cause independent of the offender's will, the felony is at most attempted (if some acts remain) or frustrated (if all acts were performed but damage did not result). The distinction turns on the completeness of the acts of execution.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Estafa under Article 315(2)(a) — (1) a false pretense; (2) made prior to or simultaneously with delivery; (3) reliance by the offended party; (4) delivery causing damage. The damage element is essential.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1 and 2 are satisfied; B relied (element 3) and delivered the cash to the office. Damage, however, was not produced — the manager withheld the funds. Because the offender had not yet obtained the money and had not completed every act necessary to cause the damage, the offense is attempted estafa. The decisive fact is the absence of damage.",
+      "conclusion": "5. SHORT CONCLUSION: Attempted estafa.",
+      "memoryAid": "6. MEMORY AID: \"No damage, no consummated estafa.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. No crime",
+        "why": "The deceit was fully executed and the victim delivered the funds in reliance on it; the situation is an attempt, not a lawful transaction."
+      },
+      {
+        "choice": "C. Frustrated estafa",
+        "why": "Frustrated requires that ALL acts of execution be performed. Here the offender had not completed the acts needed to obtain the funds or cause the damage."
+      },
+      {
+        "choice": "D. Consummated estafa",
+        "why": "Consummation requires the damage element, which was not produced because the manager withheld the money."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the receptionist had actually handed the P500,000 to A before the manager intervened.",
+      "answer": "The crime becomes CONSUMMATED estafa, because A obtained the money and caused the damage.",
+      "why": "The one change produces the damage that consummates the offense."
+    },
+    "tags": [
+      "Art. 315",
+      "Art. 6",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "RPC-315",
+      "RPC-318"
+    ]
+  },
+  {
+    "id": "PQ-060",
+    "level": 5,
+    "module": "Module 9 — Stages of Execution (Art. 6)",
+    "topic": "Complex crimes and stages — compound crime",
+    "question": "A threw a single hand grenade into a room full of people. Three died and two were seriously injured. What crime and stage?",
+    "choices": [
+      "A. Multiple murder and multiple frustrated murder, charged separately",
+      "B. The complex crime of multiple murder with multiple frustrated or attempted murder under Article 48, consummated as a whole",
+      "C. Attempted murder only",
+      "D. Three separate murders with separate physical injuries, but no complex crime"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — A complex crime under Article 48 (compound crime) resulted from a single act producing multiple grave felonies.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 48, first clause: when a single act constitutes two or more grave or less grave felonies, a complex crime is formed and the penalty for the most serious crime is imposed in its maximum period. People v. Guillen recognizes multiple murder with multiple frustrated/attempted murder as a compound crime where a single explosive device causes multiple deaths and injuries.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: For Article 48 compound — (1) a single act is performed; (2) the single act produces two or more grave felonies, or one or more grave and one or more less grave felonies, or two or more less grave felonies. The single act here is the throwing of one grenade.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: There was a single act — one grenade (element 1). It produced three deaths (grave felonies) and two serious injuries (less grave felonies) (element 2). Both elements are present, so a compound crime results. The decisive fact is the SINGLE ACT; had the offender fired multiple bursts, there would be multiple acts and no compound crime.",
+      "conclusion": "5. SHORT CONCLUSION: A complex crime of multiple murder with multiple frustrated/attempted murder under Article 48.",
+      "memoryAid": "6. MEMORY AID: \"One act, many grave felonies = Art. 48 compound.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Multiple murder and multiple frustrated murder, charged separately",
+        "why": "Article 48 requires that the single act's multiple consequences be compounded into one crime, not charged separately."
+      },
+      {
+        "choice": "C. Attempted murder only",
+        "why": "Three deaths were produced, so the offense is consummated as to those victims."
+      },
+      {
+        "choice": "D. Three separate murders with separate physical injuries, but no complex crime",
+        "why": "The single-act requirement is satisfied, so Article 48 applies. Separate charging would violate the rule."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the offender fired a submachine gun in short bursts, killing three and injuring two.",
+      "answer": "The crime is no longer a compound crime; each victim's killing may be charged as a separate count of murder, because there were multiple distinct acts.",
+      "why": "The one change — multiple distinct acts — removes the single-act requirement of Article 48."
+    },
+    "tags": [
+      "Art. 48",
+      "Compound crime",
+      "Level 5"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — uses Guillen and Tabaco",
+    "relatedCrimeIds": [
+      "RPC-248",
+      "RPC-48"
+    ]
+  }
+]

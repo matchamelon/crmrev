@@ -1,0 +1,424 @@
+[
+  {
+    "id": "PQ-045",
+    "level": 3,
+    "module": "Module 8 — Special Penal Laws",
+    "topic": "Comprehensive Dangerous Drugs Act (R.A. 9165, as amended by R.A. 10640)",
+    "question": "Police received a tip that Aliangan had shabu in his house. Without a warrant, they entered, found 12 sachets in his bedroom, arrested him, and marked the sachets at the station the next morning. Aliangan insists the search was illegal. What is the correct legal analysis?",
+    "choices": [
+      "A. The search was valid because a tip gives probable cause for a warrantless search.",
+      "B. The search was invalid; the items are inadmissible unless an exception to the warrant requirement applies, and the chain-of-custody requirements of Section 21 of R.A. 9165 must be shown.",
+      "C. The items are admissible because illegal drugs are contraband and can never be suppressed.",
+      "D. The case automatically fails because no photographs were taken."
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — The warrantless entry and search are presumptively unreasonable; the seized sachets are inadmissible unless a recognized exception applies, and the prosecution must establish the Section 21 chain-of-custody requirements of R.A. 9165, as amended by R.A. 10640.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article III, Section 2 and Section 3(2) of the 1987 Constitution require a judicial warrant for searches and seizures, subject only to recognized exceptions (consent, plain view, exigency, incident to a lawful arrest, hot pursuit, checkpoint, customs). Section 21 of R.A. 9165, as amended by R.A. 10640, prescribes the mandatory physical inventory and photographing of seized items, and requires that the marking, inventory, and photographing be done in the presence of the accused or his representative/counsel and an elected public official, with the insulating witnesses requirement; a justifiable ground for non-compliance must be shown and the integrity of the evidence preserved.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Sec. 11, R.A. 9165 (illegal possession) — (1) the accused is in possession of a prohibited drug; (2) the possession is not authorized by law; (3) the accused freely and consciously possessed the drug (animus possidendi); plus (4) the corpus delicti is established with an unbroken chain of custody.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: A bare tip is not a warrant exception for a search of a dwelling; the entry therefore requires justification. Even if the drugs were in plain view after a lawful entry, the marking done the next morning at the station, away from the place of seizure and without the required witnesses, is a serious gap in the chain of custody. The decisive fact is the absence of both a warrant/exception AND a compliant Section 21 procedure.",
+      "conclusion": "5. SHORT CONCLUSION: The search is invalid, and the drugs are inadmissible unless a warrant exception is proved and the chain of custody is satisfactorily established.",
+      "memoryAid": "6. MEMORY AID: \"No warrant + no exception = suppress; Sec. 21 broken = corpus fails.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. The search was valid because a tip gives probable cause for a warrantless search.",
+        "why": "A tip alone does not create probable cause sufficient to dispense with a warrant for a search of a dwelling; corroboration and a recognized exception are required."
+      },
+      {
+        "choice": "C. The items are admissible because illegal drugs are contraband and can never be suppressed.",
+        "why": "The exclusionary rule applies to evidence obtained in violation of the constitutional right against unreasonable searches and seizures, regardless of the nature of the item."
+      },
+      {
+        "choice": "D. The case automatically fails because no photographs were taken.",
+        "why": "Non-compliance with Section 21 is not automatically fatal; a justifiable ground and preservation of integrity may save the case. The defect here is broader — no warrant or exception AND defective custody."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the police had a valid search warrant, and the marking and inventory were done at the house in the presence of the accused, an elected official, and a DOJ representative, with photographs taken.",
+      "answer": "Yes — the evidence would then be admissible and the possession charge would stand on a solid corpus delicti.",
+      "why": "The one change — a valid warrant plus compliant Section 21 procedure — cures both defects identified."
+    },
+    "tags": [
+      "R.A. 9165",
+      "Sec. 21",
+      "Chain of custody",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — modeled on Vallente 2016F Q4 (Aliangan)",
+    "relatedCrimeIds": [
+      "SPL-N",
+      "RPC-124",
+      "RPC-128"
+    ]
+  },
+  {
+    "id": "PQ-046",
+    "level": 4,
+    "module": "Module 8 — Special Penal Laws",
+    "topic": "Anti-Graft and Corrupt Practices Act (R.A. 3019, Sec. 3(e) and 3(h))",
+    "question": "A mayor authorized the purchase of office supplies from a company owned by his brother-in-law at prices 40% above the lowest quotation, without public bidding. There is no proof he received a kickback. What is the proper charge?",
+    "choices": [
+      "A. Plunder under R.A. 7080",
+      "B. Violation of Section 3(e) of R.A. 3019 (causing undue injury or giving unwarranted benefit through manifest partiality, evident bad faith, or gross inexcusable negligence)",
+      "C. Direct Bribery under Article 210",
+      "D. Technical Malversation under Article 220"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Violation of Section 3(e) of R.A. 3019.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 3(e), R.A. 3019: causing any undue injury to any party, including the Government, or giving any private party any unwarranted benefit, advantage or preference in the discharge of official functions through manifest partiality, evident bad faith, or gross inexcusable negligence. The elements are: (1) the offender is a public officer; (2) he performs or fails to perform an official act; (3) the act causes undue injury or gives an unwarranted benefit; (4) the act is attended by manifest partiality, evident bad faith, or gross inexcusable negligence. Receipt of a kickback is NOT an element.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: As stated above. Note that 'manifest partiality' means a clear, notorious, or plain inclination to favor one side or person; 'evident bad faith' is a breach of sworn duty through dishonesty or moral obliquity; 'gross inexcusable negligence' is a want of even slight care.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The mayor is a public officer (element 1). He authorized a purchase — an official act (element 2). The purchase at 40% above the lowest quotation without public bidding caused undue injury to the government and gave the favored supplier an unwarranted benefit (element 3). Favoring his brother-in-law's company without bidding is manifest partiality (element 4). The absence of a kickback is immaterial to Section 3(e); it would only matter for Direct Bribery or Plunder.",
+      "conclusion": "5. SHORT CONCLUSION: Violation of Section 3(e) of R.A. 3019 is the proper charge.",
+      "memoryAid": "6. MEMORY AID: \"3(e) = favor/injury, no bribe needed.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Plunder under R.A. 7080",
+        "why": "Plunder requires the amassing of ill-gotten wealth of at least P50,000,000 through a combination of criminal overt acts. A single anomalous purchase falls short."
+      },
+      {
+        "choice": "C. Direct Bribery under Article 210",
+        "why": "Direct Bribery requires an agreement to perform or omit an official act in consideration of a gift or promise. No kickback is alleged."
+      },
+      {
+        "choice": "D. Technical Malversation under Article 220",
+        "why": "Article 220 requires the diversion of public funds already appropriated for one public purpose to another; the facts show an irregular procurement, not a diversion of appropriated funds."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the mayor had actually received P200,000 from the supplier in exchange for the award.",
+      "answer": "Yes — the charge would change: Direct Bribery under Article 210, possibly with Section 3(b) of R.A. 3019 as a separate offense, and a Plunder analysis if the amounts are large enough.",
+      "why": "The one change — an actual quid pro quo — supplies the agreement element that bribery requires."
+    },
+    "tags": [
+      "R.A. 3019",
+      "Sec. 3(e)",
+      "Art. 210",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — integrates the Vallente 2018F Q5 public-officer theme",
+    "relatedCrimeIds": [
+      "SPL",
+      "RPC-210",
+      "RPC-220"
+    ]
+  },
+  {
+    "id": "PQ-047",
+    "level": 3,
+    "module": "Module 8 — Special Penal Laws",
+    "topic": "Anti-Trafficking in Persons Act (R.A. 9208, as expanded by R.A. 11862) vs. Estafa",
+    "question": "A recruiter promised 12 workers jobs in Dubai, collected P60,000 each for placement, then disappeared. Several workers were later found to have been turned over to an unlicensed employer who confiscated their passports. What charges may be filed?",
+    "choices": [
+      "A. Estafa only",
+      "B. Qualified trafficking in persons under R.A. 9208/11862 and, separately, Estafa under Article 315",
+      "C. Illegal recruitment only",
+      "D. Estafa absorbed by trafficking"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Qualified trafficking in persons under R.A. 9208 as expanded by R.A. 11862, plus a separate Estafa charge, may both be filed.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 3(a) of R.A. 9208, as expanded by R.A. 11862, defines trafficking in persons as the recruitment, transportation, transfer, harboring, adoption or receipt of persons by means of threat, use of force, deception, abuse of vulnerability, or giving of payments or benefits, for the purpose of exploitation (including forced labor or services and debt bondage). Section 6 makes the offense qualified where it involves a large number of victims. Estafa under Article 315(2)(a) requires a false pretense, reliance, and damage. Jurisprudence (People v. Gallo) treats violations of special penal laws as distinct from RPC offenses, so both may be prosecuted.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Trafficking — (1) the act of recruitment, transportation, transfer, harboring, adoption or receipt of persons; (2) the act is accomplished by any of the enumerated means (including deception and abuse of vulnerability); (3) the purpose is exploitation (prostitution, forced labor, debt bondage, slavery, removal of organs). Qualified where victims are numerous or the circumstances in Section 6 are present. Estafa — (1) false pretense; (2) prior to or simultaneous with delivery; (3) reliance; (4) damage.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1 and 2 of trafficking are satisfied by the recruitment under a false promise of work, an abuse of vulnerability and deception; element 3 is satisfied by the later turnover to an unlicensed employer and the confiscation of passports, which is forced labor/debt bondage. The number of victims (12) makes it qualified. The same false promise supplied the estafa pretense causing P60,000 damage per worker — a distinct offense under the RPC.",
+      "conclusion": "5. SHORT CONCLUSION: Qualified trafficking and Estafa may both be charged.",
+      "memoryAid": "6. MEMORY AID: \"Trafficking = act + means + purpose; false placement fee = separate Estafa.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Estafa only",
+        "why": "This ignores the recruitment-by-deception for the purpose of exploitation, which is the very definition of trafficking and carries a heavier penalty."
+      },
+      {
+        "choice": "C. Illegal recruitment only",
+        "why": "Illegal recruitment under R.A. 8042 concerns placement without a license; the facts add forced labor and passport confiscation, which bring the case within trafficking."
+      },
+      {
+        "choice": "D. Estafa absorbed by trafficking",
+        "why": "R.A. 9208 does not expressly absorb estafa, and People v. Gallo permits separate prosecutions for a special-law offense and an RPC offense with distinct elements."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the workers were in fact employed as promised, paid the promised wages, and kept their passports, but the recruiter took the placement fee and never paid the agency fee.",
+      "answer": "Yes — the trafficking charge would fail because there is no exploitation, and the case would be illegal recruitment or Estafa only.",
+      "why": "The one change removes the exploitation purpose, which is the third indispensable element of trafficking."
+    },
+    "tags": [
+      "R.A. 9208",
+      "R.A. 11862",
+      "Art. 315",
+      "Absorption",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — built on the Estafa-vs-special-law absorption rule",
+    "relatedCrimeIds": [
+      "SPL",
+      "RPC-315"
+    ]
+  },
+  {
+    "id": "PQ-048",
+    "level": 2,
+    "module": "Module 8 — Special Penal Laws",
+    "topic": "Anti-Child Abuse Law (R.A. 7610) and R.A. 11648",
+    "question": "A 15-year-old girl was touched on the breast over her clothes by her adult neighbor, without any force being used. What is the proper charge?",
+    "choices": [
+      "A. Acts of Lasciviousness under Article 336 only",
+      "B. Sexual abuse under Section 5(b) of R.A. 7610, in relation to Article 336, for lascivious conduct against a minor",
+      "C. Consented Acts of Lasciviousness under Article 339",
+      "D. No crime because there was no force"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Sexual abuse under Section 5(b) of R.A. 7610, in relation to Article 336 of the RPC, because the victim is a child (below 18) and the act is lascivious conduct.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 5(b) of R.A. 7610 penalizes the lascivious conduct of a person toward a child (defined as a person below eighteen years of age), where the act is punished under Article 336 RPC or other applicable laws. R.A. 11648 raised the age of statutory rape from twelve to sixteen but did not repeal the protective coverage of R.A. 7610 for children below 18. Consented acts of lasciviousness under Article 339 require that the victim be a female over 12 and under 18 who consents — but where the conduct is lascivious toward a child, the specific protective statute (R.A. 7610) controls.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Sec. 5(b), R.A. 7610 — (1) the offender commits acts of lasciviousness or lewd conduct; (2) the offended party is a child under 18 years of age; (3) the act is committed under the circumstances described in Article 336 or similar provisions. Article 336 — (1) lewd act; (2) lewd design; (3) any Article 266-A(1) circumstance (moral ascendancy of an adult over a minor substitutes for the circumstances in some formulations — see also People v. Larin).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The touching of the breast is a lascivious act with lewd design. The victim is 15 — a child under 18. The applicable provision is therefore Section 5(b) of R.A. 7610, not the bare Article 336, because the statute specifically protects children below 18 and prescribes a heavier penalty. The decisive fact is the victim's minority.",
+      "conclusion": "5. SHORT CONCLUSION: Sexual abuse under Section 5(b) of R.A. 7610 is the proper charge.",
+      "memoryAid": "6. MEMORY AID: \"Lewd act + child under 18 = Sec. 5(b), R.A. 7610.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Acts of Lasciviousness under Article 336 only",
+        "why": "Article 336 is the predicate offense but filing only under it ignores the protective statute which expressly covers children and imposes heavier penalties."
+      },
+      {
+        "choice": "C. Consented Acts of Lasciviousness under Article 339",
+        "why": "Article 339 requires that the minor consent to the act. The victim's consent is not established; a 15-year-old's consent to lewd touching by an adult is, at minimum, qualified by the protective regime of R.A. 7610."
+      },
+      {
+        "choice": "D. No crime because there was no force",
+        "why": "Under R.A. 7610, force is not an element of sexual abuse; the lascivious conduct against a child is itself punishable."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the girl were 17 years old and consented to the act.",
+      "answer": "The charge becomes Consented Acts of Lasciviousness under Article 339, subject to the qualification that R.A. 7610 may still apply if the child is exploited for sexual purposes.",
+      "why": "The one change — consent by a 17-year-old — shifts the analysis toward Article 339, but R.A. 7610 remains the overlay to consider."
+    },
+    "tags": [
+      "R.A. 7610",
+      "R.A. 11648",
+      "Art. 336",
+      "Level 2"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — addresses the R.A. 11648 / R.A. 7610 overlay",
+    "relatedCrimeIds": [
+      "SPL-R",
+      "RPC-336",
+      "RPC-339"
+    ]
+  },
+  {
+    "id": "PQ-049",
+    "level": 3,
+    "module": "Module 8 — Special Penal Laws",
+    "topic": "Anti-Violence Against Women and Their Children Act (R.A. 9262)",
+    "question": "A husband slapped his wife once during an argument and took her phone to prevent her from calling her mother. She sustained no injury requiring medical treatment. What is his liability?",
+    "choices": [
+      "A. Slight Physical Injuries under Article 266 only",
+      "B. Violation of R.A. 9262 (physical violence) and/or Grave Coercion under Article 286, subject to the rule against splitting the same act",
+      "C. Unjust Vexation under Article 287",
+      "D. No crime, because there was no injury"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — R.A. 9262 (physical violence against a woman who is his wife) and/or Grave Coercion for the phone-taking, subject to the prohibition against splitting the same act into multiple charges for double jeopardy purposes.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 3(a) of R.A. 9262 defines physical violence as bodily or physical harm and includes acts that cause the woman physical suffering. Section 5(a) penalizes the commission of physical violence. The law is not limited to injuries requiring medical attention; a single act may constitute a violation. Taking the phone to prevent communication may separately be Grave Coercion under Article 286, but the same act cannot be twice used in violation of the rule against double jeopardy.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Sec. 5(a), R.A. 9262 — (1) the offender is a person within the family relationship covered (spouse, former spouse, live-in partner, boyfriend, or a person with whom the woman has a common child); (2) the act constitutes physical violence; (3) the act causes harm or suffering. Grave Coercion (Art. 286) — (1) violence, threats, or intimidation; (2) preventing or compelling an act; (3) no authority of law.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The husband falls squarely within the covered relationship (element 1). The slap is physical violence (element 2) and it caused physical suffering (element 3); no medical injury is required. The phone-taking is a separate coercion of the will. Filing the same act both as physical injuries and as R.A. 9262 would violate the rule against splitting.",
+      "conclusion": "5. SHORT CONCLUSION: The husband is liable under R.A. 9262 for physical violence, with the phone-taking chargeable as Grave Coercion only if not barred by the no-splitting rule.",
+      "memoryAid": "6. MEMORY AID: \"No injury needed for 9262; no splitting the same act.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Slight Physical Injuries under Article 266 only",
+        "why": "This ignores the specific protective statute that covers physical violence against a wife even absent a visible injury."
+      },
+      {
+        "choice": "C. Unjust Vexation under Article 287",
+        "why": "Unjust Vexation is the residual offense when no other provision applies. Article 9262 and Article 286 are specific provisions."
+      },
+      {
+        "choice": "D. No crime, because there was no injury",
+        "why": "R.A. 9262 does not require a medically significant injury; physical harm and suffering suffice."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the slap left a wound requiring ten days of healing.",
+      "answer": "Yes — the prosecution could then also charge Slight Physical Injuries, but the no-splitting rule still requires that the same act not be charged twice; the higher and more specific statute (R.A. 9262) is normally pursued.",
+      "why": "The one change introduces a clear physical-injury outcome, but the governing doctrine about splitting remains the same."
+    },
+    "tags": [
+      "R.A. 9262",
+      "Art. 286",
+      "Art. 266",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "SPL-T",
+      "RPC-286",
+      "RPC-266"
+    ]
+  },
+  {
+    "id": "PQ-050",
+    "level": 4,
+    "module": "Module 8 — Special Penal Laws",
+    "topic": "Anti-Carnapping Act (R.A. 6539, as amended by R.A. 10883)",
+    "question": "Two men stopped a delivery van, pulled the driver out at knifepoint, and drove away with the van and its cargo of electronics. They were arrested three hours later. What crime was committed?",
+    "choices": [
+      "A. Robbery under Article 294",
+      "B. Carnapping under R.A. 6539, as amended by R.A. 10883, because the taking of a motor vehicle with intent to gain is specifically penalized by that statute",
+      "C. Theft under Article 308",
+      "D. Robbery with Intimidation of Persons, with carnapping absorbed"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Carnapping under R.A. 6539, as amended by R.A. 10883.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 2 of R.A. 6539, as amended by R.A. 10883, defines carnapping as the taking, with intent to gain, of a motor vehicle belonging to another without the latter's consent, or by means of violence against or intimidation of persons, or by using force upon things. Section 14 fixes the penalties, and Section 14 as amended by R.A. 10883 provides a single penalty of reclusion temporal to reclusion perpetua. R.A. 6539 is a special law; its provisions prevail over the RPC for the taking of a motor vehicle.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the taking of a motor vehicle; (2) the vehicle belongs to another; (3) the taking is with intent to gain; (4) the taking is without the owner's consent, or is accomplished by violence against or intimidation of persons, or by force upon things.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The object is a motor vehicle (element 1). It belongs to the delivery company (element 2). The taking was with intent to gain — the electronics cargo and the van (element 3). It was accomplished by intimidation at knifepoint (element 4). Because the object is a motor vehicle, R.A. 6539, not Article 294 or Article 308, is the controlling statute.",
+      "conclusion": "5. SHORT CONCLUSION: Carnapping under R.A. 6539, as amended, was committed.",
+      "memoryAid": "6. MEMORY AID: \"Motor vehicle taken = 6539, not Theft/Robbery.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Robbery under Article 294",
+        "why": "Robbery would apply if the object were not a motor vehicle. The Anti-Carnapping Act specifically covers the taking of motor vehicles and prevails."
+      },
+      {
+        "choice": "C. Theft under Article 308",
+        "why": "There was violence and intimidation of persons, which negates Theft, and the object is specifically governed by R.A. 6539."
+      },
+      {
+        "choice": "D. Robbery with Intimidation of Persons, with carnapping absorbed",
+        "why": "The special law is not absorbed by the RPC; R.A. 6539 controls, and carnapping with homicide or with rape forms its own special complex crime under the amended provision."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the driver resisted and was killed by the accused.",
+      "answer": "The crime becomes Carnapping with Homicide under R.A. 6539 (as amended), a special complex crime carrying a heavier penalty.",
+      "why": "The one changed fact — a killing on the occasion of the carnapping — triggers the special complex crime provision of the same statute."
+    },
+    "tags": [
+      "R.A. 6539",
+      "R.A. 10883",
+      "Art. 294",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style)",
+    "relatedCrimeIds": [
+      "SPL",
+      "RPC-294",
+      "RPC-308"
+    ]
+  },
+  {
+    "id": "PQ-051",
+    "level": 3,
+    "module": "Module 8 — Special Penal Laws",
+    "topic": "Bouncing Checks Law (B.P. Blg. 22) — presumption and notice",
+    "question": "A drawer issued a check for P150,000 to a supplier. The check was dishonored for insufficiency of funds. The supplier sent a written notice of dishonor by registered mail on March 1, which the drawer received on March 3. On March 10, the drawer still had not paid. What is the drawer's liability?",
+    "choices": [
+      "A. No liability because the drawer can still pay later",
+      "B. Prima facie violation of B.P. Blg. 22, since the drawer failed to pay within three days of receiving written notice of dishonor, and the statutory presumption of knowledge of insufficient funds applies",
+      "C. Estafa only",
+      "D. No liability because no criminal intent was proved"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — A prima facie violation of B.P. Blg. 22; the drawer failed to pay within three days of notice of dishonor.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 2 of B.P. Blg. 22 penalizes the making or drawing and issuing of a check without sufficient funds, where the drawer fails to pay the holder the amount due within three (3) days after receiving written notice of dishonor. There is a prima facie presumption of knowledge of insufficient funds where the check is dishonored. B.P. 22 is a mala prohibita offense: criminal intent is not an element.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the offender draws and issues a check; (2) the check is drawn for value; (3) at the time of issuance, the offender had insufficient funds or credit; (4) the check is dishonored; (5) the offender fails to pay within three days after written notice of dishonor.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1–2 are satisfied. Element 3 is presumed from the dishonor under the statute. Elements 4 and 5 are satisfied: the check was dishonored, and the drawer failed to pay within three days after receiving the notice on March 3 — the period expired on March 6. The decisive fact is the ineffective three-day window showing non-payment.",
+      "conclusion": "5. SHORT CONCLUSION: The drawer is prima facie liable under B.P. Blg. 22.",
+      "memoryAid": "6. MEMORY AID: \"Dishonor + notice + 3 days unpaid = B.P. 22.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. No liability because the drawer can still pay later",
+        "why": "The offense crystallizes after non-payment within three days of notice; later payment may only affect civil liability or mitigate, and does not erase the offense."
+      },
+      {
+        "choice": "C. Estafa only",
+        "why": "Estafa under Article 315(2)(d) requires a contemporaneous obligation and deceit. B.P. 22 is a distinct mala prohibita offense and may be prosecuted separately."
+      },
+      {
+        "choice": "D. No liability because no criminal intent was proved",
+        "why": "B.P. 22 is mala prohibita; criminal intent is not an element. The statutory presumption of knowledge applies."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the drawer had paid the full amount two days after receiving notice.",
+      "answer": "Yes — liability under B.P. Blg. 22 would be extinguished, because the statute expressly allows the drawer to pay the holder within three days of notice.",
+      "why": "The one change — timely payment — satisfies the statutory condition that prevents the presumption from attaching."
+    },
+    "tags": [
+      "B.P. 22",
+      "Art. 315",
+      "Notice of dishonor",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — pairs with PQ-019",
+    "relatedCrimeIds": [
+      "SPL",
+      "RPC-315"
+    ]
+  },
+  {
+    "id": "PQ-052",
+    "level": 5,
+    "module": "Module 8 — Special Penal Laws",
+    "topic": "Human Security Act (R.A. 11479, the Anti-Terrorism Act of 2020)",
+    "question": "A group planted an improvised explosive device at a bus terminal to intimidate the civilian population and pressure the government into certain policies. The device was defused. Two members of the group were arrested, and the prosecutor wants to file both terrorism and attempted murder. What is the correct approach?",
+    "choices": [
+      "A. Attempted murder only, because no one was killed",
+      "B. Terrorism under R.A. 11479 as the principal charge; whether other offenses may be filed depends on the statute and the rules on absorption and splitting",
+      "C. Terrorism only, and the act of planting is absorbed so that no other offense may be filed",
+      "D. Illegal possession of explosives only"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Terrorism under R.A. 11479 is the principal charge; whether other offenses may be filed depends on the statute and the rules against splitting and double jeopardy.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Section 4 of R.A. 11479 defines terrorism as committing an act of terrorism by any person who, within or outside the Philippines, engages in acts intended to cause death or serious bodily injury to any person or persons, or to commit any of the enumerated acts (including sabotage and causing mass destruction), for the purpose of intimidating the general public and influencing the government. The penalty is reclusion perpetua without parole (with exceptions for some modes). The law does not automatically absorb all other offenses; the rule against splitting the same act into multiple charges applies, and the Sandiganbayan/Regional Trial Court jurisdiction and the Anti-Terrorism Council mechanisms must be observed.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the offender commits an act intended to cause death or serious bodily injury, or one of the other enumerated acts; (2) the act is intended to intimidate the general public and to influence or coerce the government; (3) the act is committed within or outside the Philippines under the jurisdiction rules of the statute.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The planting of an explosive device at a terminal is an act intended to cause death or serious bodily injury (element 1). The stated purpose — intimidating the civilian population and pressuring the government — satisfies element 2. That no one was killed is immaterial to the terrorism charge; the intended act was executed. Attempted murder is a separate matter that depends on the same-act rule and the evidence of intended homicide.",
+      "conclusion": "5. SHORT CONCLUSION: Terrorism under R.A. 11479 is the appropriate principal charge, with any additional charges subject to the rules on splitting and double jeopardy.",
+      "memoryAid": "6. MEMORY AID: \"Act + purpose to intimidate/influence = terrorism, whether or not deaths occur.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Attempted murder only, because no one was killed",
+        "why": "This ignores the statutory offense whose gravamen is the intended act and the purpose of intimidation and influence of the government, regardless of completion."
+      },
+      {
+        "choice": "C. Terrorism only, and the act of planting is absorbed so that no other offense may be filed",
+        "why": "Absorption is not automatic; it must be grounded in a doctrine or statutory provision. Any additional charge is governed by the rule against splitting."
+      },
+      {
+        "choice": "D. Illegal possession of explosives only",
+        "why": "This would understate the conduct; the armed group's purpose and the intended harm are the elements that place the case in R.A. 11479."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the group instead planted the device solely to kill a rival businessman over a land dispute.",
+      "answer": "Yes — the crime would change: the purpose element of terrorism fails, and the charge would be attempted or frustrated murder or homicide.",
+      "why": "The one change removes the intimidation/influence purpose, which is the heart of the terrorism definition."
+    },
+    "tags": [
+      "R.A. 11479",
+      "R.A. 9372",
+      "Level 5"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — integrates the political-crime approach with special-law structure",
+    "relatedCrimeIds": [
+      "SPL",
+      "RPC-139",
+      "RPC-134"
+    ]
+  }
+]

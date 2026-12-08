@@ -1,0 +1,528 @@
+[
+  {
+    "id": "DIST-01",
+    "title": "Arbitrary Detention (Art. 124) vs. Delay in Delivery (Art. 125) vs. Illegal Detention (Art. 267/268) vs. Unlawful Arrest (Art. 269)",
+    "category": "Crimes Against Liberty & Fundamental Laws",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2017F Q3, 2017MT Q6, 2018F MCQ #4, 2019F Q4 & Q9, 2024F Q7, 2025F Q24",
+    "crimeA": {
+      "id": "RPC-124",
+      "name": "Arbitrary Detention (Art. 124) & Delay in Delivery (Art. 125)",
+      "legalBasis": "Arts. 124 & 125, Title Two, RPC",
+      "offender": "Public officer or employee vested with official authority to arrest and detain (Milo v. Salanga).",
+      "punishableAct": "Art. 124: Detaining a person WITHOUT legal grounds from inception. Art. 125: Lawfully arresting WITHOUT a warrant, then failing to file the case in court within 12/18/36 working hours.",
+      "requiredIntent": "Intent to detain (or simple imprudence in Art. 124 per People v. Misa).",
+      "distinguishingElement": "Authority of public officer to detain + legality of initial arrest (Illegal at start = Art. 124; Legal warrantless arrest at start + over-detention = Art. 125)."
+    },
+    "crimeB": {
+      "id": "RPC-267",
+      "name": "Illegal Detention (Art. 267/268) & Unlawful Arrest (Art. 269)",
+      "legalBasis": "Arts. 267, 268 & 269, Title Nine, RPC",
+      "offender": "Private individual, OR public officer who has NO official authority to arrest/detain (acting in private capacity).",
+      "punishableAct": "Art. 267/268: Locking up or depriving another of liberty. Art. 269: Arresting/detaining another without reasonable ground FOR THE PURPOSE OF DELIVERING him to proper authorities.",
+      "requiredIntent": "Art. 267/268: Specific intent to deprive of liberty. Art. 269: Specific purpose to deliver to authorities.",
+      "distinguishingElement": "Private capacity of offender (Art. 267/268) OR specific purpose to turn over to authorities despite lack of ground (Art. 269)."
+    },
+    "warningBanner": "BE CAREFUL: THESE FOUR DETENTION CRIMES HINGE ON TWO QUESTIONS \u2014 (1) WHO DETAINED? AND (2) WAS THE INITIAL ARREST LAWFUL?",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario",
+        "baseFacts": "PNP Officer Cruz arrests Juan without a warrant while Juan is peacefully walking home (not committing any crime), and locks him in the precinct cell for 10 hours.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Element 3 of Art. 124: Detention is without legal ground from the very beginning.",
+        "resultingCrime": "Arbitrary Detention (Art. 124)",
+        "explanation": "Cruz is an authorized public officer and the warrantless arrest did not fall under Rule 113, Sec. 5. Detention is unlawful from minute one, even if under 12 hours."
+      },
+      {
+        "label": "Variation 1: Lawful In Flagrante Arrest + 45 Working Hours Without Filing",
+        "baseFacts": "Same PNP Officer Cruz arrests Juan...",
+        "changedFact": "Juan WAS caught in flagrante delicto possessing an unlicensed .38 revolver, and Officer Cruz keeps him locked up for 45 working hours without filing an Information in court or obtaining a waiver.",
+        "affectedElement": "Legality of initial arrest shifts from 'without legal ground' (Art. 124) to 'with legal ground + failure to deliver within 18/36 hours' (Art. 125).",
+        "resultingCrime": "Delay in the Delivery of Detained Persons (Art. 125)",
+        "explanation": "Because the initial warrantless arrest was valid, Art. 124 is ruled out. Liability attaches under Art. 125 when the statutory 12/18/36-hour period expires (excluding Sundays/holidays/election days per Soria v. Desierto, Vallente 2017MT Q6)."
+      },
+      {
+        "label": "Variation 2: Arrest Under a Warrant Already Issued by the RTC",
+        "baseFacts": "Same detention exceeding 45 hours...",
+        "changedFact": "Juan was arrested by NBI agents pursuant to an existing judicial Warrant of Arrest / pending criminal charges, and held at NBI detention for 5 days.",
+        "affectedElement": "Art. 125 applies ONLY to warrantless arrests.",
+        "resultingCrime": "NO Violation of Art. 125 (Tested in Vallente 2025F Q24)",
+        "explanation": "Art. 125 applies exclusively to detention resulting from a warrantless arrest. Once charges are already in court / covered by a warrant, Art. 125 does not apply."
+      },
+      {
+        "label": "Variation 3: Private Employer or Unauthorized Clerk Locks Victim Up",
+        "baseFacts": "Same groundless lockup...",
+        "changedFact": "Instead of a policeman, Atty. Aguk-uk (a private employer) locks househelp Antonia inside the house for 4 days (Vallente 2016F Q10).",
+        "affectedElement": "Element 1 of Art. 124 fails: offender lacks official authority to arrest/detain.",
+        "resultingCrime": "Serious Illegal Detention (Art. 267 \u2014 victim is female / >3 days)",
+        "explanation": "Only public officers vested with authority to detain commit Art. 124. Private persons or unauthorized public employees commit Illegal Detention (Art. 267/268)."
+      },
+      {
+        "label": "Variation 4: Arrest Without Ground Specifically to Hand Over to Police",
+        "baseFacts": "Private citizen grabs Juan without any crime being committed...",
+        "changedFact": "The offender arrests Juan without reasonable ground solely FOR THE PURPOSE OF DELIVERING him to the police station.",
+        "affectedElement": "Specific intent shifts from locking up/depriving liberty (Art. 267/268) to unauthorized arrest for delivery to authorities (Art. 269).",
+        "resultingCrime": "Unlawful Arrest (Art. 269)",
+        "explanation": "If the motive is to deliver the person to proper authorities without legal ground, the crime is Unlawful Arrest (Art. 269), not Illegal Detention."
+      }
+    ]
+  },
+  {
+    "id": "DIST-02",
+    "title": "Theft (Art. 308) vs. Estafa by Misappropriation/Deceit (Art. 315) vs. Robbery (Art. 293)",
+    "category": "Crimes Against Property",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2024F Q2 (Foreigner Folding Bills), 2021MT Q1, 2018F Q2 & Q6, 2016F Q6 & Q9",
+    "crimeA": {
+      "id": "RPC-308",
+      "name": "Theft (Art. 308) / Qualified Theft (Art. 310)",
+      "legalBasis": "Arts. 308 & 310, Title Ten, RPC",
+      "offender": "Any person who takes personal property without owner's consent (or who received only MATERIAL/PHYSICAL possession).",
+      "punishableAct": "Unlawful taking (apoderamiento) with intent to gain, without violence/intimidation or statutory force upon things.",
+      "requiredIntent": "Animus lucrandi (intent to gain), presumed from unlawful taking.",
+      "distinguishingElement": "Offender acquires ONLY material/physical possession (or takes without consent) and uses NO violence/intimidation/Art. 299 force."
+    },
+    "crimeB": {
+      "id": "RPC-315",
+      "name": "Swindling / Estafa (Art. 315)",
+      "legalBasis": "Art. 315, Title Ten, RPC",
+      "offender": "Person who received JURIDICAL possession in trust/commission/administration (1b), OR induced delivery of ownership/possession via prior/simultaneous deceit (2a).",
+      "punishableAct": "Misappropriating property received in trust (1b) or defrauding another via false pretenses prior to/simultaneous with delivery causing pecuniary damage.",
+      "requiredIntent": "Abuse of confidence or fraudulent deceit.",
+      "distinguishingElement": "Transfer of JURIDICAL possession (right to set up possession even against owner under trust/agency) or transfer induced by false pretenses."
+    },
+    "warningBanner": "BE CAREFUL: HANDING AN ITEM JUST TO 'LOOK AT / INSPECT' TRANSFERS ONLY MATERIAL POSSESSION \u2014 RUNNING AWAY WITH IT IS THEFT, NOT ESTAFA!",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario (Vallente 2024F Q2)",
+        "baseFacts": "A foreigner asks a street vendor if he can look at and hold a \u20b11,000 bill. Vendor brings out \u20b17,000; foreigner grabs and folds the wad to 'compare' bills, hands back \u20b15,000 folded, and speeds away with \u20b12,000.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Nature of possession transferred: mere material/physical custody for momentary inspection.",
+        "resultingCrime": "Theft (Art. 308)",
+        "explanation": "The vendor never transferred juridical possession or ownership\u2014she only let him hold/inspect the bills. Taking \u20b12,000 via sleight of hand without violence is Consummated Theft."
+      },
+      {
+        "label": "Variation 1: Juridical Possession under Trust/Agency",
+        "baseFacts": "Vendor hands property...",
+        "changedFact": "Vendor delivers jewelry worth \u20b170,000 to Agent X under a consignment receipt to sell on commission and remit proceeds or return unsold items by Friday; Agent X pawns the jewelry for himself.",
+        "affectedElement": "Offender received JURIDICAL possession in trust/commission/administration involving duty to return.",
+        "resultingCrime": "Estafa through Misappropriation (Art. 315, Par. 1[b])",
+        "explanation": "Consignment transfers juridical possession; misappropriating or converting it to the prejudice of the owner constitutes Estafa under Art. 315(1)(b)."
+      },
+      {
+        "label": "Variation 2: Bank Teller / Corporate Cashier Vault Access",
+        "baseFacts": "Employee receives cash...",
+        "changedFact": "Offender is the store's salaried cashier or bank teller who pockets \u20b120,000 from the cash register.",
+        "affectedElement": "A bank teller/cashier has only MATERIAL possession (possession of the bank/employer) plus grave abuse of confidence.",
+        "resultingCrime": "Qualified Theft (Art. 310), NOT Estafa",
+        "explanation": "Cashiers, tellers, and domestic servants hold custody merely as extensions of the employer (material possession). Taking with grave abuse of confidence is Qualified Theft."
+      },
+      {
+        "label": "Variation 3: Foreigner Pushes Vendor Down to Grab the Wad",
+        "baseFacts": "Foreigner asks to see \u20b11,000 bill...",
+        "changedFact": "When the vendor refuses to let go of the \u20b17,000 wad, the foreigner punches her shoulder to wrest the bills away.",
+        "affectedElement": "Presence of violence against or intimidation of persons prior to/simultaneous with taking.",
+        "resultingCrime": "Robbery with Violence Against or Intimidation of Persons (Art. 294 par. 5)",
+        "explanation": "Any violence or intimidation used to accomplish the unlawful taking elevates Theft to Robbery."
+      }
+    ]
+  },
+  {
+    "id": "DIST-03",
+    "title": "Treason (Art. 114) vs. Rebellion (Art. 134) vs. Coup d'\u00e9tat (Art. 134-A) vs. Sedition (Art. 139)",
+    "category": "Crimes Against National Security & Public Order",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2018F MCQ #10, #16, #18 & 2019F Q2 (Jolo Cathedral Bombing)",
+    "crimeA": {
+      "id": "RPC-114",
+      "name": "Treason (Art. 114) & Rebellion (Art. 134)",
+      "legalBasis": "Art. 114 (Title One) & Art. 134 (Title Three), RPC",
+      "offender": "Treason: Filipino or resident alien. Rebellion: Any multitude rising publicly and taking arms.",
+      "punishableAct": "Treason: Levying war or adhering + giving aid/comfort to a FOREIGN enemy in wartime. Rebellion: Rising publicly and taking arms to remove allegiance/territory or deprive President/Congress of powers.",
+      "requiredIntent": "Overthrow of sovereign allegiance (with foreign enemy in Treason; internal political overthrow in Rebellion).",
+      "distinguishingElement": "External foreign war enemy (Treason) vs. Internal armed public uprising to overthrow/strip government territory or powers (Rebellion)."
+    },
+    "crimeB": {
+      "id": "RPC-139",
+      "name": "Coup d'\u00e9tat (Art. 134-A) & Sedition (Art. 139)",
+      "legalBasis": "Art. 134-A & Art. 139, Title Three, RPC",
+      "offender": "Coup: Military/police or public officers (singly or collectively). Sedition: At least 4 persons rising publicly and tumultuously.",
+      "punishableAct": "Coup: Swift attack accompanied by violence/intimidation/strategy/stealth against authorities, camps, installations, utilities to seize/diminish state power. Sedition: Public & tumultuous uprising by force/intimidation for any of the 5 political/social objects.",
+      "requiredIntent": "Coup: Seize or diminish state power. Sedition: Prevent election/law execution, inflict act of hate/revenge for political/social end, or despoil public property.",
+      "distinguishingElement": "Coup requires military/police/public officer principal and swift attack on strategic facilities (need NOT be public uprising). Sedition requires public & tumultuous uprising (4+ persons) for limited political/social object."
+    },
+    "warningBanner": "BE CAREFUL: CHECK (1) FOREIGN WAR? (2) PUBLIC UPRISING? (3) MILITARY/PUBLIC OFFICER SWIFT ATTACK? (4) OVERTHROW VS. LIMITED POLITICAL/HATE OBJECT?",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario (Vallente 2018F MCQ #18)",
+        "baseFacts": "A Scout Ranger is slapped by a policeman in front of townmates. Humiliated, he goes home, dons his uniform, takes his M-16 rifle, and strafes the police station, killing the policeman and two on-duty companions.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Absence of public uprising (acted alone) AND purely personal motive of revenge (not political/social object, not to seize state power).",
+        "resultingCrime": "Direct Assault with Multiple Murder (Arts. 148 & 248 in relation to Art. 48) \u2014 NOT Coup d'\u00e9tat, NOT Sedition!",
+        "explanation": "Motive was personal humiliation, not to seize/diminish state power (ruling out Coup), and he acted alone without public uprising or political/social end (ruling out Sedition)."
+      },
+      {
+        "label": "Variation 1: Swift Attack by Rebel Soldiers to Seize State Power",
+        "baseFacts": "Same Scout Ranger...",
+        "changedFact": "The Scout Ranger and 10 junior officers stealthily seize a communications tower and military camp to paralyze the administration and diminish state power.",
+        "affectedElement": "Military personnel + swift attack on communication/military facility + purpose to seize/diminish state power.",
+        "resultingCrime": "Coup d'\u00e9tat (Art. 134-A)",
+        "explanation": "All elements of Coup d'\u00e9tat concur; public participation/uprising is NOT required."
+      },
+      {
+        "label": "Variation 2: Public & Tumultuous Uprising to Block BARMM Plebiscite (Vallente 2019F Q2)",
+        "baseFacts": "An armed group of 10 militants...",
+        "changedFact": "They rise publicly and tumultuously and bomb a cathedral right after the BOL autonomy plebiscite to prevent the promulgation/execution of the plebiscite law, without seeking to overthrow the entire Philippine government.",
+        "affectedElement": "Public and tumultuous uprising (4+ persons) + Object #1 of Art. 139, plus separate Murder counts!",
+        "resultingCrime": "Sedition (Art. 139) + Separate Crimes of Murder (Sedition does NOT absorb Murder! People v. Cabrera)",
+        "explanation": "Unlike Rebellion, SEDITION NEVER ABSORBS MURDER! The offenders are liable for Sedition AND separate counts of Murder."
+      }
+    ]
+  },
+  {
+    "id": "DIST-04",
+    "title": "Violation of Domicile (Art. 128) vs. Trespass to Dwelling (Art. 280)",
+    "category": "Crimes Against Liberty & Fundamental Laws",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2018F MCQ #2, 2024F Q6, 2024F Q7",
+    "crimeA": {
+      "id": "RPC-128",
+      "name": "Violation of Domicile (Art. 128)",
+      "legalBasis": "Art. 128, Title Two, RPC",
+      "offender": "Public officer or employee acting under color of official authority without judicial order.",
+      "punishableAct": "(1) Entering dwelling against owner's will; (2) Searching papers/effects without previous consent; or (3) Surreptitiously entering and refusing to leave when required.",
+      "requiredIntent": "Unauthorized official intrusion into constitutional sanctity of home.",
+      "distinguishingElement": "Offender is a PUBLIC OFFICER acting in an official/raid capacity without judicial warrant."
+    },
+    "crimeB": {
+      "id": "RPC-280",
+      "name": "Qualified Trespass to Dwelling (Art. 280)",
+      "legalBasis": "Art. 280, Title Nine, RPC",
+      "offender": "Any PRIVATE person (or public officer acting in a purely private capacity).",
+      "punishableAct": "Entering the dwelling of another against the latter's will (express or implied), qualified if committed by means of violence or intimidation.",
+      "requiredIntent": "Intentional entry against occupant's will.",
+      "distinguishingElement": "Offender is a PRIVATE INDIVIDUAL (only 1 mode: entry against will)."
+    },
+    "warningBanner": "BE CAREFUL: PUBLIC OFFICER RAIDING WITHOUT WARRANT = ART. 128; PRIVATE PERSON BARGING IN = ART. 280!",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario (Vallente 2024F Q6)",
+        "baseFacts": "Olry, a private water-station worker, forces himself inside a 12-year-old girl's rented apartment at 10 p.m. against her will.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Offender is a private individual using force/intimidation to enter another's dwelling against her will.",
+        "resultingCrime": "Qualified Trespass to Dwelling (Art. 280)",
+        "explanation": "Because Olry is a private person and forced himself inside against the occupant's will, he commits Qualified Trespass to Dwelling."
+      },
+      {
+        "label": "Variation 1: Offender is a Police Drug Team (Vallente 2024F Q7)",
+        "baseFacts": "Same forced entry into a private residence...",
+        "changedFact": "Nine PNP anti-drug officers force their way into a retired professor's house without a search warrant and ransack her belongings over her pleas.",
+        "affectedElement": "Offenders are public officers conducting an official operation without judicial order.",
+        "resultingCrime": "Violation of Domicile (Art. 128 \u2014 Modes 1 & 2)",
+        "explanation": "Public officers acting under color of law without a judicial order commit Violation of Domicile, not Trespass to Dwelling."
+      }
+    ]
+  },
+  {
+    "id": "DIST-05",
+    "title": "Grave Threats (Art. 282) vs. Light Threats (Art. 283) vs. Other Light Threats (Art. 285) vs. Grave Coercions (Art. 286)",
+    "category": "Crimes Against Personal Liberty & Security",
+    "professorEmphasis": "Tier 1 \u2014 Favorite Vallente Distinction (2016F Q1, 2018F Q1, 2019F Q6, 2021MT Q4, 2024F Q9)",
+    "crimeA": {
+      "id": "RPC-282",
+      "name": "Grave Threats (Art. 282) & Light/Other Light Threats (Arts. 283, 285)",
+      "legalBasis": "Arts. 282, 283 & 285, RPC",
+      "offender": "Any person.",
+      "punishableAct": "Art. 282: Threatening a WRONG THAT IS A CRIME (with or without condition, deliberate). Art. 283: Threatening a wrong NOT a crime + WITH condition/demand. Art. 285: Drawing weapon in quarrel, OR oral threat of crime in HEAT OF ANGER without persistence, OR oral threat of non-criminal harm in heat of anger.",
+      "requiredIntent": "Intimidation as to a FUTURE harm.",
+      "distinguishingElement": "Harm threatened is FUTURE/conditional; classification depends on (a) Crime vs. Not Crime, (b) Condition vs. No Condition, and (c) Deliberate vs. Heat of Anger."
+    },
+    "crimeB": {
+      "id": "RPC-286",
+      "name": "Grave Coercions (Art. 286) & Unjust Vexation (Art. 287 par. 2)",
+      "legalBasis": "Arts. 286 & 287, RPC",
+      "offender": "Any person without authority of law.",
+      "punishableAct": "Art. 286: By means of IMMEDIATE violence, threats, or intimidation, preventing another from doing something not prohibited by law, OR compelling him to do something against his will. Art. 287(2): Human conduct without physical violence that unjustly annoys, irritates, or distresses an innocent person.",
+      "requiredIntent": "Immediate compulsion over another's will (Art. 286) or unjust annoyance/distress (Art. 287).",
+      "distinguishingElement": "Violence/intimidation in Grave Coercion is IMMEDIATE, ACTUAL, and DIRECT; Unjust Vexation has NO violence and NO specific threat of future crime."
+    },
+    "warningBanner": "BE CAREFUL: FUTURE HARM = THREATS; IMMEDIATE COMPULSION ON THE SPOT = COERCION; HEAT OF ANGER = OTHER LIGHT THREATS (ART. 285)!",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario (Vallente 2018F Q1 / 2016F Q1)",
+        "baseFacts": "Offender sends text messages saying: 'Don't ever try to leave me... I'll kill you!'",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Future wrong amounting to a crime (Homicide/Murder) + condition ('don't leave me') + written/deliberate.",
+        "resultingCrime": "Grave Threats under Art. 282, Par. 1",
+        "explanation": "Killing is a crime, the harm is future/conditional, and it was sent deliberately in writing."
+      },
+      {
+        "label": "Variation 1: Threatened Act is NOT a Crime + With Demand",
+        "baseFacts": "Offender texts victim...",
+        "changedFact": "Offender threatens to report the victim's actual tax evasion to the BIR unless the victim pays him \u20b150,000.",
+        "affectedElement": "Reporting a real tax violation to BIR is NOT a crime, but a condition/demand for money is imposed.",
+        "resultingCrime": "Light Threats (Art. 283)",
+        "explanation": "When the wrong threatened does NOT amount to a crime, but is coupled with a demand for money or condition, it is Light Threats under Art. 283."
+      },
+      {
+        "label": "Variation 2: Blurted Out Orally in Heat of Anger",
+        "baseFacts": "During a sudden traffic argument...",
+        "changedFact": "Offender shouts 'Papatayin kita!' in the heat of anger without drawing a gun, then cools down and drives off without persisting.",
+        "affectedElement": "Oral threat of a crime made in the heat of anger + subsequent actions show offender did not persist in the idea.",
+        "resultingCrime": "Other Light Threats (Art. 285, Par. 2)",
+        "explanation": "Heat of anger + lack of persistence downgrades an unconditional oral death threat from Art. 282(2) Grave Threats to Art. 285(2) Other Light Threats."
+      },
+      {
+        "label": "Variation 3: Immediate Physical Compulsion on the Spot",
+        "baseFacts": "Offender confronts victim...",
+        "changedFact": "Offender grabs the victim's arm and points a knife right at his ribs to force him to sign a waiver RIGHT NOW.",
+        "affectedElement": "Intimidation/violence is immediate, actual, and direct to compel an act on the spot.",
+        "resultingCrime": "Grave Coercions (Art. 286)",
+        "explanation": "Immediate compulsion on the spot is Grave Coercion, whereas future/conditional harm is Threats."
+      }
+    ]
+  },
+  {
+    "id": "DIST-06",
+    "title": "Rape (Art. 266-A) vs. Acts of Lasciviousness (Art. 336) vs. Unjust Vexation (Art. 287 par. 2) vs. Qualified Seduction (Art. 337)",
+    "category": "Crimes Against Persons & Chastity",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2018F Q4 (Bar Pinch), 2018F MCQ #17, 2021MT Q3, 2022F Q1, 2024F Q6",
+    "crimeA": {
+      "id": "RPC-266-A",
+      "name": "Rape (Art. 266-A) & Acts of Lasciviousness (Art. 336)",
+      "legalBasis": "Art. 266-A & Art. 336, RPC; R.A. 11648",
+      "offender": "Any person.",
+      "punishableAct": "Art. 266-A: Carnal knowledge or sexual assault under force/intimidation, unconsciousness/intoxication, fraudulent machination/grave abuse of authority, or victim <16/demented. Art. 336: Lewd acts (not amounting to rape) under Art. 266-A(1) circumstances.",
+      "requiredIntent": "Carnal knowledge / sexual assault (Art. 266-A) vs. Lewd design / lustful intent short of insertion (Art. 336).",
+      "distinguishingElement": "Penetration/insertion (Rape) vs. Lewd touching without insertion under force/unconsciousness/under-16 (Acts of Lasciviousness)."
+    },
+    "crimeB": {
+      "id": "RPC-287",
+      "name": "Unjust Vexation (Art. 287 par. 2) & Qualified Seduction (Art. 337)",
+      "legalBasis": "Art. 287(2) & Art. 337, RPC",
+      "offender": "Unjust Vexation: Any person. Qualified Seduction: Person in public authority, priest, domestic, guardian, teacher, or person entrusted with education/custody.",
+      "punishableAct": "Unjust Vexation: Momentary annoying act WITHOUT proven lewd design or force (Vallente 2018F Q4). Qualified Seduction: Consented sexual intercourse with a virgin woman (16 to <18 after R.A. 11648) through abuse of authority/confidence.",
+      "requiredIntent": "Annoyance without proven lewd design (Art. 287) vs. Abuse of authority/confidence to obtain consented intercourse with a chaste minor female (Art. 337).",
+      "distinguishingElement": "Absence of lewd design -> Unjust Vexation. Male victim touched by male teacher -> Acts of Lasciviousness / R.A. 7610, NEVER Seduction (Vallente 2018F MCQ #17)!"
+    },
+    "warningBanner": "BE CAREFUL: DEAN VALLENTE TESTS (1) WHETHER LEWD DESIGN IS PROVEN (2018F Q4 & 2024F Q6) AND (2) GENDER/AGE REQUIREMENTS OF SEDUCTION VS. RAPE!",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario (Vallente 2018F Q4 \u2014 Revel Bar Incident)",
+        "baseFacts": "At 3 a.m. in a Taguig bar, Patron M briefly pinches the backside of a 30-year-old VIP host as she serves drinks and immediately walks away.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Proof of lewd design and force/intimidation under Art. 336.",
+        "resultingCrime": "Unjust Vexation (Art. 287, Par. 2) [Also check R.A. 11313 Safe Spaces Act]",
+        "explanation": "In Dean Vallente's 2018F samplex, fleetingly pinching a server's rear and walking away\u2014without overt sexual mashing, force, or proven lewd design\u2014was classified under the RPC as Unjust Vexation."
+      },
+      {
+        "label": "Variation 1: Offender Pins Victim Down and Fondles Breasts",
+        "baseFacts": "Same bar...",
+        "changedFact": "Patron M corners the VIP host, pins her arms by force, kisses her neck, and fondles her breasts.",
+        "affectedElement": "Force/intimidation + unmistakable lewd design (without genital/anal insertion).",
+        "resultingCrime": "Acts of Lasciviousness (Art. 336)",
+        "explanation": "Force + clear lewd design without penile/instrumental insertion satisfies all elements of Acts of Lasciviousness."
+      },
+      {
+        "label": "Variation 2: Offender Inserts Finger into Victim's Vagina",
+        "baseFacts": "Same hallway attack...",
+        "changedFact": "While pinning her down, Patron M inserts his finger into her genital orifice.",
+        "affectedElement": "Insertion of an instrument/object (including finger) into genital orifice by force.",
+        "resultingCrime": "Rape by Sexual Assault (Art. 266-A, Par. 2)",
+        "explanation": "Digital penetration constitutes Rape by Sexual Assault under Art. 266-A(2)."
+      },
+      {
+        "label": "Variation 3: Male Teacher Touches Private Part of 17-Year-Old Male Student (Vallente 2018F MCQ #17)",
+        "baseFacts": "Teacher abuses authority...",
+        "changedFact": "A male teacher, abusing his authority, touches the private part of a 17-year-old MALE student.",
+        "affectedElement": "Qualified Seduction (Art. 337) and Consented Acts of Lasciviousness (Art. 339) apply ONLY where the offended party is a WOMAN/virgin!",
+        "resultingCrime": "Acts of Lasciviousness under Art. 336 (and Sec. 5[b], R.A. 7610)",
+        "explanation": "Because the victim is male and moral ascendancy of a teacher substitutes for force, it is Acts of Lasciviousness (Art. 336), never Seduction."
+      }
+    ]
+  },
+  {
+    "id": "DIST-07",
+    "title": "Parricide (Art. 246) vs. Murder (Art. 248) vs. Exceptional Circumstances (Art. 247) vs. Assisting Suicide (Art. 253)",
+    "category": "Crimes Against Persons",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2017F Q2b, 2018F MCQ #30, 2019F Q8 & Q10, 2021MT Q1 & Q2, 2024F Q8",
+    "crimeA": {
+      "id": "RPC-246",
+      "name": "Parricide (Art. 246) & Death/Injuries under Exceptional Circumstances (Art. 247)",
+      "legalBasis": "Arts. 246 & 247, Title Eight, RPC",
+      "offender": "Art. 246: Parent/child/ascendant/descendant (legitimate or illegitimate) or legitimate spouse. Art. 247: Legally married spouse.",
+      "punishableAct": "Art. 246: Killing said relative. Art. 247: Surprising legal spouse IN THE ACT of sexual intercourse with another and killing/injuring either/both immediately thereafter.",
+      "requiredIntent": "Intent to kill (or culpa in Reckless Imprudence resulting in Parricide\u2014Vallente 2016F Q7).",
+      "distinguishingElement": "Direct bloodline / legitimate marriage (Art. 246) + catching IN FLAGRANTE sexual intercourse (Art. 247)."
+    },
+    "crimeB": {
+      "id": "RPC-248",
+      "name": "Murder (Art. 248), Homicide (Art. 249) & Assisting Suicide (Art. 253)",
+      "legalBasis": "Arts. 248, 249 & 253, Title Eight, RPC",
+      "offender": "Non-parricidal offender (sibling, common-law partner, stranger).",
+      "punishableAct": "Art. 248: Killing with qualifying circumstance. Art. 253: Assisting suicide or doing the killing oneself at suicidal person's request.",
+      "requiredIntent": "Animus interficendi.",
+      "distinguishingElement": "Collateral relative (sister/brother) or live-in partner is OUTSIDE Art. 246 & Art. 247!"
+    },
+    "warningBanner": "BE CAREFUL: (1) HUSBAND BURNING HOUSE TO KILL WIFE = PARRICIDE, NOT ARSON/MURDER! (2) ART. 247 REQUIRES LEGAL MARRIAGE + CATCHING IN ACTUAL SEXUAL INTERCOURSE!",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario (Vallente 2017F Q2a)",
+        "baseFacts": "Mrs. Cooper catches her husband driving his Mercedes with his mistress and intentionally slams her Fortuner into his car, causing less serious physical injuries to both.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Art. 247 requires surprising the spouse IN THE VERY ACT OF SEXUAL INTERCOURSE.",
+        "resultingCrime": "Less Serious Physical Injuries (Art. 265) + Malicious Mischief + Alarms & Scandals",
+        "explanation": "Riding in a car with a mistress is NOT sexual intercourse; Art. 247 does not apply."
+      },
+      {
+        "label": "Variation 1: Caught in Sexual Intercourse + Hot Pursuit via GPS (Vallente 2017F Q2b)",
+        "baseFacts": "Mrs. Cooper surprises her husband IN THE ACT of sexual intercourse with his mistress...",
+        "changedFact": "They flee in his car, Mrs. Cooper immediately pursues them via GPS and slams into his car, causing ONLY Less Serious Physical Injuries to husband and mistress.",
+        "affectedElement": "Art. 247 Par. 2 absolutory cause: when injuries to surprised spouse/paramour are less serious or slight, offender is EXEMPT FROM PUNISHMENT!",
+        "resultingCrime": "Exempt from Punishment as to Husband & Mistress under Art. 247 Par. 2",
+        "explanation": "Immediate hot pursuit is 'immediately thereafter' (U.S. v. Vargas), and Art. 247 Par. 2 exempts less serious/slight physical injuries."
+      },
+      {
+        "label": "Variation 2: Live-In Partner + Lewd Texts Only (Vallente 2019F Q8)",
+        "baseFacts": "Katie discovers lewd text messages on her live-in partner Brent's phone...",
+        "changedFact": "Enraged, she attacks Brent's groin causing impotence (without cutting off the organ).",
+        "affectedElement": "No valid marriage + no sexual intercourse witnessed + no lopping/clipping off of reproductive organ.",
+        "resultingCrime": "Serious Physical Injuries Resulting in Impotence (Art. 263, Par. 1) \u2014 NOT Mutilation, NO Art. 247!",
+        "explanation": "Art. 247 requires legal marriage and catching in sexual intercourse; Mutilation (Art. 262) requires clipping/lopping off."
+      },
+      {
+        "label": "Variation 3: Sister Administers Lethal Drugs to Suicidal Sister (Vallente 2019F Q10)",
+        "baseFacts": "Maria wants to die and begs her sister Isa to inject her with lethal drugs...",
+        "changedFact": "Isa procures and administers the lethal injection to her sister Maria, who dies.",
+        "affectedElement": "Sisters are collateral relatives (NOT Parricide), and killing at suicidal victim's request falls under Art. 253.",
+        "resultingCrime": "Giving Assistance to Suicide (Art. 253, 2nd clause)",
+        "explanation": "Collateral relatives are excluded from Art. 246; doing the killing oneself for a suicidal person violates Art. 253."
+      }
+    ]
+  },
+  {
+    "id": "DIST-08",
+    "title": "Delivering Prisoners from Jail (Art. 156) vs. Evasion of Service of Sentence (Art. 157) vs. Infidelity in Custody (Arts. 223\u2013224)",
+    "category": "Crimes Against Public Order & Public Officers",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2016F Q2 (Lachica Escape) & 2017F Q1 (Jun No Hospital Escape)",
+    "crimeA": {
+      "id": "RPC-157",
+      "name": "Evasion of Service of Sentence (Art. 157) [Escapee's Liability]",
+      "legalBasis": "Art. 157, Title Three, RPC",
+      "offender": "CONVICTED prisoner serving sentence involving deprivation of liberty by FINAL JUDGMENT.",
+      "punishableAct": "Escaping during the term of imprisonment (includes destierro!).",
+      "requiredIntent": "Intent to evade service of final sentence.",
+      "distinguishingElement": "Requires CONVICTION BY FINAL JUDGMENT! A mere detention prisoner who walks out of jail/hospital commits NO crime under Art. 157!"
+    },
+    "crimeB": {
+      "id": "RPC-156",
+      "name": "Delivering Prisoners from Jail (Art. 156) [Outsider] vs. Infidelity in Custody (Arts. 223\u2013224) [Custodian]",
+      "legalBasis": "Art. 156 & Arts. 223\u2013224, RPC",
+      "offender": "Art. 156: Outsider / private person. Arts. 223\u2013224: Public officer ACTUALLY CHARGED WITH CUSTODY of the prisoner.",
+      "punishableAct": "Art. 156: Helping a prisoner escape from jail/hospital extension (covers BOTH detention & convicted prisoners!). Arts. 223\u2013224: Conniving (223) or allowing escape through negligence (224) of EITHER detention or convicted prisoner.",
+      "requiredIntent": "Art. 156: Intent to help escape. Art. 224: Definite laxity / negligence.",
+      "distinguishingElement": "While the detention prisoner himself is NOT liable under Art. 157, his helper (Art. 156) AND sleeping/eating guards (Art. 224) ARE BOTH LIABLE!"
+    },
+    "warningBanner": "BE CAREFUL (VALLENTE 2017F Q1): WHEN A DETENTION PRISONER ESCAPES FROM HOSPITAL, THE PRISONER HAS ZERO EVASION LIABILITY, BUT HIS COMPANION (ART. 156) AND SLEEPING GUARDS (ART. 224) ARE LIABLE!",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario (Vallente 2017F Q1 \u2014 Jun No Hospital Escape)",
+        "baseFacts": "Drug suspect Jun No (detention prisoner, NOT yet convicted by final judgment) walks out of East Avenue Medical Center while one guard sleeps and the other eats breakfast, aided by \u20b13,000 escape money from companion Darlene.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Art. 157 requires final judgment; Arts. 156 and 224 cover BOTH detention and convicted prisoners, and hospital is an extension of jail.",
+        "resultingCrime": "Jun No: NO liability; Darlene: Art. 156 Delivering Prisoners from Jail; Guards: Art. 224 Evasion through Negligence",
+        "explanation": "Detention prisoners cannot commit Art. 157, whereas Arts. 156 and 224 apply to both detention and convicted prisoners."
+      },
+      {
+        "label": "Variation 1: Prisoner Was Already Convicted by Final Judgment (Vallente 2016F Q2)",
+        "baseFacts": "Rommel Lachica was sentenced by final judgment to life imprisonment...",
+        "changedFact": "He escapes from New Bilibid Prison after 7 years and assumes fake name 'Rommel Agoncillo'.",
+        "affectedElement": "Conviction by final judgment + deprivation of liberty + escape during service.",
+        "resultingCrime": "Evasion of Service of Sentence (Art. 157) + Using Fictitious Name / Concealing True Name (Art. 178)",
+        "explanation": "Because Lachica was serving final judgment, he is personally guilty of Art. 157 Evasion plus Art. 178."
+      }
+    ]
+  },
+  {
+    "id": "DIST-09",
+    "title": "Direct Bribery (Art. 210) vs. Indirect Bribery (Art. 211) vs. Qualified Bribery (Art. 211-A) vs. Corruption (Art. 212)",
+    "category": "Crimes Committed by Public Officers",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2017F Q4 (PNP Chief Vegas Trip), 2018F MCQ #11, 2025F Q23 (Escalade Gift)",
+    "crimeA": {
+      "id": "RPC-210",
+      "name": "Direct Bribery (Art. 210) & Qualified Bribery (Art. 211-A)",
+      "legalBasis": "Arts. 210 & 211-A, Title Seven, RPC",
+      "offender": "Art. 210: Public officer. Art. 211-A: Law enforcement public officer.",
+      "punishableAct": "Art. 210: Agreeing to perform/omit an official act IN CONSIDERATION OF a gift/offer/promise. Art. 211-A: Refraining from arresting/prosecuting an offender for a crime punishable by reclusion perpetua/death in consideration of a bribe.",
+      "requiredIntent": "Quid pro quo agreement linking bribe to official act/omission.",
+      "distinguishingElement": "Presence of an AGREEMENT to perform/omit a specific official act in exchange for the bribe."
+    },
+    "crimeB": {
+      "id": "RPC-211",
+      "name": "Indirect Bribery (Art. 211) & Corruption of Public Officials (Art. 212)",
+      "legalBasis": "Arts. 211 & 212, Title Seven, RPC",
+      "offender": "Art. 211: Public officer. Art. 212: Private offeror/giver.",
+      "punishableAct": "Art. 211: Accepting gifts offered BY REASON OF OFFICE (no specific act promised). Art. 212: Offering or giving gifts under circumstances making the public officer liable for Direct or Indirect Bribery.",
+      "requiredIntent": "Acceptance of gift by virtue of office.",
+      "distinguishingElement": "NO quid pro quo agreement\u2014gift is accepted simply BY REASON OF OFFICE (requires actual acceptance!)."
+    },
+    "warningBanner": "BE CAREFUL: QUID PRO QUO AGREEMENT = DIRECT BRIBERY (ART. 210); FREE TRIP / ESCALADE ACCEPTED SIMPLY BY REASON OF OFFICE = INDIRECT BRIBERY (ART. 211)!",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario (Vallente 2017F Q4 / 2025F Q23)",
+        "baseFacts": "PNP Chief accepts free Las Vegas boxing tickets, hotel, and private jet ride (or President accepts an Escalade from a company) by virtue of his office, without promising any specific official act.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Actual acceptance of gift offered by reason of office, without specific quid pro quo agreement.",
+        "resultingCrime": "Indirect Bribery (Art. 211) + P.D. 46 / R.A. 6713 (and Art. 212 Corruption of Public Officials for the giver!)",
+        "explanation": "Accepting gifts offered by reason of office without an agreement to perform a specific act consummates Indirect Bribery."
+      },
+      {
+        "label": "Variation 1: Law Enforcer Takes \u20b15M Not to Arrest Murder Suspect",
+        "baseFacts": "PNP operative receives gift...",
+        "changedFact": "PNP operative accepts \u20b15,000,000 in consideration of refraining from arresting a suspect who committed Murder (reclusion perpetua).",
+        "affectedElement": "Law enforcement officer + refrains from arresting/prosecuting + reclusion perpetua/death offense + bribe.",
+        "resultingCrime": "Qualified Bribery (Art. 211-A)",
+        "explanation": "Refraining from arresting an offender for a reclusion perpetua offense in exchange for a bribe is Qualified Bribery."
+      }
+    ]
+  },
+  {
+    "id": "DIST-10",
+    "title": "Malversation (Art. 217) vs. Technical Malversation / Illegal Use (Art. 220) vs. Prohibited Interest (Art. 216)",
+    "category": "Crimes Committed by Public Officers",
+    "professorEmphasis": "Tier 1 \u2014 Tested in Vallente 2018F Q5 (Calida Security Agency) & MCQ #15, #21",
+    "crimeA": {
+      "id": "RPC-217",
+      "name": "Malversation of Public Funds or Property (Art. 217)",
+      "legalBasis": "Art. 217 (and Art. 222), RPC",
+      "offender": "Accountable public officer (or private custodian of local/public funds under Art. 222).",
+      "punishableAct": "Appropriating, taking, misappropriating, or consenting/permitting (even through negligence!) another to take public funds/property.",
+      "requiredIntent": "Dolo OR Culpa (negligence).",
+      "distinguishingElement": "Public funds are converted to PERSONAL/PRIVATE use or lost through negligence."
+    },
+    "crimeB": {
+      "id": "RPC-220",
+      "name": "Technical Malversation (Art. 220) & Possession of Prohibited Interest (Art. 216)",
+      "legalBasis": "Arts. 220 & 216, Title Seven, RPC",
+      "offender": "Art. 220: Public officer administering earmarked public funds. Art. 216: Public officer who directly/indirectly becomes interested in any contract or business in which it is his official duty to intervene.",
+      "punishableAct": "Art. 220: Applying earmarked public fund to ANOTHER PUBLIC USE. Art. 216: Holding direct/indirect financial interest in a contract/business where his office intervenes (Vallente 2018F Q5).",
+      "requiredIntent": "Art. 220: Mala prohibita (good faith no defense, Ysidoro v. People).",
+      "distinguishingElement": "Art. 220 diverts funds to a different PUBLIC purpose; Art. 216 punishes conflict-of-interest intervention (compare Art. 215 Prohibited Transactions = speculative exchange by appointive official)."
+    },
+    "warningBanner": "BE CAREFUL: PERSONAL POCKETING = ART. 217; DIFFERENT PUBLIC PURPOSE = ART. 220; INTERVENING IN FAMILY SECURITY CONTRACT = CHECK ART. 216 & R.A. 3019 SEC. 3(h)!",
+    "oneFactVariations": [
+      {
+        "label": "Base Scenario",
+        "baseFacts": "City Treasurer uses \u20b1500,000 appropriated by ordinance for road repair to pay overdue salaries of city hall janitors.",
+        "changedFact": "None (Baseline)",
+        "affectedElement": "Public fund appropriated by ordinance is applied to a DIFFERENT PUBLIC USE.",
+        "resultingCrime": "Technical Malversation / Illegal Use of Public Funds (Art. 220)",
+        "explanation": "Even though no centavo was pocketed, diverting earmarked public funds to another public purpose violates Art. 220."
+      },
+      {
+        "label": "Variation 1: Treasurer Uses \u20b1500,000 for Personal Debt",
+        "baseFacts": "Same \u20b1500,000 road fund...",
+        "changedFact": "City Treasurer uses the \u20b1500,000 to pay his personal credit card bill, intending to return it on payday.",
+        "affectedElement": "Personal appropriation of accountable public funds.",
+        "resultingCrime": "Malversation of Public Funds (Art. 217)",
+        "explanation": "Personal appropriation of public funds by an accountable officer is Malversation under Art. 217; subsequent restitution only mitigates."
+      }
+    ]
+  }
+]

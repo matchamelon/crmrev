@@ -1,0 +1,228 @@
+{
+  "doctrines": [
+    {
+      "id": "DOC-ART48-COMPOUND",
+      "name": "Compound Crime (Delito Compuesto)",
+      "legalBasis": "Article 48, 1st Clause, Revised Penal Code",
+      "definition": "When a SINGLE ACT constitutes two or more grave or less grave felonies.",
+      "requisites": [
+        "1. That only a SINGLE ACT is performed by the offender (single physical act / single bullet / single bomb / single car-ramming);",
+        "2. That the single act produces two or more grave felonies, or one or more grave and one or more less grave felonies, or two or more less grave felonies (LIGHT felonies are NEVER complexed\u2014they are either absorbed or punished separately!)."
+      ],
+      "penaltyRule": "Impose the penalty for the MOST SERIOUS CRIME in its MAXIMUM PERIOD.",
+      "classicExamples": [
+        "Albert stabs Teacher Cheryl while she is teaching class: ONE act of stabbing produces Direct Assault (Art. 148) + Murder (Art. 248) -> Complex Crime of Direct Assault with Murder (Vallente 2019F Q1; QUAMTO Gelig/2017 Bar).",
+        "Throwing a single hand grenade killing 3 people and seriously injuring 2 -> Complex Crime of Multiple Murder with Multiple Frustrated/Attempted Murder (People v. Guillen).",
+        "Firing a submachine gun (multiple bursts = multiple acts -> NOT compound crime! People v. Tabaco)."
+      ],
+      "exceptionsAndTraps": [
+        "TRAP (Vallente 2018F Q7 \u2014 Jeron Teng BGC Brawl): Resulting injuries include Serious Physical Injuries AND Slight Physical Injuries -> Slight Physical Injuries is a LIGHT felony, so it CANNOT be complexed under Art. 48; charge SEPARATELY!",
+        "TRAP: Under Ivler v. Modesto-San Pedro, Art. 365 Reckless Imprudence is a single quasi-offense with its own penalty structure and cannot be split across separate informations."
+      ]
+    },
+    {
+      "id": "DOC-ART48-PROPER",
+      "name": "Complex Crime Proper (Delito Complejo)",
+      "legalBasis": "Article 48, 2nd Clause, Revised Penal Code",
+      "definition": "When an offense is a NECESSARY MEANS for committing the other.",
+      "requisites": [
+        "1. That at least two offenses are committed;",
+        "2. That one or some of the offenses must be NECESSARY to commit the other (indispensable in the factual execution, though not legally an inherent element);",
+        "3. That both or all the offenses must be punished under the SAME STATUTE (RPC)."
+      ],
+      "penaltyRule": "Impose the penalty for the MOST SERIOUS CRIME in its MAXIMUM PERIOD.",
+      "classicExamples": [
+        "Estafa through Falsification of Public, Official, or Commercial Documents (Arts. 315 & 171/172): Falsification of a public/commercial document is consummated before damage, serving as the necessary means to commit Estafa.",
+        "Forcible Abduction with Rape (Arts. 342 & 266-A): Abducting a woman with lewd design as the necessary means to rape her (only the FIRST rape is complexed; subsequent rapes are separate counts of Rape! People v. Garcia)."
+      ],
+      "exceptionsAndTraps": [
+        "HUGE BAR TRAP \u2014 NO Complex Crime of Estafa through Falsification of a PRIVATE Document! Both require damage/intent to cause damage. If private document is falsified to defraud -> Falsification of Private Document ONLY; if falsified after to conceal an already committed Estafa -> Estafa ONLY!",
+        "If subsequent act is done only to CONCEAL a prior crime (e.g., burning house after killing victim to hide corpse) -> TWO SEPARATE CRIMES (Murder + Arson)!"
+      ]
+    },
+    {
+      "id": "DOC-SPECIAL-COMPLEX",
+      "name": "Special Complex Crimes (Composite Crimes)",
+      "legalBasis": "Specific RPC / SPL Provisions (Art. 294, Art. 267, Art. 266-B, R.A. 10883)",
+      "definition": "Two or more crimes which the statute itself fuses into a SINGLE INDIVISIBLE OFFENSE with one specific statutory penalty, regardless of the number of victims killed/raped on the occasion.",
+      "requisites": [
+        "1. Expressly defined and penalized as one indivisible composite offense by statute (NOT governed by Art. 48);",
+        "2. Specific controlling intent required by law (e.g., in Robbery with Homicide, original criminal design MUST be to ROB, and killing occurs by reason or on the occasion of the robbery)."
+      ],
+      "penaltyRule": "Single indivisible penalty fixed directly by the specific article (NOT Art. 48 max-period rule).",
+      "classicExamples": [
+        "Robbery with Homicide (Art. 294 par. 1): Even if 5 people are killed on the occasion of robbery (including a co-robber or bystander!), there is ONLY ONE crime of Robbery with Homicide.",
+        "Kidnapping with Homicide/Rape (Art. 267 last par., tested in Vallente 2017MT Q5 \u2014 Admiral Robot beheading kidnapped hostages -> Kidnapping for Ransom with Homicide, plus Qualified Piracy / PD 532 for seizing yacht!); Rape with Homicide (Art. 266-B)."
+      ],
+      "exceptionsAndTraps": [
+        "ONE-FACT REVERSAL: If offender's ORIGINAL INTENT was to KILL (Murder/Homicide), and taking the victim's wallet/watch was a mere AFTERTHOUGHT -> NOT Robbery with Homicide! Offender commits TWO SEPARATE CRIMES: Murder/Homicide + Theft!"
+      ]
+    },
+    {
+      "id": "DOC-POLITICAL-ABSORPTION",
+      "name": "Political Crime Absorption Doctrine (Hernandez Doctrine)",
+      "legalBasis": "People v. Hernandez; Enrile v. Salazar; Art. 134 / Art. 114 RPC",
+      "definition": "Common crimes (murder, arson, physical injuries, robbery, kidnapping) committed in furtherance of TREASON, REBELLION, or COUP D'\u00c9TAT are ABSORBED and CANNOT be complexed or prosecuted separately.",
+      "requisites": [
+        "1. Principal crime is Treason (Art. 114), Rebellion (Art. 134), or Coup d'\u00e9tat (Art. 134-A);",
+        "2. Common crime was committed for a POLITICAL purpose in furtherance of the rebellion/treason (NOT for private vengeance or personal lust)."
+      ],
+      "penaltyRule": "Only ONE crime of Treason / Rebellion / Coup d'\u00e9tat is charged; common crimes are absorbed.",
+      "classicExamples": [
+        "Rebels ambushing an army convoy and burning a municipal hall to overthrow the government -> Simple Rebellion ONLY."
+      ],
+      "exceptionsAndTraps": [
+        "CRITICAL EXCEPTION #1 \u2014 SEDITION (Art. 139): The Hernandez absorption doctrine DOES NOT APPLY TO SEDITION! Murder or Arson committed during Sedition = SEPARATE CRIMES of Sedition + Murder (People v. Cabrera; Vallente 2019F Q2)!",
+        "CRITICAL EXCEPTION #2 \u2014 PRIVATE MOTIVE: If a rebel kills a personal rival over a land dispute or commits Rape (satisfaction of private lust, People v. Perez), it is NEVER absorbed -> Separate crime!"
+      ]
+    },
+    {
+      "id": "DOC-CONTINUADO",
+      "name": "Continued Crime (Delito Continuado) vs. Continuing/Transitory Crime",
+      "legalBasis": "Jurisprudential Single-Impulse Doctrine (People v. De Leon; Santiago v. Garchitorena)",
+      "definition": "Delito Continuado: A single crime consisting of a series of acts arising from ONE CRIMINAL RESOLUTION / IMPULSE violating the same penal provision at about the same time and place. Continuing/Transitory Crime: Offense whose elements occur across multiple territorial jurisdictions (e.g., Kidnapping, Piracy).",
+      "requisites": [
+        "1. Plurality of acts performed separately;",
+        "2. Unity of penal provision violated;",
+        "3. Unity of criminal intent or purpose (single criminal impulse)."
+      ],
+      "penaltyRule": "Punished as ONE SINGLE CRIME (values aggregated in Theft).",
+      "classicExamples": [
+        "Thief enters one chicken coop at midnight and steals 2 roosters belonging to A and 1 rooster belonging to B -> ONE count of Theft."
+      ],
+      "exceptionsAndTraps": [
+        "Firing a pistol 3 separate times at 3 people = 3 Separate Murders (neither compound nor delito continuado \u2014 Foreseeable distinct human lives rule!)."
+      ]
+    }
+  ],
+  "matrix": [
+    {
+      "principalCrime": "Treason (Art. 114) / Rebellion (Art. 134) / Coup d'\u00e9tat (Art. 134-A)",
+      "relatedAct": "Murder, Homicide, Physical Injuries, Arson, Robbery committed in furtherance of political objective",
+      "status": "ABSORBED",
+      "controllingRule": "Political Crime / Hernandez Doctrine (People v. Hernandez; Enrile v. Salazar)",
+      "exception": "If committed for PRIVATE motive/vengeance or personal lust (e.g., Rape), it is SEPARATELY PUNISHABLE."
+    },
+    {
+      "principalCrime": "Sedition (Art. 139)",
+      "relatedAct": "Murder or Homicide committed during the seditious uprising",
+      "status": "SEPARATELY PUNISHABLE",
+      "controllingRule": "People v. Cabrera (Hernandez absorption does NOT extend to Sedition; tested in Vallente 2019F Q2)",
+      "exception": "None \u2014 charge Sedition AND separate counts of Murder/Homicide."
+    },
+    {
+      "principalCrime": "Direct Assault (Art. 148)",
+      "relatedAct": "Murder, Homicide, Serious or Less Serious Physical Injuries resulting from the same attack",
+      "status": "COMPLEXED UNDER ART. 48",
+      "controllingRule": "Compound Crime (Art. 48) \u2014 e.g., Direct Assault with Murder (Vallente 2019F Q1; Gelig v. People)",
+      "exception": "SLIGHT Physical Injuries (Art. 266) is a light felony inherently ABSORBED in Direct Assault!"
+    },
+    {
+      "principalCrime": "Robbery with Homicide (Art. 294 par. 1)",
+      "relatedAct": "Multiple killings, Physical Injuries, or even Rape committed on the occasion of the same Robbery (when Homicide also occurs)",
+      "status": "INTEGRATED INTO ONE SPECIAL COMPLEX CRIME",
+      "controllingRule": "People v. De Leon \u2014 All killings/injuries on occasion of robbery merge into ONE count of Robbery with Homicide.",
+      "exception": "If primary intent was to KILL and taking property was an afterthought -> Separate Murder/Homicide + Theft!"
+    },
+    {
+      "principalCrime": "Destructive / Simple Arson (Art. 320 / P.D. 1613)",
+      "relatedAct": "Death of a person resulting on the occasion of intentional burning of property (without prior intent to kill)",
+      "status": "ABSORBED IN ARSON (Raises Penalty to Reclusion Perpetua)",
+      "controllingRule": "People v. Malngan \u2014 If main objective is to burn the building and death results, Homicide is absorbed in Arson.",
+      "exception": "ONE-FACT FLIP (Vallente 2018F MCQ #30): If main objective was to KILL using fire -> MURDER (Art. 248) or PARRICIDE (Art. 246 if spouse/parent/child), and Arson is absorbed!"
+    },
+    {
+      "principalCrime": "Estafa (Art. 315)",
+      "relatedAct": "Falsification of PUBLIC, OFFICIAL, or COMMERCIAL Document (Art. 171/172)",
+      "status": "COMPLEXED UNDER ART. 48",
+      "controllingRule": "Complex Crime Proper \u2014 Estafa through Falsification of Public/Official/Commercial Document",
+      "exception": "If document is a PRIVATE document -> NO COMPLEX CRIME! Charge ONLY Falsification of Private Document (if means to defraud) OR ONLY Estafa (if falsified after to conceal)."
+    },
+    {
+      "principalCrime": "Murder / Homicide / Robbery / Illegal Detention",
+      "relatedAct": "Use of Loose / Unlicensed Firearm (R.A. 10591, Sec. 29)",
+      "status": "ABSORBED AS SPECIAL AGGRAVATING CIRCUMSTANCE",
+      "controllingRule": "Sec. 29, R.A. 10591 \u2014 Use of loose firearm in committing a crime is absorbed/aggravating, NOT a separate offense.",
+      "exception": "If offender merely POSSESSED the loose firearm WITHOUT USING it in the crime -> SEPARATE AND DISTINCT OFFENSE (2025 Blue Notes p. 246)!"
+    },
+    {
+      "principalCrime": "Estafa (Art. 315 par. 2[d])",
+      "relatedAct": "Issuance of Worthless Check (B.P. Blg. 22)",
+      "status": "SEPARATELY PUNISHABLE (BOTH MAY BE CHARGED)",
+      "controllingRule": "Lozano v. Martinez \u2014 Estafa (mala in se, deceit + damage) and B.P. 22 (mala prohibita) are distinct offenses; no double jeopardy.",
+      "exception": "If check was issued for a PRE-EXISTING debt -> B.P. 22 ONLY (no Estafa 2[d])."
+    },
+    {
+      "principalCrime": "Trafficking in Persons (R.A. 9208 / 11862) or Illegal Recruitment",
+      "relatedAct": "Estafa (Art. 315)",
+      "status": "SEPARATELY PUNISHABLE",
+      "controllingRule": "People v. Gallo \u2014 Mala prohibita special law violation does not bar separate RPC Estafa prosecution.",
+      "exception": "Elements of each offense must be independently established."
+    },
+    {
+      "principalCrime": "Reckless Imprudence Resulting in Serious Physical Injuries (Art. 365)",
+      "relatedAct": "Failing to Lend On-the-Spot Help to One's Own Victim (Art. 365 last par. vs. Art. 275 par. 2)",
+      "status": "QUALIFIES ART. 365 PENALTY ONE DEGREE HIGHER (CANNOT BE COMPLEXED UNDER ART. 48)",
+      "controllingRule": "Art. 365 last par. raises the penalty one degree higher for failing to help victim (Vallente 2018F MCQ #26 tests why dolo Art. 275 and culpa Art. 365 can NEVER be complexed under Art. 48!).",
+      "exception": "Intentional felony and culpable quasi-offense cannot be complexed."
+    }
+  ],
+  "networkEdges": [
+    {
+      "from": "Treason (Art. 114)",
+      "to": "Murder / Arson (Arts. 248, 320)",
+      "relation": "ABSORBS",
+      "color": "green",
+      "note": "Political Crime Doctrine when done in furtherance of war effort."
+    },
+    {
+      "from": "Rebellion (Art. 134)",
+      "to": "Murder / Kidnapping / Robbery",
+      "relation": "ABSORBS",
+      "color": "green",
+      "note": "Hernandez Doctrine \u2014 political crimes absorb common crimes in furtherance thereof."
+    },
+    {
+      "from": "Sedition (Art. 139)",
+      "to": "Murder (Art. 248)",
+      "relation": "SEPARATE OFFENSE",
+      "color": "red",
+      "note": "People v. Cabrera & Vallente 2019F Q2 \u2014 Sedition NEVER absorbs Murder!"
+    },
+    {
+      "from": "Direct Assault (Art. 148)",
+      "to": "Murder / Homicide / Serious PI",
+      "relation": "ART. 48 COMPOUND",
+      "color": "purple",
+      "note": "Single attack on PA/APA in duty = Complex Crime (Slight PI is absorbed)."
+    },
+    {
+      "from": "Falsification of Public Doc (Art. 171/172)",
+      "to": "Estafa (Art. 315)",
+      "relation": "NECESSARY MEANS (ART. 48)",
+      "color": "purple",
+      "note": "Complex Crime Proper (CONTRA: Private Doc = NO complex crime!)."
+    },
+    {
+      "from": "Robbery (Art. 293)",
+      "to": "Homicide / Rape on Occasion",
+      "relation": "SPECIAL COMPLEX (ART. 294)",
+      "color": "orange",
+      "note": "Indivisible composite felony if original intent was to ROB."
+    },
+    {
+      "from": "Arson (P.D. 1613)",
+      "to": "Resulting Death",
+      "relation": "ABSORBS IF INTENT=BURN",
+      "color": "blue",
+      "note": "People v. Malngan; flips to Murder/Parricide if primary intent was to KILL!"
+    },
+    {
+      "from": "Estafa 2(d) (Art. 315)",
+      "to": "B.P. Blg. 22",
+      "relation": "SEPARATE OFFENSE",
+      "color": "red",
+      "note": "Mala in se vs. Mala prohibita \u2014 both may be prosecuted simultaneously."
+    }
+  ]
+}

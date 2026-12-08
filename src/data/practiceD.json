@@ -1,0 +1,371 @@
+[
+  {
+    "id": "PQ-021",
+    "level": 2,
+    "module": "Module 4 — Persons & Domestic Crimes (Arts. 246, 247, 248, 253, 262, 263, 266-A, 320)",
+    "topic": "Parricide (Art. 246) vs. Murder (Art. 248) vs. Arson (Art. 320)",
+    "question": "Fred learned that his wife was having an affair. While she was taking a nap one afternoon, Fred set fire to their house in order to kill her. The house burned down and his wife died in the fire. What crime did Fred commit?",
+    "choices": [
+      "A. Arson under Article 320",
+      "B. Homicide under Article 249",
+      "C. Murder under Article 248",
+      "D. Parricide under Article 246"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "answer": "1. ANSWER: D — Parricide under Article 246, RPC. The killing of a legitimate spouse is parricide, and the arson used as the means is absorbed.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 246: \"Any person who shall kill his father, mother, or child, whether legitimate or illegitimate, or any of his ascendants, or descendants, or his legitimate spouse, shall be punished by reclusion perpetua to death.\" The relationship is the element that converts killing into parricide, and it dispenses with the qualifying circumstances needed for murder. Where the offender's primary intent is to kill and fire is merely the means, the resulting felony is parricide (or murder), and arson is absorbed — the reverse of the People v. Malngan situation, where the primary intent was to burn and the resulting death was absorbed in arson.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Parricide (Art. 246) — (1) a person is killed; (2) the deceased is the offender's father, mother, child (legitimate or illegitimate), ascendant, descendant, or legitimate spouse; (3) the offender is the deceased's counterpart relative; (4) the death is caused by the offender. Note there is NO separate element of intent to kill as a qualification — the relationship is the qualifying element, but the act must still be a willful killing (or culpable under Article 365).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 is satisfied — the wife died. Elements 2 and 3 are satisfied — the victim is his legitimate spouse. Element 4 is satisfied — Fred set the fire. The decisive fact is the relationship AND the dominant intent: Fred set the fire specifically to kill her (not to commit arson with death as a mere result). Hence the offense is parricide, and arson is absorbed.",
+      "conclusion": "5. SHORT CONCLUSION: Fred committed Parricide under Article 246, RPC, with arson absorbed.",
+      "memoryAid": "6. MEMORY AID: \"Spouse killed? 246, not 248. Burn to kill = parricide; kill by accident during burn = arson.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Arson under Article 320",
+        "why": "Arson would absorb the resulting death only if the primary intent was to burn the property. Here the fire was the means to kill the wife — the intent to kill is dominant. Compare People v. Malngan, where the main objective was to burn."
+      },
+      {
+        "choice": "B. Homicide under Article 249",
+        "why": "Homicide is the residual offense when no qualifying circumstance or special relationship exists. The victim is Fred's legitimate spouse, which places the killing under Article 246."
+      },
+      {
+        "choice": "C. Murder under Article 248",
+        "why": "Murder requires any of the qualifying circumstances in Article 248 and expressly excludes the cases covered by Article 246. The spousal relationship excludes murder."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Fred set fire to the house purely to collect insurance and his sleeping wife died in the blaze.",
+      "answer": "Yes — the crime would become Arson under Article 320, with the resulting death absorbed and raising the penalty to reclusion perpetua.",
+      "why": "The one changed fact replaces the intent to kill with the intent to burn, which flips the classification from parricide absorbing arson to arson absorbing the resulting death."
+    },
+    "tags": [
+      "Art. 246",
+      "Art. 248",
+      "Art. 320",
+      "Absorption",
+      "Level 2"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2018F MCQ #30 (Fred)",
+    "relatedCrimeIds": [
+      "RPC-246",
+      "RPC-248",
+      "RPC-320"
+    ]
+  },
+  {
+    "id": "PQ-022",
+    "level": 3,
+    "module": "Module 4 — Persons & Domestic Crimes (Arts. 246, 247, 248, 253, 262, 263, 266-A, 320)",
+    "topic": "Death under Exceptional Circumstances (Art. 247)",
+    "question": "Mrs. Cooper, enraged to see her husband driving his car with his mistress, intentionally rammed her Fortuner into his Mercedes. The collision caused less serious physical injuries to her husband and the mistress, and slight physical injuries to six other motorists. What is Mrs. Cooper's liability to her husband and his mistress?",
+    "choices": [
+      "A. She is exempt from criminal liability because she acted under exceptional circumstances",
+      "B. She is liable for Less Serious Physical Injuries, because Article 247 requires that the spouse be surprised in the act of sexual intercourse",
+      "C. She is liable for Attempted Parricide",
+      "D. She is liable only for Malicious Mischief"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — She is liable for Less Serious Physical Injuries (and for the slight injuries to the six other motorists), because Article 247 does not apply.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 247 grants an EXEMPTING circumstance only when: (1) a legally married person surprises his/her spouse in the act of SEXUAL INTERCOURSE with another; (2) the killing or injury is inflicted upon the spouse or the paramour (or both) while in the act, or IMMEDIATELY THEREAFTER; and (3) the offender has not promoted or facilitated the prostitution of his/her spouse. Under paragraph 2, if the injuries inflicted are less serious or slight, the offender is EXEMPT from punishment — but ONLY where the Article 247 situation itself exists.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Article 247 requires — (1) a legally married offender; (2) surprise of the spouse in the actual act of sexual intercourse with another; (3) the killing or injury inflicted upon the spouse or paramour in the act or immediately thereafter; (4) the offender did not promote or facilitate the spouse's prostitution. The penal consequence attaches to the injury or killing itself; paragraph 2 sets the exemption for less serious/slight injuries.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 is satisfied — the offender is legally married. Element 2 FAILS. Catching a husband driving his car with his mistress is not catching him in the act of sexual intercourse. The decisive fact is the absence of the in flagrante sexual intercourse, which is required by the plain language of Article 247. Since Article 247 is unavailable, the injuries are governed by the ordinary provisions: Less Serious Physical Injuries (Art. 265) for the husband and mistress, Slight Physical Injuries (Art. 266) for the six motorists, plus any property-damage offense for the vehicles.",
+      "conclusion": "5. SHORT CONCLUSION: Mrs. Cooper is liable for Less Serious Physical Injuries as to her husband and the mistress and Slight Physical Injuries as to the other motorists; Article 247 is inapplicable.",
+      "memoryAid": "6. MEMORY AID: \"247 needs SEX caught in the act — not dinner, not a car ride, not a text.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. She is exempt from criminal liability because she acted under exceptional circumstances",
+        "why": "Article 247 is not established: riding together in a car is not sexual intercourse. Without the in flagrante requirement, there is no exempting circumstance."
+      },
+      {
+        "choice": "C. She is liable for Attempted Parricide",
+        "why": "There is no intent-to-kill shown, and a vehicular collision with the deliberate aim of injuring (not killing) does not reach attempted parricide; the injuries were less serious."
+      },
+      {
+        "choice": "D. She is liable only for Malicious Mischief",
+        "why": "This ignores the physical injuries actually inflicted on seven persons."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Mrs. Cooper actually caught her husband in the act of sexual intercourse, and after the pair fled in his car she pursued them using GPS and rammed the vehicle, causing less serious physical injuries.",
+      "answer": "She would be EXEMPT from punishment for those injuries under Article 247, paragraph 2.",
+      "why": "The changed fact supplies the in flagrante element, and the immediate hot pursuit satisfies the immediately thereafter requirement; paragraph 2 then exempts her from punishment for less serious and slight injuries."
+    },
+    "tags": [
+      "Art. 247",
+      "Art. 265",
+      "Art. 266",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2017F Essay Q2(a) and Q2(b)",
+    "relatedCrimeIds": [
+      "RPC-247",
+      "RPC-265",
+      "RPC-266"
+    ]
+  },
+  {
+    "id": "PQ-023",
+    "level": 4,
+    "module": "Module 4 — Persons & Domestic Crimes (Arts. 246, 247, 248, 253, 262, 263, 266-A, 320)",
+    "topic": "Mutilation (Art. 262) vs. Serious Physical Injuries (Art. 263)",
+    "question": "Katie and Brent had been live-in partners for a year. One evening she opened his phone and read lewd messages he had sent to another woman. Enraged, she attacked him and squeezed and struck his groin, permanently reducing his capacity for sexual intercourse. She did not sever or cut off his organ. What crime did Katie commit?",
+    "choices": [
+      "A. Mutilation under Article 262",
+      "B. Serious Physical Injuries under Article 263, paragraph 1 (the act of lasciviousness or the like resulting in impotence)",
+      "C. Death or physical injuries under exceptional circumstances (Art. 247)",
+      "D. Acts of Lasciviousness under Article 336"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Serious Physical Injuries under Article 263, paragraph 1, RPC, because the resulting impotence is one of the enumerated serious results, and the essential act of mutilation — the lopping or clipping off of a reproductive organ — is absent.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 262, RPC: \"The contract or mutilation of a person shall be punished ...\" — the essence of mutilation is the LO PPING or CLIPPING OFF of a reproductive organ (castration, or the lopping off of the genitals). Article 263, paragraph 1, penalizes any person who shall inflict physical injuries which shall result in impotence, among other enumerated serious consequences. Without severance, there is no mutilation.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 262 — (1) there is mutilation, i.e., the act of lopping or clipping off a reproductive organ; (2) the act is either intentional or, in the second paragraph of Art. 262, for the purpose of avoiding procreation or castrating. Art. 263(1) — (1) the offender inflicts physical injury; (2) the injury causes one of the enumerated serious consequences, including impotence; (3) the act is not punishable by a higher specific article.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 of mutilation fails — there was no severance, only squeezing and striking. Because lust was not proven and the injuries are to an adult, Article 336 fails. Article 247 fails because there is no legal marriage and no catching in the act of sexual intercourse. However, the striking produced IMPOTENCE — an enumerated serious consequence under Article 263, paragraph 1. The decisive fact is the permanent impairment without severance.",
+      "conclusion": "5. SHORT CONCLUSION: Katie is liable for Serious Physical Injuries resulting in impotence under Article 263, paragraph 1, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Cut off = 262; destroyed the function = 263.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Mutilation under Article 262",
+        "why": "Mutilation requires the actual lopping or clipping off of the organ. Squeezing/blunt trauma causing functional impotence is not mutilation."
+      },
+      {
+        "choice": "C. Death or physical injuries under exceptional circumstances (Art. 247)",
+        "why": "Article 247 requires a legal marriage and the offender surprising the spouse in the act of sexual intercourse. Live-in partners are outside Article 247, and discovery of text messages is not the in flagrante situation."
+      },
+      {
+        "choice": "D. Acts of Lasciviousness under Article 336",
+        "why": "Acting out of jealousy and rage is not lewd design; the act was aimed at injuring, not at satisfying lust."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Katie cut off Brent's penis with a kitchen knife.",
+      "answer": "The crime becomes Mutilation under Article 262.",
+      "why": "The one changed fact — severance of the reproductive organ — supplies the element missing from Article 262."
+    },
+    "tags": [
+      "Art. 262",
+      "Art. 263",
+      "Art. 247",
+      "Level 4"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2019F Q8 (Katie and Brent)",
+    "relatedCrimeIds": [
+      "RPC-262",
+      "RPC-263",
+      "RPC-247"
+    ]
+  },
+  {
+    "id": "PQ-024",
+    "level": 3,
+    "module": "Module 4 — Persons & Domestic Crimes (Arts. 246, 247, 248, 253, 262, 263, 266-A, 320)",
+    "topic": "Murder (Art. 248) — qualifying circumstances",
+    "question": "Jingo shot Viktor from behind at close range while Viktor was walking alone on a dark street. There was no warning, no confrontation, and Viktor had no opportunity to defend himself. What crime did Jingo commit?",
+    "choices": [
+      "A. Homicide under Article 249",
+      "B. Murder under Article 248, qualified by treachery",
+      "C. Attempted Murder if Viktor survived",
+      "D. Parricide under Article 246"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Murder under Article 248, RPC, qualified by treachery (alevosia).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 248 penalizes the killing of a person under any of the qualifying circumstances enumerated therein, including \"with treachery.\" There is treachery when the offender commits any of the crimes against the person, employing means, methods, or forms in the execution that tend directly and especially to ensure its execution without risk to himself arising from the defense which the offended party might make (Art. 14, par. 16).",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Murder — (1) a person was killed; (2) the offender caused the death; (3) the killing was attended by any of the qualifying circumstances in Article 248; (4) the killing is neither parricide nor infanticide.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1, 2, and 4 are plainly satisfied. On element 3, the shooting from behind at close range, with no warning and no opportunity for the victim to defend himself, falls squarely within the settled definition of treachery. The decisive fact is the deliberate employment of a method that eliminated any risk from the victim's defense.",
+      "conclusion": "5. SHORT CONCLUSION: Jingo committed Murder under Article 248, RPC.",
+      "memoryAid": "6. MEMORY AID: \"No chance to defend = treachery = 248.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Homicide under Article 249",
+        "why": "Homicide requires that the killing be attended by no qualifying circumstance. Treachery is present here."
+      },
+      {
+        "choice": "C. Attempted Murder if Viktor survived",
+        "why": "The facts state that Viktor was killed; the hypothet is expressly conditioned on survival, which the facts contradict. If he survived, the stage would change — but the crime would still be attempted or frustrated murder."
+      },
+      {
+        "choice": "D. Parricide under Article 246",
+        "why": "The facts disclose no family relationship between Jingo and Viktor."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Viktor saw Jingo aim the gun, drew his own firearm, and was shot during a face-to-face exchange of fire.",
+      "answer": "The crime would be Homicide under Article 249 (treachery is absent because the victim was given the opportunity to defend himself).",
+      "why": "The single changed fact — the victim's capacity to fight back — removes alevosia."
+    },
+    "tags": [
+      "Art. 248",
+      "Art. 14(16)",
+      "Treachery",
+      "Level 3"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2024F Q8 (Jingo)",
+    "relatedCrimeIds": [
+      "RPC-248",
+      "RPC-249"
+    ]
+  },
+  {
+    "id": "PQ-025",
+    "level": 5,
+    "module": "Module 4 — Persons & Domestic Crimes (Arts. 246, 247, 248, 253, 262, 263, 266-A, 320)",
+    "topic": "Parricide (Art. 246) vs. Murder (Art. 248) — co-offenders",
+    "question": "Kimberly, the mother of a one-year-old child, stood by while her boyfriend Germarc beat the child to death. Kimberly was the child's mother and did nothing to stop the beating. What are their respective liabilities?",
+    "choices": [
+      "A. Germarc: parricide; Kimberly: parricide",
+      "B. Germarc: murder; Kimberly: parricide",
+      "C. Germarc: homicide; Kimberly: no liability",
+      "D. Germarc: murder; Kimberly: homicide"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Germarc is liable for Murder and Kimberly for Parricide.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 246 penalizes the killing by a person of his/her father, mother, child, ascendant, descendant, or legitimate spouse. The qualification is PERSONAL and attaches only to the relative of the victim. A person who is a stranger to the victim's bloodline or marriage cannot commit parricide; a killing by such a person, attended by a qualifying circumstance such as cruelty or taking advantage of superior strength, is murder under Article 248. This is the rule on personally qualified offenses: each offender's liability is measured by his own relationship to the victim.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Parricide — (1) a person is killed; (2) the deceased is the offender's parent, child, ascendant, descendant (legitimate or illegitimate), or legitimate spouse; (3) the offender caused the death. Murder — (1) a person was killed; (2) the offender caused the death; (3) a qualifying circumstance in Article 248 attended; (4) the killing is not parricide or infanticide.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: For Kimberly, the victim is her own child, so all elements of parricide are satisfied — her relationship is the qualifying element. For Germarc, the victim is not his child or relative, so Article 246 cannot apply to him; the beating of a one-year-old, with abuse of superior strength and/or cruelty, supplies the qualifying circumstance for murder under Article 248, element (4) being satisfied because on HIS part the killing is neither parricide nor infanticide.",
+      "conclusion": "5. SHORT CONCLUSION: Germarc committed Murder; Kimberly committed Parricide.",
+      "memoryAid": "6. MEMORY AID: \"Relationship is personal — the mother commits parricide, the stranger commits murder.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Germarc: parricide; Kimberly: parricide",
+        "why": "Parricide's qualifying element is personal and attaches only to the relative. Germarc bears no relationship to the child."
+      },
+      {
+        "choice": "C. Germarc: homicide; Kimberly: no liability",
+        "why": "Abuse of superior strength and the cruelty attending a fatal beating of a defenseless infant raise the killing beyond simple homicide, and Kimberly's failure to intervene while her child was being killed supplies her participation."
+      },
+      {
+        "choice": "D. Germarc: murder; Kimberly: homicide",
+        "why": "Reverses the relationship rule: as the mother, Kimberly's liability carries the parricide qualification."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Germarc was the child's own biological father, and Kimberly was his live-in partner unrelated to the child.",
+      "answer": "The liabilities would reverse: Germarc for Parricide, Kimberly for Murder (or as an accomplice, depending on her participation).",
+      "why": "The one changed fact swaps who bears the personal relationship to the victim."
+    },
+    "tags": [
+      "Art. 246",
+      "Art. 248",
+      "Personal qualification",
+      "Level 5"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2022F Q8 (Germarc and Kimberly)",
+    "relatedCrimeIds": [
+      "RPC-246",
+      "RPC-248"
+    ]
+  },
+  {
+    "id": "PQ-026",
+    "level": 3,
+    "module": "Module 4 — Persons & Domestic Crimes (Arts. 246, 247, 248, 253, 262, 263, 266-A, 320)",
+    "topic": "Giving assistance to suicide (Art. 253) vs. Parricide (Art. 246)",
+    "question": "Maria, Nora's younger sister, told her family she wanted to die. She begged her sister Isa to inject her with the lethal drugs she had obtained. Isa did nothing, but their mother administered the injection and Maria died. What is Isa's liability, if any, and why is parricide not the correct charge against the mother?",
+    "choices": [
+      "A. Isa is liable for parricide as a principal by indispensable cooperation; the mother is exempt",
+      "B. Isa is not liable because she did nothing; the mother is liable for Giving Assistance to Suicide under Article 253, second clause, and not parricide because the case falls under a special provision for killing at the victim's express request",
+      "C. Both are liable for murder",
+      "D. Isa is liable for unjust vexation only"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Isa is not liable because she performed no act and gave no assistance; the mother, should the facts show she administered the injection at Maria's express request, is liable under Article 253, second clause (Giving Assistance to Suicide), not parricide.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 253, RPC — \"Any person who shall assist another to commit suicide shall suffer the penalty of prision mayor; if such person lends his assistance to another to the extent of doing the killing himself, he shall suffer the penalty of reclusion temporal.\" Thus the article covers two modes: (1) assisting another in the act of committing suicide; and (2) doing the killing oneself at the suicidal person's request. It is a distinct provision that controls the case of a killing at the victim's express suicidal request.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: First mode — (1) the offender assists another in the act of committing suicide; (2) the assistance is rendered during the act. Second mode — (1) the offender does the killing himself; (2) the killing is at the express request of the suicidal person. Both modes require that the deceased freely and expressly asked to be killed.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: As to Isa, criminal liability requires an act of participation. She gave none — she did not procure, administer, or assist. The decisive fact as to her is the ABSENCE OF ANY ACT. As to the mother, the killing at Maria's express suicidal request falls within the second mode of Article 253. Note that Article 246 (parricide) presupposes a KILLING initiated by the relative; where the death proceeds from the victim's own suicidal design and the relative administers it at the victim's request, the specific provision is Article 253. This point reflects the uploaded model answer and is flagged as requiring careful discussion of the concurrence of Article 246 and Article 253 — the special provision governs killings at the victim's express request.",
+      "conclusion": "5. SHORT CONCLUSION: Isa incurs no criminal liability; the mother is liable under Article 253, second clause, not parricide.",
+      "memoryAid": "6. MEMORY AID: \"Victim asks to die and you do the killing = 253, not 246.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Isa is liable for parricide as a principal by indispensable cooperation; the mother is exempt",
+        "why": "Article 253 punishes the killing at the victim's request, so the mother is not exempt — and Isa, who did nothing, cannot be a principal by indispensable cooperation because there was no cooperation in any act of killing."
+      },
+      {
+        "choice": "C. Both are liable for murder",
+        "why": "Murder requires a qualifying circumstance under Article 248. The special provision for killings at the victim's express request is Article 253."
+      },
+      {
+        "choice": "D. Isa is liable for unjust vexation only",
+        "why": "There was no act of annoyance; Isa's inaction is simply not criminal."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose a stranger, not the sister, had supplied the lethal drugs to Maria, knowing what she intended.",
+      "answer": "The stranger would be liable under Article 253, first clause, for assisting suicide.",
+      "why": "The changed fact substitutes a stranger for a relative, removing any question of parricide and leaving the pure Article 253 first-mode case."
+    },
+    "tags": [
+      "Art. 253",
+      "Art. 246",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2019F Q10 (Nora/Isa)",
+    "relatedCrimeIds": [
+      "RPC-253",
+      "RPC-246"
+    ]
+  },
+  {
+    "id": "PQ-027",
+    "level": 5,
+    "module": "Module 4 — Persons & Domestic Crimes (Arts. 246, 247, 248, 253, 262, 263, 266-A, 320)",
+    "topic": "Rape (Art. 266-A) — cult leader; grave abuse of authority",
+    "question": "Rani was the leader of a group he called a life-coaching ministry. Teenage members of the group lived on a farm he controlled. Rani ordered four 14- and 15-year-old girls to have sex with him, telling them that this was required for their spiritual advancement, and that their families would suffer if they refused. What crime did Rani commit?",
+    "choices": [
+      "A. Qualified Seduction under Article 337",
+      "B. Rape under Article 266-A(1)(a) and (c), by force/intimidation and by grave abuse of authority — and possibly qualified rape under Article 266-B for the minority of the victims",
+      "C. Consented Abduction under Article 342",
+      "D. Acts of Lasciviousness only"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Rape under Article 266-A(1)(a) and (c), RPC, by force or intimidation and by grave abuse of authority, with the minority of the victims possibly qualifying the offense under Article 266-B and R.A. 11648.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 266-A(1): Rape is committed by a man who has carnal knowledge of a woman under any of the following circumstances — (a) by using force or intimidation; (b) when the woman is deprived of reason or otherwise unconscious; (c) by means of fraudulent machination or grave abuse of authority; (d) when the offended party is under twelve (now under sixteen, per R.A. 11648) or is demented. Article 266-B provides the penalty and lists the qualifying circumstances, including the victim's minority.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Mode (a) — (1) the offender is a man; (2) he had carnal knowledge of a woman; (3) the carnal knowledge was accompanied by force or intimidation. Mode (c) — (1) the offender is a man; (2) carnal knowledge; (3) accomplished by fraudulent machination or grave abuse of authority.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1 and 2 are satisfied as to each victim. On element 3, the facts supply BOTH modes: the threat that their families would suffer is intimidation, and Rani's total moral, spiritual, and physical control of the girls' lives on his farm is grave abuse of authority. Their apparent \"compliance\" is legally meaningless because consent is negated by the intimidation and abuse of authority. The decisive fact is the position of dominance exploited to negate consent. The ages (14 and 15) also require the RA 11648 / RA 7610 overlay to be addressed in the Information.",
+      "conclusion": "5. SHORT CONCLUSION: Rani committed multiple counts of Rape under Article 266-A(1)(a) and (c), with the victims' minority as a qualifying/privileged matter under Article 266-B and R.A. 11648.",
+      "memoryAid": "6. MEMORY AID: \"Cult leader's 'consent' = abuse of authority = rape.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Qualified Seduction under Article 337",
+        "why": "Article 337 requires consent obtained by abuse of authority over a virgin woman and yields only criminal liability for seduction — but here there was intimidation (threats to their families) and mass-scale subjection, which negates consent and elevates the offense to rape."
+      },
+      {
+        "choice": "C. Consented Abduction under Article 342",
+        "why": "Abduction is taking a woman away for lewd purposes. Here there is no taking away but repeated carnal knowledge by the leader."
+      },
+      {
+        "choice": "D. Acts of Lasciviousness only",
+        "why": "Acts of Lasciviousness (Art. 336) applies only where the lascivious acts do not amount to rape. Carnal knowledge is alleged."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Rani had merely told the girls sexually explicit jokes and hugged them but nothing more.",
+      "answer": "The crime would be Acts of Lasciviousness under Article 336 (or under R.A. 7610, Sec. 5(b), for the minors) — not rape.",
+      "why": "The one changed fact removes carnal knowledge, which is the element that separates rape from acts of lasciviousness."
+    },
+    "tags": [
+      "Art. 266-A",
+      "Art. 266-B",
+      "R.A. 11648",
+      "Grave abuse of authority",
+      "Level 5"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2019F Q6 (Rani, Grand Master)",
+    "relatedCrimeIds": [
+      "RPC-266-A",
+      "RPC-266-B",
+      "RPC-337"
+    ]
+  }
+]

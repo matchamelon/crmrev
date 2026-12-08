@@ -1,0 +1,316 @@
+[
+  {
+    "id": "PQ-008",
+    "level": 1,
+    "module": "Module 2 — Threats, Coercion & Unjust Vexation (Arts. 282, 283, 285, 286, 287)",
+    "topic": "Grave Threats (Art. 282)",
+    "question": "After a single date, Jacqueline sent Tom hundreds of text messages, including: \"Don't ever try to leave me... I'll kill you... I don't wanna be a murderer\" and \"Oh what would I do w ur blood! ... I'd wanna bathe in it.\" What crime did Jacqueline commit?",
+    "choices": [
+      "A. Grave Threats under Article 282",
+      "B. Light Threats under Article 283",
+      "C. Other Light Threats under Article 285",
+      "D. Unjust Vexation under Article 287"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "answer": "1. ANSWER: A — Grave Threats under Article 282, RPC (threat to commit a crime, made in writing and deliberately).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 282: \"Any person who shall threaten another with the infliction upon the person, honor or property of the latter or of his family of any wrong amounting to a crime, shall suffer\" the penalty — with the penalty being higher where the threat is made in writing or through a middleman, or where it is conditional and the condition is not attained.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) The offender threatens another with a wrong; (2) the wrong threatened amounts to a CRIME; (3) the threat is made with deliberate intent — and if the threat is conditional, whether the condition is attained or not, it is still Grave Threats; but if the threat is made in the HEAT OF ANGER and the offender does not persist in it, the crime is only Other Light Threats under Article 285.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1 and 2 are satisfied — killing is a crime and the wrong was directed at Tom's person. Element 3 is satisfied — the threats were sent repeatedly, in writing, over hundreds of messages; that persistence negates any 'heat of anger' downgrade. Because the threat to kill was repeated and deliberate, it is Article 282, not Article 285.",
+      "conclusion": "5. SHORT CONCLUSION: Jacqueline committed Grave Threats under Article 282, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Threat of a CRIME, deliberately made = 282; blurted in anger = 285.\""
+    },
+    "distractors": [
+      {
+        "choice": "B. Light Threats under Article 283",
+        "why": "Article 283 requires that the wrong threatened does NOT amount to a crime and that a condition or demand for money is imposed. Killing is a crime, so Article 283 does not apply."
+      },
+      {
+        "choice": "C. Other Light Threats under Article 285",
+        "why": "Article 285 covers a threat made in the HEAT OF ANGER with no persistence, or a threat of a NON-criminal wrong in anger, or drawing a weapon in a quarrel. The repeated, deliberate text messages negate heat of anger and persistence is clear."
+      },
+      {
+        "choice": "D. Unjust Vexation under Article 287",
+        "why": "Unjust Vexation requires human conduct that annoys or irritates without physical violence and WITHOUT any threat of a crime. A death threat is squarely Article 282."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Jacqueline shouted \"Papatayin kita!\" once during an argument in the office corridor and then immediately walked away and never repeated it.",
+      "answer": "The crime would be Other Light Threats under Article 285, paragraph 2.",
+      "why": "The change is from a deliberate, persistent, repeated threat to a single oral outburst in the heat of anger with no persistence — precisely the downgrade in Article 285."
+    },
+    "tags": [
+      "Art. 282",
+      "Art. 285",
+      "Level 1"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2018F Essay Q1 (Jacqueline/Tom)",
+    "relatedCrimeIds": [
+      "RPC-282",
+      "RPC-283",
+      "RPC-285",
+      "RPC-287"
+    ]
+  },
+  {
+    "id": "PQ-009",
+    "level": 3,
+    "module": "Module 2 — Threats, Coercion & Unjust Vexation (Arts. 282, 283, 285, 286, 287)",
+    "topic": "Light Threats (Art. 283) vs. Grave Threats (Art. 282)",
+    "question": "Tibo, a creditor, told his debtor: \"If you don't pay me P50,000 by Friday, I will report your fake 2015 tax returns to the BIR and have you jailed.\" What crime, if any, did Tibo commit?",
+    "choices": [
+      "A. Grave Threats under Article 282",
+      "B. Light Threats under Article 283",
+      "C. Robbery by extortion under Article 294",
+      "D. No crime — a creditor may lawfully demand payment"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Light Threats under Article 283, RPC (threat of a wrong not amounting to a crime, with a demand for money or a condition).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 283: \"Any threat to commit a wrong not constituting a crime, made in the manner expressed in subdivision 1 of the next preceding article, shall be punished ... if the offender shall have made such threat with the purpose of ... exacting money or any other valuable consideration.\" Reporting a tax deficiency to the BIR is the exercise of a legal right, not the commission of a crime.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) The offender threatens to commit a wrong; (2) the wrong threatened does NOT amount to a crime; (3) the threat is made with the demand for money or other valuable consideration, or the threat is conditional.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 is satisfied — Tibo threatened to report the tax returns. Element 2 is satisfied — reporting to the BIR is legal; it is not a crime (a tax deficiency is not per se falsification unless the returns are shown to be false and deliberately falsified). Element 3 is satisfied — the threat was conditioned on payment of P50,000. The decisive fact is the non-criminal character of the wrong threatened.",
+      "conclusion": "5. SHORT CONCLUSION: Tibo committed Light Threats under Article 283, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Non-crime + demand for money = 283.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Grave Threats under Article 282",
+        "why": "Article 282 requires the threatened wrong to amount to a CRIME. Reporting a tax matter is legal; unless the return is itself shown to be falsified, there is no crime threatened."
+      },
+      {
+        "choice": "C. Robbery by extortion under Article 294",
+        "why": "Robbery requires the taking of personal property with intent to gain by means of violence or intimidation of persons. A conditional demand on a debtor, without taking property by intimidation, is Article 283."
+      },
+      {
+        "choice": "D. No crime — a creditor may lawfully demand payment",
+        "why": "A creditor may demand payment, but may not threaten a legal process coupled with a demand in the manner prohibited by Article 283."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Tibo threatened to kill the debtor unless he paid.",
+      "answer": "The crime becomes Grave Threats under Article 282.",
+      "why": "The single changed fact moves the threatened wrong from a lawful act to a crime, which is the element separating Article 283 from Article 282."
+    },
+    "tags": [
+      "Art. 283",
+      "Art. 282",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — built on the Vallente 2020F Q8 answer (Art. 283 for a non-crime threat with money demand)",
+    "relatedCrimeIds": [
+      "RPC-282",
+      "RPC-283"
+    ]
+  },
+  {
+    "id": "PQ-010",
+    "level": 2,
+    "module": "Module 2 — Threats, Coercion & Unjust Vexation (Arts. 282, 283, 285, 286, 287)",
+    "topic": "Grave Coercions (Art. 286)",
+    "question": "While Ma'am Cruz, a teacher, was giving a quiz, Danilo barged into the classroom, grabbed her by the hair, and dragged her to the door while shouting that he would bring her to the barangay hall right then. He threatened her with a fist but did not strike her. What crime did Danilo commit?",
+    "choices": [
+      "A. Grave Coercion under Article 286",
+      "B. Grave Threats under Article 282",
+      "C. Slight Illegal Detention under Article 268",
+      "D. No crime — the teacher was not injured"
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "answer": "1. ANSWER: A — Grave Coercion under Article 286, RPC.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 286: \"Any person who, by means of violence, threats or intimidation, shuts another in or prevents him from doing something not prohibited by law, or compels him to do something against his will, whether it be right or wrong, shall suffer.\" When the compulsion is IMMEDIATE and on the spot, the crime is Grave Coercion; when the harm threatened is FUTURE and conditional, the crime is Threats.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) The offender employs violence, threats, or intimidation; (2) the act prevents another from doing something not prohibited by law, or compels him to do something against his will; and (3) the offender has no authority of law.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 is satisfied — Danilo grabbed the teacher by the hair and threatened her with a fist. Element 2 is satisfied — he physically compelled her to leave the classroom, which she was lawfully doing her job in, and forced her toward the barangay hall against her will. Element 3 is satisfied — he is a private person with no authority to compel her. The decisive fact is the IMMEDIACY of the compulsion.",
+      "conclusion": "5. SHORT CONCLUSION: Danilo committed Grave Coercion under Article 286, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Immediate compulsion = 286; future harm = 282.\""
+    },
+    "distractors": [
+      {
+        "choice": "B. Grave Threats under Article 282",
+        "why": "Article 282 covers a threat of a FUTURE wrong amounting to a crime, not the immediate physical compulsion actually applied here."
+      },
+      {
+        "choice": "C. Slight Illegal Detention under Article 268",
+        "why": "Article 268 requires an actual deprivation of liberty (locking up or confinement). The facts show a forced movement toward the barangay hall, not a confinement."
+      },
+      {
+        "choice": "D. No crime — the teacher was not injured",
+        "why": "Grave Coercion does not require physical injury; the gravamen is the compulsion of the will by violence, threats, or intimidation."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Danilo instead said, \"I will kill you this time next week if you keep failing my sister,\" and walked away.",
+      "answer": "The crime becomes Grave Threats under Article 282.",
+      "why": "The changed fact moves the harm from immediate physical compulsion to a future, conditional threat of a crime."
+    },
+    "tags": [
+      "Art. 286",
+      "Art. 282",
+      "Level 2"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — aligns with Vallente 2019F Q1 (attack on a teacher in the performance of duty) and 2016F Q1's coercion distractors",
+    "relatedCrimeIds": [
+      "RPC-286",
+      "RPC-282",
+      "RPC-268"
+    ]
+  },
+  {
+    "id": "PQ-011",
+    "level": 2,
+    "module": "Module 2 — Threats, Coercion & Unjust Vexation (Arts. 282, 283, 285, 286, 287)",
+    "topic": "Unjust Vexation (Art. 287) — lewd design test",
+    "question": "At 3:00 a.m. inside a bar, Patron M pinched the backside of a 30-year-old VIP host while she was serving drinks, then immediately walked away laughing. She was not touched elsewhere, no force was used, and no other lewd act followed. Under the Revised Penal Code, what crime did M commit?",
+    "choices": [
+      "A. Acts of Lasciviousness under Article 336",
+      "B. Unjust Vexation under Article 287, paragraph 2",
+      "C. Grave Scandal under Article 200",
+      "D. Rape by sexual assault under Article 266-A, paragraph 2"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Unjust Vexation under Article 287, paragraph 2, RPC.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 287, paragraph 2 penalizes \"any person who shall perform any act not covered by the provisions of the preceding articles which ... shall unjustly annoy or irritate another person.\" Article 336 (Acts of Lasciviousness) requires lewd design and that the act be committed under the circumstances of Article 266-A(1) — i.e., with force, intimidation, or abuse of authority.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Acts of Lasciviousness (Art. 336) — (1) the offender commits an act of lasciviousness or lewdness; (2) the act is done with lewd design or intent; (3) it is committed under any of the circumstances of Article 266-A, paragraph 1 (force or intimidation, deprivation of reason, fraudulent machination or grave abuse of authority, or the victim being under 12 or demented). Unjust Vexation (Art. 287, par. 2) — (1) the offender performs an act; (2) the act is not covered by Arts. 280–286 nor by the other articles; (3) it annoys, irritates or vexes another; (4) it is unjust.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: There was no force, intimidation, or abuse of authority, and no lewd act beyond the fleeting pinch; the facts show no lewd design beyond the momentary act, and the victim is an adult. Aggravating Articles 266-A and 336 out, and there being no violence, the residual catch-all provision — Article 287(2) — applies. Note separately that the Safe Spaces Act (R.A. 11313) creates a distinct statutory violation of gender-based sexual harassment in public spaces; the question asks under the Revised Penal Code.",
+      "conclusion": "5. SHORT CONCLUSION: Under the RPC, the act is Unjust Vexation under Article 287, paragraph 2.",
+      "memoryAid": "6. MEMORY AID: \"No force, no lewd design, still annoying = 287(2).\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Acts of Lasciviousness under Article 336",
+        "why": "Article 336 requires lewd design plus any of the Article 266-A(1) circumstances. The facts negate force and intimidation; the fleeting pinch was treated in the uploaded model answer as short of the elements of Art. 336."
+      },
+      {
+        "choice": "C. Grave Scandal under Article 200",
+        "why": "Article 200 penalizes acts notoriously offensive to chastity or decency committed in a public place, but not the targeted annoyance of a particular person."
+      },
+      {
+        "choice": "D. Rape by sexual assault under Article 266-A, paragraph 2",
+        "why": "Article 266-A(2) requires the insertion of the penis into another's mouth, or of any instrument/object into the genital or anal orifice of another. No insertion is present."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose M instead pinned her arms against the wall and fondled her breasts while she struggled.",
+      "answer": "The crime becomes Acts of Lasciviousness under Article 336, RPC.",
+      "why": "The changed fact introduces force (an Article 266-A(1) circumstance) and unmistakable lewd design, which are the elements that lifts the act out of Article 287(2)."
+    },
+    "tags": [
+      "Art. 287",
+      "Art. 336",
+      "R.A. 11313",
+      "Level 2"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2018F Essay Q4 (Revel at the Palace bar)",
+    "relatedCrimeIds": [
+      "RPC-287",
+      "RPC-336"
+    ]
+  },
+  {
+    "id": "PQ-012",
+    "level": 4,
+    "module": "Module 2 — Threats, Coercion & Unjust Vexation (Arts. 282, 283, 285, 286, 287)",
+    "topic": "Unjust Vexation (Art. 287) vs. Acts of Lasciviousness (Art. 336) vs. Trespass (Art. 280)",
+    "question": "Olry forced his way inside the rented room of a 12-year-old girl at 10:00 p.m. against her will. Once inside, he sat beside her and repeatedly told her that he wanted to kiss and embrace her. He never touched her private parts, and he left when she began to cry loudly. Which statement best states his criminal liability?",
+    "choices": [
+      "A. He is liable only for Unjust Vexation under Article 287, paragraph 2, because there was no lewd act and no force applied to her person.",
+      "B. He is liable for Unjust Vexation under Article 287, paragraph 2, for the annoying conduct inside the room, and the forced entry against her will is a separate felony under Article 280 (Qualified Trespass to Dwelling).",
+      "C. He is liable for Acts of Lasciviousness under Article 336.",
+      "D. He is liable for Attempted Rape under Article 266-A in relation to Article 6."
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — The conduct inside the room is Unjust Vexation under Article 287, paragraph 2, and the forced entry against the occupant's will is a separate felony under Article 280 (Qualified Trespass to Dwelling) where violence or intimidation was used to enter.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 287, paragraph 2 penalizes any act not covered by Articles 280 to 286 which unjustly annoys or irritates another. Article 336 requires (1) an act of lasciviousness, (2) done with lewd design, and (3) committed under any of the circumstances of Article 266-A(1). Article 280 penalizes entering another's dwelling against the latter's will, qualified when by violence or intimidation.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 336 — (1) act of lasciviousness or lewdness; (2) lewd design; (3) any Article 266-A(1) circumstance (force/intimidation, unconsciousness, fraudulent machination or grave abuse of authority, or victim under 12/demented). Art. 280 — (1) entry into the dwelling of another; (2) against the will of the latter; (3) committed by violence or intimidation (for the QUALIFIED form).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The acts inside the room consisted only of words — there was no touching, no lewd act, and no lewd design proven by overt acts, so Article 336 fails on element 1 and 2. If there is no physical violence to the persons of others and no violence or intimidation in the entry, the residual and correct classification is Unjust Vexation under Article 287, paragraph 2 — which is exactly how the uploaded Vallente 2024F model answer treats the incident. But note the separate, independent fact: Olry entered against her will, which is the actus reus of Article 280; where the entry was forced, that felony is charged separately. Do not merge the two acts into one crime.",
+      "conclusion": "5. SHORT CONCLUSION: The words and conduct inside the room amount to Unjust Vexation; the forced entry, if established, is a separate Article 280 felony.",
+      "memoryAid": "6. MEMORY AID: Words alone = 287(2); forced entry = 280; insert = 266-A(2)."
+    },
+    "distractors": [
+      {
+        "choice": "A. He is liable only for Unjust Vexation under Article 287, paragraph 2, because there was no lewd act and no force applied to her person.",
+        "why": "This states the correct rule for the acts inside the room but wrongly treats the whole incident as a single offense; the entry against the occupant's will is a distinct actus reus under Article 280."
+      },
+      {
+        "choice": "C. He is liable for Acts of Lasciviousness under Article 336.",
+        "why": "Article 336 requires a lewd ACT and lewd design. Words expressing desire, without any touching or lewd physical act, do not satisfy the first two elements."
+      },
+      {
+        "choice": "D. He is liable for Attempted Rape under Article 266-A in relation to Article 6.",
+        "why": "There must be an overt act of sexual intercourse directly connected to the intended crime and not a mere preparatory act. Words alone, without any act of execution of carnal knowledge, are acts of preparation at most (see the Stages of Execution deck)."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Olry had in fact pinned the girl down and inserted his finger into her genital orifice.",
+      "answer": "The crime becomes Rape by sexual assault under Article 266-A, paragraph 2.",
+      "why": "The changed fact supplies the insertion of an object (a finger) into the genital orifice, which is the element of sexual assault."
+    },
+    "tags": [
+      "Art. 287",
+      "Art. 336",
+      "Art. 280",
+      "Level 4"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2024F Q6 (Olry)",
+    "relatedCrimeIds": [
+      "RPC-287",
+      "RPC-336",
+      "RPC-280",
+      "RPC-266-A"
+    ]
+  },
+  {
+    "id": "PQ-013",
+    "level": 5,
+    "module": "Module 2 — Threats, Coercion & Unjust Vexation (Arts. 282, 283, 285, 286, 287)",
+    "topic": "Rape by fraudulent machination (Art. 266-A) vs. Qualified Seduction (Art. 337)",
+    "question": "A man donated sperm at a clinic. Years later, a woman who had undergone artificial insemination learned his identity and had sex with him after he falsely told her he was in love with her. She later sued him for rape, alleging that he had lied to obtain her consent. What is the correct classification?",
+    "choices": [
+      "A. Rape under Article 266-A(1)(c) by fraudulent machination",
+      "B. Qualified Seduction under Article 337",
+      "C. No rape; the deception as to feelings does not constitute fraudulent machination that vitiates consent, and absent any other Article 266-A circumstance, no rape is committed",
+      "D. Estafa under Article 315"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "answer": "1. ANSWER: C — No rape. Deception as to the offender's feelings does not amount to the 'fraudulent machination' contemplated by Article 266-A(1)(c), absent proof that the fraud was the very means by which the woman's will was negated.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 266-A(1)(c) — rape is committed when carnal knowledge is accomplished by fraudulent machination or grave abuse of authority. Jurisprudence reads this in the context of a fraud that substitutes for, or supplants, the victim's free consent — not every lie told to obtain consent. Article 337 (Qualified Seduction) requires the offended party to be a virgin, over 12 and under 18, and the offender to be a person in public authority, a priest, a domestic, a guardian, a teacher, or one entrusted with her education or custody.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 266-A(1)(c) — (1) the offender is a man; (2) he has carnal knowledge of a woman; (3) the carnal knowledge is accomplished by fraudulent machination or grave abuse of authority. Art. 337 — (1) the offender holds an enumerated position of authority or trust; (2) the offended party is a virgin over 12 and under 18; (3) there is carnal knowledge with her consent obtained through abuse of authority or confidence.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements (1) and (2) of Article 266-A(1)(c) are present. Element (3) fails: the woman was an adult who consented; a lie about romantic feelings is not a machination that nullified her capacity to consent, and there is no force, intimidation, unconsciousness, or grave abuse of authority. Article 337 fails on every element that matters — the woman is not a virgin under 18 and the man holds no position of authority or trust. Note that the uploaded 2022F model answer argued for rape by fraudulent machination; that position is flagged in this app as a source conflict requiring verification against controlling jurisprudence, which treats fraudulent machination narrowly.",
+      "conclusion": "5. SHORT CONCLUSION: No rape and no seduction are committed on these facts; the lie about feelings does not supply the Article 266-A(1)(c) circumstance.",
+      "memoryAid": "6. MEMORY AID: A lie about love is not a machination; a lie about identity or authority may be."
+    },
+    "distractors": [
+      {
+        "choice": "A. Rape under Article 266-A(1)(c) by fraudulent machination",
+        "why": "This is the position taken in the uploaded 2022F model answer, but it requires reading 'fraudulent machination' broadly. Controlling doctrine treats the phrase as fraud that substitutes for consent; a lie about feelings between consenting adults does not qualify. Flagged for verification."
+      },
+      {
+        "choice": "B. Qualified Seduction under Article 337",
+        "why": "The woman is an adult and not a virgin under 18, and the man holds no position of authority, trust, or custody over her. Every element of Article 337 fails."
+      },
+      {
+        "choice": "D. Estafa under Article 315",
+        "why": "Estafa requires defraudation causing damage to property. There is no taking of money or property from the woman."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose a man gained entry to a woman's bed by pretending to be her husband in the dark, and had sex with her.",
+      "answer": "That IS rape by fraudulent machination — the fraud substituted for consent itself.",
+      "why": "The changed fact moves the deception from a lie about feelings to a fraud as to identity, which nullifies consent and satisfies Article 266-A(1)(c)."
+    },
+    "tags": [
+      "Art. 266-A",
+      "Art. 337",
+      "Fraudulent machination",
+      "Level 5"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2022F Q1 (sperm donor) — answer flagged as source conflict",
+    "relatedCrimeIds": [
+      "RPC-266-A",
+      "RPC-337"
+    ]
+  }
+]

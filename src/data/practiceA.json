@@ -1,0 +1,367 @@
+[
+  {
+    "id": "PQ-001",
+    "level": 1,
+    "module": "Module 1 — Detention & Arrest Suite (Arts. 124, 125, 128, 267, 269)",
+    "topic": "Arbitrary Detention (Art. 124)",
+    "question": "PO2 Delgado, while patrolling at 2:00 a.m., saw Rene standing alone at a street corner. Without any ordinance violation, warrant, or reasonable ground, Delgado handcuffed Rene, brought him to the station, and locked him in a cell for four hours before releasing him without charges. What crime did Delgado commit?",
+    "choices": [
+      "A. Delay in the Delivery of Detained Persons under Article 125",
+      "B. Arbitrary Detention under Article 124",
+      "C. Slight Illegal Detention under Article 268",
+      "D. Unlawful Arrest under Article 269"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Arbitrary Detention under Article 124, paragraph 1, RPC. Delgado is a public officer vesting authority to detain, and the detention had no legal ground from the very moment of arrest.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 124, RPC: \"Any public officer or employee who, without legal grounds, detains a person, shall suffer...\" In Milo v. Salanga, 20 SCRA 440, the Court held that the public officer must be vested with authority to detain; the essence of the offense is the detention itself, not the arrest.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) That the offender is a public officer or employee; (2) That he is vested with authority to detain; (3) That he detains a person; and (4) That the detention is without legal grounds. (Under Art. 124, par. 2, the crime is also committed by delay in delivery, or by failure to give notice of the detention to the proper judge/complainant.)",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 is satisfied — Delgado is a police officer (public officer). Element 2 is satisfied — a police officer is vested with authority to arrest and detain. Element 3 is satisfied — Rene was handcuffed and placed in a cell. Element 4 is satisfied — there was no crime being committed, no warrant, no ordinance violation, and no other legal ground. The decisive fact is that there was no legal ground AT THE MOMENT OF ARREST, which excludes Article 125 (which presumes a lawful warrantless arrest).",
+      "conclusion": "5. SHORT CONCLUSION: Delgado committed Arbitrary Detention under Article 124, paragraph 1, RPC. The four-hour duration is immaterial; unlawfulness attaches at inception.",
+      "memoryAid": "6. MEMORY AID: \"Illegal from the start = 124.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Delay in the Delivery of Detained Persons under Article 125",
+        "why": "Article 125 presupposes that the initial warrantless arrest was LAWFUL and that the officer merely failed to deliver the prisoner to the proper judicial authority within 12/18/36 hours. Here the arrest was unlawful from inception, so there was nothing lawful to 'delay'."
+      },
+      {
+        "choice": "C. Slight Illegal Detention under Article 268",
+        "why": "Article 268 requires that the offender is NOT a public officer, or that the detention is committed as if the offender were a private person. Delgado acted in his official capacity with authority to detain."
+      },
+      {
+        "choice": "D. Unlawful Arrest under Article 269",
+        "why": "Article 269 requires the specific purpose of arresting a person without reasonable ground TO DELIVER HIM TO THE PROPER AUTHORITIES. Article 269 applies to a private individual, or to a public officer acting without any authority to arrest. Here the officer had authority and the purpose was detention, not delivery."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the four hours stretched into a proper warrantless arrest in flagrante delicto — Rene is caught inserting a pick into a parked car — and Delgado held him for 30 hours without filing anything in court.",
+      "answer": "The crime becomes Delay in the Delivery of Detained Persons under Article 125, committed at the expiry of the 12/18/36-hour periods.",
+      "why": "Once the initial warrantless arrest is lawful, Article 124 is ruled out and Article 125 governs the failure to deliver the prisoner to the proper judicial authority within the statutory periods."
+    },
+    "tags": [
+      "Art. 124",
+      "Art. 125",
+      "Public officer",
+      "Level 1"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — modeled on Vallente 2019F Q4 and 2025F Q24",
+    "relatedCrimeIds": [
+      "RPC-124",
+      "RPC-125"
+    ]
+  },
+  {
+    "id": "PQ-002",
+    "level": 2,
+    "module": "Module 1 — Detention & Arrest Suite (Arts. 124, 125, 128, 267, 269)",
+    "topic": "Delay in the Delivery of Detained Persons (Art. 125)",
+    "question": "During an election day, barangay officials arrested Bert in flagrante delicto for carrying an unlicensed firearm. He was detained from 9:00 a.m. of election day until 10:00 a.m. three days later, when the fiscal finally received the papers. Was there a violation of Article 125?",
+    "choices": [
+      "A. No. The 36-hour period for crimes punishable by reclusion perpetua was not exceeded.",
+      "B. No. Sundays, holidays, and election days are excluded from the computation (Soria v. Desierto).",
+      "C. Yes. Article 125 requires delivery within 12 hours for light offenses, and 12 hours had lapsed.",
+      "D. Yes. The arrest was invalid because it happened during an election."
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — No violation of Article 125. The period within which the detained prisoner must be delivered to the proper judicial authority excludes Sundays, holidays, and election days.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: The second paragraph of Article 125 provides that the public officer must deliver the person detained to the proper judicial authority within 12 hours for light offenses, 18 hours for less grave offenses, and 36 hours for grave or less grave felonies punishable by reclusion perpetua. The periods refer to WORKING hours. Soria v. Desierto, G.R. No. 164588 (2005), held that Saturdays, Sundays, and holidays are excluded even if the penalty attached to the offense taken cognizance of is less than reclusion perpetua, because the Government works only on regular business days.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) The offender is a public officer or employee; (2) The offender detains a person; (3) The detention is by reason of a warrantless arrest under Rule 113, Sec. 5, Rules of Court; and (4) The offender fails to deliver the prisoner to the proper judicial authority within the statutory period of 12, 18, or 36 hours.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1–3 are satisfied. On element 4, the detention began on election day. Because election day is excluded, the clock does not start running until the next working day, and the intervening substantial periods are likewise excluded. The 24-hour-plus interval is not automatically a violation once non-working days are excluded.",
+      "conclusion": "5. SHORT CONCLUSION: No violation of Article 125 occurred because the statutory periods count only working hours and exclude Sundays, holidays, and election days.",
+      "memoryAid": "6. MEMORY AID: \"12–18–36, count only working days.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. No. The 36-hour period for crimes punishable by reclusion perpetua was not exceeded.",
+        "why": "The correct answer is still B, but this choice states the period rule imprecisely: Article 125 refers to the penalty attached to the offense for which the person was arrested and uses 12/18/36 hours — and the 36-hour period is for offenses punishable by reclusion perpetua, which the facts do not even mention. Choosing A instead of B leaves the election-day exclusion, on which the hypothetical turns, unaddressed."
+      },
+      {
+        "choice": "C. Yes. Article 125 requires delivery within 12 hours for light offenses, and 12 hours had lapsed.",
+        "why": "The 12-hour period could not have lapsed in full because non-working hours are excluded; this is exactly what Soria v. Desierto controls."
+      },
+      {
+        "choice": "D. Yes. The arrest was invalid because it happened during an election.",
+        "why": "An election-day warrantless arrest in flagrante is not per se invalid. Article 125 assumes a lawful warrantless arrest, and the election-day rule is a computation rule, not an invalidity rule."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose Bert was arrested on a Thursday and held until Monday morning without papers being received by the fiscal, with all intervening days regular working days.",
+      "answer": "Yes — a violation of Article 125 could then attach, provided the applicable 12/18/36 working-hour period has expired.",
+      "why": "The one-fact change removes the election-day exclusion; once the arrested person is held beyond the applicable working-hour period without delivery to the proper judicial authority, Article 125 applies."
+    },
+    "tags": [
+      "Art. 125",
+      "Soria v. Desierto",
+      "Computation",
+      "Level 2"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — modeled on Vallente 2017MT Q6 and 2017F Q3",
+    "relatedCrimeIds": [
+      "RPC-125"
+    ]
+  },
+  {
+    "id": "PQ-003",
+    "level": 2,
+    "module": "Module 1 — Detention & Arrest Suite (Arts. 124, 125, 128, 267, 269)",
+    "topic": "Delay in the Delivery of Detained Persons (Art. 125) vs. Arbitrary Detention (Art. 124)",
+    "question": "Margarita was in an airport when policemen informed her of a warrant of arrest that the police themselves had already earlier confirmed was erroneously issued against her. They nonetheless detained her for two days before releasing her. What is the liability of the policemen?",
+    "choices": [
+      "A. No crime — the arrest was made under a warrant, so Article 125 does not apply.",
+      "B. Arbitrary Detention under Article 124, because an erroneous warrant is legally nonexistent, so the detention is without legal ground.",
+      "C. Delay in the Delivery of Detained Persons under Article 125.",
+      "D. Error in the service of warrant of arrest under Article 129."
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Arbitrary Detention under Article 124. A warrant of arrest that is erroneous or void is legally nonexistent, so the detention is without legal ground.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 124, RPC penalizes detention WITHOUT legal grounds. A void warrant is legally equivalent to no warrant, and a detention made under a void warrant has no legal ground. Article 125 applies only to a person detained by reason of a lawful WARRANTLESS arrest.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) Public officer/employee; (2) vested with authority to detain; (3) detains a person; (4) without legal grounds.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The offenders are police officers (elements 1 and 2). They detained Margarita (element 3). The decisive fact is that the warrant was known to be erroneous, hence legally nonexistent — there was therefore no legal ground for the deprivation of liberty (element 4). Because the arrest was not a lawful warrantless arrest, Article 125 cannot apply.",
+      "conclusion": "5. SHORT CONCLUSION: The policemen are liable for Arbitrary Detention under Article 124, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Void warrant = no warrant = 124.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. No crime — the arrest was made under a warrant, so Article 125 does not apply.",
+        "why": "This correctly reasons that Article 125 does not apply but wrongly concludes there is no crime; a void warrant gives no legal ground to detain, which is Article 124 territory."
+      },
+      {
+        "choice": "C. Delay in the Delivery of Detained Persons under Article 125.",
+        "why": "Article 125 does not apply to arrests made by virtue of a warrant, and this warrant being void is legally a case of no warrant at all — but the officer's knowledge that the warrant was erroneous establishes lack of legal ground under Article 124, not a delay in delivery."
+      },
+      {
+        "choice": "D. Error in the service of warrant of arrest under Article 129.",
+        "why": "Article 129 penalizes the officer who delivers a warrant or executes a search warrant later than three days after its issuance, or acts without a certificate of probable cause; it does not cover an arbitrary two-day detention of a person."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the warrant was valid and regularly issued, and the policemen simply failed to deliver her to the court within 36 working hours.",
+      "answer": "The crime could then shift to Delay in the Delivery of Detained Persons under Article 125.",
+      "why": "With a valid warrant produced, the detention has legal ground at inception; Article 124 is excluded, and the failure shifts to the period computation under Article 125."
+    },
+    "tags": [
+      "Art. 124",
+      "Art. 125",
+      "Void warrant",
+      "Level 2"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2019F Q9 (bluebook answer)",
+    "relatedCrimeIds": [
+      "RPC-124",
+      "RPC-125"
+    ]
+  },
+  {
+    "id": "PQ-004",
+    "level": 2,
+    "module": "Module 1 — Detention & Arrest Suite (Arts. 124, 125, 128, 267, 269)",
+    "topic": "Violation of Domicile (Art. 128)",
+    "question": "Nine PNP anti-drug officers, without a search warrant, forced their way into the house of a retired professor at 5:00 a.m., ransacked her cabinets, and seized her papers while she protested. What crime is committed?",
+    "choices": [
+      "A. Qualified Trespass to Dwelling under Article 280",
+      "B. Violation of Domicile under Article 128",
+      "C. Violation of R.A. 6713 only",
+      "D. Conduct prejudicial to the best interest of the service"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Violation of Domicile under Article 128, paragraphs 1 and 2.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 128, RPC: \"The public officer or employee who, without authority of law or without judicial order, enters the dwelling of another against the will of the latter, or searches papers or other effects found therein, without the consent of the latter, shall suffer\" the penalty. Being a public officer acting in an official capacity is the element that distinguishes Article 128 from Article 280.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: As to the first mode — (1) the offender is a public officer or employee; (2) the offender enters the dwelling of another; (3) the entry is against the will of the latter; and (4) the entry is without authority of law or judicial order. As to the second mode — (1) public officer/employee; (2) he searches papers or other effects found in the dwelling; (3) the search is without the consent of the owner; and (4) it is without judicial order. Third mode (Article 128, par. 2) — a public officer who surreptitiously enters and refuses to leave when the owner orders him out.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The offenders are public officers. They entered the dwelling (element 2) and ransacked drawers and papers (mode 2 element 2). The entry and search were against the owner's will and without consent — she protested. Critically, the officers had no search warrant (the decisive fact). Hence Article 128 is consummated; it is not Article 280 because the intruders were public officers acting in an official operation.",
+      "conclusion": "5. SHORT CONCLUSION: The officers committed Violation of Domicile under Article 128, paragraphs 1 and 2, RPC, in relation to the constitutional warrant requirement.",
+      "memoryAid": "6. MEMORY AID: \"Public officer + no judicial order + house = 128.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Qualified Trespass to Dwelling under Article 280",
+        "why": "Article 280 governs a PRIVATE person entering another's dwelling against the latter's will. A public officer carrying out an official operation without a warrant commits Article 128."
+      },
+      {
+        "choice": "C. Violation of R.A. 6713 only",
+        "why": "R.A. 6713 (Code of Conduct) is administrative; it does not displace a specific penal prohibition under the RPC."
+      },
+      {
+        "choice": "D. Conduct prejudicial to the best interest of the service",
+        "why": "This is an administrative offense, not a felony; the facts expressly constitute the felony defined in Article 128."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the intruders were private individuals, not police officers, and used force to enter.",
+      "answer": "The crime becomes Qualified Trespass to Dwelling under Article 280.",
+      "why": "The single changed fact is the identity/capacity of the offender — the one element that separates Article 128 from Article 280."
+    },
+    "tags": [
+      "Art. 128",
+      "Art. 280",
+      "Level 2"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2024F Q7",
+    "relatedCrimeIds": [
+      "RPC-128",
+      "RPC-280"
+    ]
+  },
+  {
+    "id": "PQ-005",
+    "level": 3,
+    "module": "Module 1 — Detention & Arrest Suite (Arts. 124, 125, 128, 267, 269)",
+    "topic": "Unlawful Arrest (Art. 269) vs. Arbitrary Detention (Art. 124)",
+    "question": "Arnel, a civilian barangay tanod with no arrest authority beyond his functions, arrested Nestor without any reasonable ground and took him to the police station solely so that the police could investigate him. Nestor was released the next day. What crime is committed by Arnel?",
+    "choices": [
+      "A. Arbitrary Detention (Art. 124)",
+      "B. Unlawful Arrest (Art. 269)",
+      "C. Serious Illegal Detention (Art. 267)",
+      "D. No crime; a barangay tanod is a public officer authorized to arrest."
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Unlawful Arrest under Article 269, RPC.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 269, RPC: \"Any person who, without reasonable ground, arrests or detains another for the purpose of delivering the latter to the proper authorities, shall be punished.\" Article 269 penalizes the arrest itself; it does not require that a detention follow.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) The offender arrests or detains another person; (2) the arrest/detention is without reasonable ground; and (3) the purpose is to deliver the person arrested to the proper authorities.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 is satisfied — Nestor was arrested. Element 2 is satisfied — there was no reasonable ground (no crime witnessed, no warrant). Element 3 is satisfied — the stated purpose was to bring him to the police for investigation. The decisive fact is BOTH the absence of reasonable ground AND the intent to turn him over to the police; that combination marks Article 269, not Article 124 (which requires an officer with the power to detain) or Article 267 (which requires an actual confinement as the object).",
+      "conclusion": "5. SHORT CONCLUSION: Arnel committed Unlawful Arrest under Article 269, RPC.",
+      "memoryAid": "6. MEMORY AID: \"No ground + 'I'll turn you in' = 269.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Arbitrary Detention (Art. 124)",
+        "why": "Article 124 requires a public officer VESTED WITH AUTHORITY TO DETAIN. A barangay tanod acting outside any authority to arrest and detain commits Article 269 instead."
+      },
+      {
+        "choice": "C. Serious Illegal Detention (Art. 267)",
+        "why": "Article 267 is an offense against liberty committed by locking up or confining a person. Here the confinement at the station was made by the police after delivery, and the facts emphasize the arrest for delivery; the arrest without ground for delivery is the specific offense."
+      },
+      {
+        "choice": "D. No crime; a barangay tanod is a public officer authorized to arrest.",
+        "why": "A barangay tanod's functions do not include the power of arrest in the sense of Article 124, and in any event an arrest requires a reasonable ground or a warrant."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the offender locked Nestor inside his own garage for three days without ever intending to bring him to the police.",
+      "answer": "The crime would become Serious Illegal Detention under Article 267.",
+      "why": "The change is from an ARREST for delivery (Article 269) to an actual confinement for its own sake (Article 267)."
+    },
+    "tags": [
+      "Art. 269",
+      "Art. 124",
+      "Art. 267",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — reflects the 2019F margin note on Art. 269 vs. Art. 124",
+    "relatedCrimeIds": [
+      "RPC-269",
+      "RPC-124",
+      "RPC-267"
+    ]
+  },
+  {
+    "id": "PQ-006",
+    "level": 2,
+    "module": "Module 1 — Detention & Arrest Suite (Arts. 124, 125, 128, 267, 269)",
+    "topic": "Arbitrary Detention (Art. 124) — custodian liability in prison escapes",
+    "question": "Six Chinese nationals were detained at a police station. A lawyer, posing as their counsel, entered the station with six men wearing police uniforms and tactical gear, and the detained nationals walked out and boarded a van. What charge is proper for the six men who masqueraded as police officers?",
+    "choices": [
+      "A. Arbitrary Detention (Art. 124)",
+      "B. Kidnapping and Serious Illegal Detention (Art. 267) plus Usurpation of Official Functions (Art. 177) and Illegal Use of Uniforms (Art. 179)",
+      "C. Delivering Prisoners from Jail (Art. 156) only",
+      "D. Evasion of Service of Sentence (Art. 157)"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Kidnapping and Serious Illegal Detention under Article 267, plus Usurpation of Official Functions (Art. 177) and Illegal Use of Uniforms (Art. 179), where the facts support them.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 267 penalizes the offender who shall kidnap or detain another, or in any other manner deprive him of liberty, where the detention lasts more than three days, or the victim is a public officer, or is a woman, or a minor, or where it is with the use of force/intimidation or simulation of authority. Article 177 penalizes usurpation of official functions by assuming or performing acts pertaining to a public officer without authority.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 267 — (1) The offender is a private individual; (2) he kidnaps or detains another, or deprives the latter of liberty; and (3) any of the qualifying circumstances is present — detention exceeding three days, simulation of authority, or force, among others. Art. 177 — (1) the offender is a private person or a public officer who performs acts of a public office not pertaining to him; (2) such acts are performed without authority of law or before authority given.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The six men are private individuals who, by wearing police uniforms and tactical gear, simulated public authority in extracting the detained nationals — a qualifying circumstance under Article 267. The same acts of masquerading as police officers constitute usurpation of official functions and the illegal use of uniforms under Articles 177 and 179.",
+      "conclusion": "5. SHORT CONCLUSION: The six suspects should be charged with kidnapping and serious illegal detention plus usurpation of official functions and illegal use of uniforms.",
+      "memoryAid": "6. MEMORY AID: \"Fake badge, real kidnapping.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Arbitrary Detention (Art. 124)",
+        "why": "The offenders are not public officers vested with authority to detain; they simulated that authority, which aggravates their liability under Article 267."
+      },
+      {
+        "choice": "C. Delivering Prisoners from Jail (Art. 156) only",
+        "why": "Article 156 sanctions the OUTSIDER who helps a prisoner escape from jail. Here the offenders, by simulating authority, took persons out of the custody place — but Article 156 standing alone does not account for the uniform-wearing usurpation of authority, and it presupposes a prisoner escaping rather than an extraction by impostors."
+      },
+      {
+        "choice": "D. Evasion of Service of Sentence (Art. 157)",
+        "why": "Article 157 is the escapee's own liability and requires a final judgment of conviction. The six impostors were never convicted prisoners."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the six men were actual police officers who entered with a forged commitment order to transfer the detainees.",
+      "answer": "There would then be a question of Falsification of Public Documents (Art. 171) in addition to Infidelity in Custody (Art. 223) rather than Usurpation of Official Functions.",
+      "why": "The changed fact — real officers rather than impostors — removes usurpation and illegal use of uniforms and shifts the analysis to infidelity in custody and falsification."
+    },
+    "tags": [
+      "Art. 267",
+      "Art. 177",
+      "Art. 179",
+      "Level 2"
+    ],
+    "sourceProvenance": "Paraphrased from Vallente 2025F Q26",
+    "relatedCrimeIds": [
+      "RPC-267",
+      "RPC-177",
+      "RPC-179"
+    ]
+  },
+  {
+    "id": "PQ-007",
+    "level": 4,
+    "module": "Module 1 — Detention & Arrest Suite (Arts. 124, 125, 128, 267, 269)",
+    "topic": "Criminal liability of arresting officers — Chain of detention (Arts. 124, 125, 126)",
+    "question": "Policemen arrested a suspect without a search or arrest warrant and detained him, acting solely on an anonymous text message. While in custody, the investigating officer beat him twice on the back to extract a confession. What is the officer's criminal liability?",
+    "choices": [
+      "A. Arbitrary Detention only",
+      "B. Arbitrary Detention and Delay in the Delivery of Detained Persons (Art. 125)",
+      "C. Arbitrary Detention and Delaying Release (Art. 126)",
+      "D. Arbitrary Detention and, separately, the crime for the beating (R.A. 9745 Anti-Torture Law, and/or Arts. 235 or 263, RPC)"
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "answer": "1. ANSWER: D — Arbitrary Detention for the groundless custody, PLUS separate liability for the beating while the suspect was in custody (R.A. 9745, the Anti-Torture Act of 2009; alternatively Articles 235 or 263, RPC).",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 124, RPC penalizes detention without legal grounds. R.A. 9745 (Anti-Torture Act of 2009) penalizes torture and other cruel, inhuman or degrading treatment inflicted by state actors on persons in custody; Article 235 (Maltreatment of Prisoners) and Article 263 (Serious Physical Injuries) supply the RPC baseline where the acts do not reach torture.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 124 — (1) public officer or employee; (2) vested with authority to detain; (3) he detains a person; (4) without legal grounds. R.A. 9745 — (1) the offender is a public officer or person performing law enforcement functions; (2) he inflicts physical or mental torture or cruel/degrading treatment on a person in custody; (3) the purpose is to obtain information or a confession, or to punish or intimidate.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: An anonymous, uncorroborated text message supplies no probable cause, so the officers had no legal ground to arrest or hold the suspect — Article 124 is complete. Separately, the two blows on the back inflicted on a person in custody, to extract a confession, satisfy the elements of R.A. 9745 (or the physical-injury provisions if the elements of torture are not fully established). The two offenses proceed from different acts — the holding and the beating — and neither absorbs the other. Article 125 is unavailable because it presupposes a LAWFUL warrantless arrest. Article 126 is unavailable because there is no failure to release within the period fixed by law.",
+      "conclusion": "5. SHORT CONCLUSION: The officer is liable for Arbitrary Detention and, separately, for the beating of a person in custody.",
+      "memoryAid": "6. MEMORY AID: \"Two acts, two crimes: the holding is 124; the beating is torture/235/263.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Arbitrary Detention only",
+        "why": "This ignores the separate physical act of beating a person in custody, which is a distinct wrong that is neither absorbed by nor merged with Article 124."
+      },
+      {
+        "choice": "B. Arbitrary Detention and Delay in the Delivery of Detained Persons (Art. 125)",
+        "why": "Article 125 presupposes a LAWFUL warrantless arrest followed by a failure to deliver. Here the arrest itself was unlawful, so Article 125 cannot attach."
+      },
+      {
+        "choice": "C. Arbitrary Detention and Delaying Release (Art. 126)",
+        "why": "Article 126 penalizes the failure to release a prisoner within the period fixed by law. The facts involve a beating, not a refusal to release."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the arrest had been a valid in flagrante arrest and the only remaining wrong was the beating.",
+      "answer": "Yes — the crime would drop out as Arbitrary Detention and the liability would be only the Anti-Torture/Physical Injuries offense.",
+      "why": "Once the initial arrest is lawful, Article 124 fails and only the integrity offense survives."
+    },
+    "tags": [
+      "Art. 124",
+      "R.A. 9745",
+      "Art. 235",
+      "Level 4"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — integrates the 2019F Q4 detention theme with custodial-treatment rules",
+    "relatedCrimeIds": [
+      "RPC-124",
+      "RPC-235",
+      "RPC-263"
+    ]
+  }
+]

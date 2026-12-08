@@ -1,0 +1,370 @@
+[
+  {
+    "id": "PQ-028",
+    "level": 2,
+    "module": "Module 5 — Public Officers (Arts. 204, 210-212, 216, 217, 220, 229, 233)",
+    "topic": "Indirect Bribery (Art. 211) vs. Direct Bribery (Art. 210)",
+    "question": "The Chief of the Philippine National Police accepted free ring-side tickets, hotel accommodations, and a seat on a private jet from a senator, without promising anything in return and without any official act being discussed. What crime did he commit?",
+    "choices": [
+      "A. Direct Bribery under Article 210",
+      "B. Indirect Bribery under Article 211, and the giver may be liable under Article 212",
+      "C. Plunder under R.A. 7080",
+      "D. No crime; the gifts were freely given"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Indirect Bribery under Article 211, RPC; the giver may be liable for Corruption of Public Officials under Article 212.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 211: \"The penalties of prision correccional in its medium and maximum periods ... shall be imposed upon any public officer who shall accept gifts offered to him by reason of his office.\" Article 210 (Direct Bribery) requires an AGREEMENT between the offender and the giver that the officer will perform or omit an act in consideration of the gift or promise. Article 212 penalizes the giver who offers or gives a gift under circumstances that make the public officer liable for bribery.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 211 — (1) the offender is a public officer; (2) he accepts a gift, present, or other valuable thing; (3) the gift is offered BY REASON OF HIS OFFICE; (4) there is no agreement to perform or omit a specific official act. Art. 210 — (1) public officer; (2) he accepts an offer, promise, or gift; (3) with a view to performing an act constituting a crime in connection with his duties, or to perform an unjust act, or to omit an act required by his duties.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The offender is a public officer. He accepted valuable things (tickets, hotel, private jet seat). The gifts were offered by reason of his office. No quid pro quo for a specific act was agreed. The decisive fact is the ABSENCE OF THE AGREEMENT that would convert the transaction into Direct Bribery. Hence Article 211.",
+      "conclusion": "5. SHORT CONCLUSION: Indirect Bribery under Article 211 is committed; the giver may be liable under Article 212.",
+      "memoryAid": "6. MEMORY AID: \"Gift by reason of office, no deal = 211.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Direct Bribery under Article 210",
+        "why": "Article 210 requires a meeting of minds on a specific act or omission. The facts expressly negate any such agreement."
+      },
+      {
+        "choice": "C. Plunder under R.A. 7080",
+        "why": "Plunder requires the amassing of ill-gotten wealth of at least P50,000,000 through a combination of criminal acts. A set of travel perks is not a plunder-sized accumulation."
+      },
+      {
+        "choice": "D. No crime; the gifts were freely given",
+        "why": "Article 211 penalizes acceptance precisely because of the offeror's motive — the office itself. Freedom of giving is not a defense."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the Chief had accepted the trip in exchange for ordering the promotion of the senator's aide.",
+      "answer": "The crime becomes Direct Bribery under Article 210.",
+      "why": "The changed fact supplies the quid pro quo agreement on a specific official act."
+    },
+    "tags": [
+      "Art. 211",
+      "Art. 210",
+      "Art. 212",
+      "Level 2"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2017F Essay Q4 (PNP Chief Jason Blossom, Las Vegas)",
+    "relatedCrimeIds": [
+      "RPC-210",
+      "RPC-211",
+      "RPC-212"
+    ]
+  },
+  {
+    "id": "PQ-029",
+    "level": 3,
+    "module": "Module 5 — Public Officers (Arts. 204, 210-212, 216, 217, 220, 229, 233)",
+    "topic": "Corruption of Public Officials (Art. 212)",
+    "question": "A businessman planned to give the President a luxury vehicle worth several million pesos in appreciation of favorable executive issuances. He delivered the vehicle. What crime did the businessman commit?",
+    "choices": [
+      "A. No crime; he is the giver",
+      "B. Corruption of Public Officials under Article 212, in relation to Article 211",
+      "C. Plunder under R.A. 7080",
+      "D. Illegal use of public funds"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Corruption of Public Officials under Article 212, RPC, in relation to Article 211.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 212: \"The same penalties shall be imposed upon any person who shall offer or promise a public officer gifts or presents, or shall give or offer to give to a public officer a gift or present under circumstances that shall make the public officer liable under Article 210 or 211.\" The giver's liability is derivative but independent.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: (1) the offender offers, promises, or gives a gift or present; (2) the recipient is a public officer; (3) the gift is offered or given under circumstances that would make the public officer liable for Direct or Indirect Bribery (by reason of office or for a specific official act).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Element 1 is satisfied — the vehicle was delivered. Element 2 is satisfied — the recipient is the President, a public officer. Element 3 is satisfied — the gift was tendered in appreciation of favorable executive issuances, i.e., by reason of the office. The decisive fact is the recipient's status and the reason for the gift; the giver's exposure mirrors the officer's.",
+      "conclusion": "5. SHORT CONCLUSION: The businessman committed Corruption of Public Officials under Article 212, RPC.",
+      "memoryAid": "6. MEMORY AID: \"The bribe-giver gets 212.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. No crime; he is the giver",
+        "why": "Article 212 expressly penalizes the giver; the giver is not a mere spectator of the officer's offense."
+      },
+      {
+        "choice": "C. Plunder under R.A. 7080",
+        "why": "Plunder is committed by a public officer amassing wealth through a combination of criminal acts. The giver is not a public officer and a single gift is not a pattern of amassing."
+      },
+      {
+        "choice": "D. Illegal use of public funds",
+        "why": "The funds used were private, not public; there is no public fund to illegally use."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the gift was a token of appreciation given at a public awarding ceremony, expressly announced as recognition for his private charitable work, with no official act whatsoever.",
+      "answer": "Yes — the crime may change; Article 212 is unavailable because the gift is not by reason of the office, and any administrative prohibition under R.A. 6713 would then govern.",
+      "why": "The one changed fact disconnects the gift from the office, removing the Article 211 predicate that Article 212 requires."
+    },
+    "tags": [
+      "Art. 212",
+      "Art. 211",
+      "R.A. 6713",
+      "Level 3"
+    ],
+    "sourceProvenance": "Paraphrased / newly generated — modeled on Vallente 2025F Q23 (Escalade gift scenario)",
+    "relatedCrimeIds": [
+      "RPC-212",
+      "RPC-211"
+    ]
+  },
+  {
+    "id": "PQ-030",
+    "level": 3,
+    "module": "Module 5 — Public Officers (Arts. 204, 210-212, 216, 217, 220, 229, 233)",
+    "topic": "Possession of Prohibited Interest (Art. 216) vs. Prohibited Transactions (Art. 215) vs. R.A. 3019 Sec. 3(h)",
+    "question": "The Solicitor General's family owned a security agency in which he retained substantial shares after assuming office. During his incumbency, the agency secured millions in government contracts with various agencies. He had divested no shares and disclosed only his ownership. What is his criminal liability?",
+    "choices": [
+      "A. Plunder under R.A. 7080",
+      "B. Possession of Prohibited Interest under Article 216, RPC, and/or violation of Section 3(h), R.A. 3019",
+      "C. Malversation under Article 217",
+      "D. No liability because he disclosed his ownership"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Possession of Prohibited Interest under Article 216, RPC, and/or a violation of Section 3(h) of R.A. 3019 where the intervention element is proved.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 216, RPC: \"The penalties of prision correccional in its medium and maximum periods, and a fine ... shall be imposed upon any public officer who shall become directly or indirectly interested in any contract or business in which it is his official duty to intervene.\" Section 3(h), R.A. 3019: \"Directly or indirectly having financing or pecuniary interest in any business, contract or transaction in connection with which he intervenes or takes part in his official capacity, or in which he is prohibited by the Constitution or by any law from having any interest.\" Article 215 (Prohibited Transactions) is narrower — it covers an APPOINTIVE official who exchanges property or merchandise ordered by him or by means of agents, i.e., speculative dealing, and it does not reach mere retention of shares in a family corporation.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 216 — (1) the offender is a public officer; (2) he becomes directly or indirectly interested in a contract or business; (3) the contract or business is one in which it is his official duty to intervene. R.A. 3019 Sec. 3(h) — (1) the offender is a public officer; (2) he has a direct or indirect financing or pecuniary interest in a business, contract, or transaction; (3) he intervenes in it in his official capacity, OR he is prohibited by the Constitution or by law from having the interest.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Elements 1 and 2 of Article 216 are satisfied — a public officer retaining a pecuniary interest in a family security corporation. On element 3, the critical question is whether the contracts are matters in which it is his OFFICIAL DUTY TO INTERVENE. The Office of the Solicitor General does not, by its mandate, award the procurement contracts of the NPDC, NAPC, and NEDA; that factual link must be established, not assumed. Disclosure is not a defense — the statutory prohibition is absolute; disclosure may bear on good faith but does not dissolve the interest. The decisive fact is the retained pecuniary interest DURING incumbency.",
+      "conclusion": "5. SHORT CONCLUSION: Article 216 and/or R.A. 3019 Sec. 3(h) apply, subject to proof of the official-duty link for Article 216; Article 215 is inapplicable.",
+      "memoryAid": "6. MEMORY AID: \"Keep the shares + office intersecting the business = 216 / 3(h); disclosure is not absolution.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Plunder under R.A. 7080",
+        "why": "Plunder requires a pattern of acquiring ill-gotten wealth totaling at least P50,000,000 through overt criminal acts. The facts show retained shares and corporate contracts, not the required accumulation through specific criminal acts."
+      },
+      {
+        "choice": "C. Malversation under Article 217",
+        "why": "Malversation requires that the offender be an ACCOUNTABLE public officer who appropriated public funds or property. No public fund was taken."
+      },
+      {
+        "choice": "D. No liability because he disclosed his ownership",
+        "why": "R.A. 6713 requires disclosure, but disclosure does not legalize a prohibited interest; the prohibition is not conditioned on concealment."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the agency had never secured a single government contract and held only private clients.",
+      "answer": "Article 216 would likely fail because there would be no contract or business in which he had a duty to intervene.",
+      "why": "The changed fact removes the contract that Article 216 requires."
+    },
+    "tags": [
+      "Art. 216",
+      "Art. 215",
+      "R.A. 3019",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2018F Essay Q5 (Calida / Vigilant Security Agency)",
+    "relatedCrimeIds": [
+      "RPC-216",
+      "RPC-215",
+      "SPL"
+    ]
+  },
+  {
+    "id": "PQ-031",
+    "level": 3,
+    "module": "Module 5 — Public Officers (Arts. 204, 210-212, 216, 217, 220, 229, 233)",
+    "topic": "Malversation (Art. 217) vs. Technical Malversation (Art. 220)",
+    "question": "A City Treasurer used P500,000 that had been appropriated by ordinance for road repair to pay the overdue salaries of city hall janitors. No money was pocketed; all of it went to another legitimate city expense. What crime was committed?",
+    "choices": [
+      "A. Malversation under Article 217",
+      "B. Technical Malversation (Illegal Use of Public Funds) under Article 220",
+      "C. Theft under Article 308",
+      "D. No crime, since the money was used for a public purpose"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Technical Malversation under Article 220, RPC.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 220: \"The penalties of prision correccional in its medium and maximum periods, and a fine ... shall be imposed upon any public officer who, having charge of the collection, administration or custody of public funds or property, shall apply the same to any public use other than that for which they were appropriated by law or ordinance.\" Article 217 (Malversation) requires that the funds be appropriated, taken, or misappropriated for the officer's own use or benefit, or that they be lost through negligence. Article 220 is a MALA PROHIBITA offense: good faith and the absence of personal gain are not defenses (Ysidoro v. People).",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 220 — (1) the offender is a public officer; (2) he has charge of the collection, administration, or custody of public funds or property; (3) the funds or property have been appropriated by law or ordinance for a specific public use; (4) he applies them to a DIFFERENT public use. Art. 217 — (1) the offender is an accountable public officer; (2) he has custody or control of public funds/property; (3) he appropriates, takes, or misappropriates them, or permits another to do so, through dolo or culpa; (4) there is prejudice to the service.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The offender is a public officer with custody of city funds. The P500,000 was appropriated by ordinance for road repair. It was applied to salaries — a different public use. That is a complete Article 220 offense, notwithstanding the absence of personal gain. The decisive fact is the DIVERSION to another public use rather than personal use.",
+      "conclusion": "5. SHORT CONCLUSION: The City Treasurer committed Technical Malversation under Article 220, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Pocket = 217; wrong public purpose = 220 (good faith is no defense).\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Malversation under Article 217",
+        "why": "Article 217 requires personal appropriation or loss through negligence. Every peso went to another legitimate public expense, so there was no personal use."
+      },
+      {
+        "choice": "C. Theft under Article 308",
+        "why": "The officer had lawful custody of the funds and the taking was not for personal gain; Article 220 is the specific provision."
+      },
+      {
+        "choice": "D. No crime, since the money was used for a public purpose",
+        "why": "Article 220 punishes precisely the application of appropriated funds to a DIFFERENT public use. The public character of the second use is irrelevant."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the City Treasurer used the P500,000 to pay his personal credit card bill, intending to return it on payday.",
+      "answer": "The crime becomes Malversation under Article 217.",
+      "why": "The changed fact introduces personal appropriation, which is the element that distinguishes Article 217 from Article 220."
+    },
+    "tags": [
+      "Art. 220",
+      "Art. 217",
+      "Level 3"
+    ],
+    "sourceProvenance": "Newly generated (Professor-style) — modeled on Vallente 2018F MCQ #21 (George, fiesta funds) and 2022F Q4 (malversation)",
+    "relatedCrimeIds": [
+      "RPC-217",
+      "RPC-220"
+    ]
+  },
+  {
+    "id": "PQ-032",
+    "level": 3,
+    "module": "Module 5 — Public Officers (Arts. 204, 210-212, 216, 217, 220, 229, 233)",
+    "topic": "Technical Malversation (Art. 220) — private person in charge of funds",
+    "question": "The City of El Salvador appropriated P100,000 for the stage of the city fiesta. The amount was turned over to the Fiesta Committee, composed of civic leaders and headed by George, the parish pastoral council president. George spent P5,000 for a new outfit for the image of the patron saint. What is George's liability?",
+    "choices": [
+      "A. Malversation under Article 217",
+      "B. Technical Malversation under Article 220, in relation to Article 222 (if he qualifies as a person in charge of the funds)",
+      "C. No liability, because he is a private individual",
+      "D. Theft under Article 308"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Technical Malversation under Article 220, read with Article 222 (Malversation by a private person in charge of public funds), if the facts establish that he had charge of the funds.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 220 penalizes any public officer who applies public funds to a public use other than that for which they were appropriated. Article 222 extends the malversation provisions to a PRIVATE PERSON who, in any capacity whatever, has charge of the collection or custody of public funds or property. The controlling question for a private committee head is whether the funds remained PUBLIC funds in his hands and whether he had CHARGE of them.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 220 — (1) a public officer (or a private person under Art. 222 with charge of the funds); (2) who has charge of the collection, administration, or custody of the funds; (3) appropriated for a specific public use; (4) applied to a different public use.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The funds originated from a city appropriation — public funds. They were turned over to the Fiesta Committee, and George as its head had CHARGE of them. Applying P5,000 of a fund for the stage to buy an outfit for the image is applying the funds to a different use than the one for which the ordinance appropriated them. The decisive fact is the diversion of public funds to a non-appropriated purpose; the fact that the offender is a private individual does not automatically exculpate him if Article 222 is satisfied.",
+      "conclusion": "5. SHORT CONCLUSION: George is liable for Technical Malversation under Article 220, read with Article 222, provided he had charge of the public funds.",
+      "memoryAid": "6. MEMORY AID: \"Private hands + public funds + wrong purpose = 220 with 222.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Malversation under Article 217",
+        "why": "Article 217 requires personal appropriation by an accountable officer. Here the money went to a different public use; the specific provision is Article 220."
+      },
+      {
+        "choice": "C. No liability, because he is a private individual",
+        "why": "Article 222 expressly extends malversation to private persons in charge of public funds. Identity as a private person is not a blanket defense."
+      },
+      {
+        "choice": "D. Theft under Article 308",
+        "why": "The funds were lawfully in his charge; the gravamen is the diversion, not an unlawful taking with intent to gain."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose George used the P5,000 for his own daughter's debut.",
+      "answer": "The crime becomes Malversation under Article 217 read with Article 222.",
+      "why": "The changed fact makes the diversion personal rather than public."
+    },
+    "tags": [
+      "Art. 220",
+      "Art. 222",
+      "Level 3"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2018F MCQ #21 (Fiesta Committee / George)",
+    "relatedCrimeIds": [
+      "RPC-220",
+      "RPC-222",
+      "RPC-217"
+    ]
+  },
+  {
+    "id": "PQ-033",
+    "level": 4,
+    "module": "Module 5 — Public Officers (Arts. 204, 210-212, 216, 217, 220, 229, 233)",
+    "topic": "Revelation of Secrets (Arts. 229 and 230)",
+    "question": "A PDEA agent, as confidential assistant to the Director General, had custody of the agency's order-of-battle list of drug personalities. He gave a copy to a friend working for a newspaper, which then published the list. What crime did the agent commit?",
+    "choices": [
+      "A. Removal, Concealment or Destruction of Documents under Article 226",
+      "B. Revelation of Secrets by a Public Officer under Article 229",
+      "C. Revealing Secrets of Private Individuals under Article 230",
+      "D. Unlawful Use of Means of Publication under Article 154"
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "answer": "1. ANSWER: B — Revelation of Secrets by a Public Officer under Article 229, RPC.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 229: \"Any public officer who shall reveal any secret known to him by reason of his official capacity, or shall disclose or make public any confidential document or information ... shall suffer\" the penalty. Article 230 (Revealing Secrets of Private Individuals) requires that the secret concern a private individual's personal matters. Article 226 requires the removal, concealment, or destruction of documents with an illicit purpose.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Art. 229 — (1) the offender is a public officer; (2) he learns or has custody of a secret or confidential information by reason of his official capacity; (3) he reveals or makes it public. Note: this is consummated by the revelation itself, and in the uploaded model answer for a similar hypothet (2022F Q7) no liability attached where nothing was actually revealed.",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: The agent is a public officer. He acquired the order-of-battle list by reason of his official capacity as the confidential assistant with custody. He revealed it by giving a copy to the press. All elements are satisfied. The decisive fact is the actual transmission of the confidential document.",
+      "conclusion": "5. SHORT CONCLUSION: The agent committed Revelation of Secrets by a Public Officer under Article 229, RPC.",
+      "memoryAid": "6. MEMORY AID: \"Official secret + actually disclosed = 229.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Removal, Concealment or Destruction of Documents under Article 226",
+        "why": "Article 226 requires the removal, concealment, or destruction of a document, and the illicit purpose element must attach to a particular act; merely copying and revealing information to a third party is Article 229."
+      },
+      {
+        "choice": "C. Revealing Secrets of Private Individuals under Article 230",
+        "why": "The order-of-battle list is governmental intelligence, not the personal secrets of a private individual."
+      },
+      {
+        "choice": "D. Unlawful Use of Means of Publication under Article 154",
+        "why": "Article 154 punishes the publisher or printer, not the public officer who leaks the secret."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the agent showed the file to no one and merely copied it for his own safekeeping at home.",
+      "answer": "Revelation of Secrets under Article 229 would not be consummated because nothing was revealed; potential administrative or Article 226 exposure would need separate study.",
+      "why": "Article 229 is consummated by the revelation itself, as the 2022F model answer emphasizes."
+    },
+    "tags": [
+      "Art. 229",
+      "Art. 230",
+      "Art. 226",
+      "Level 4"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2024F Q1 (POGO / PDEA leak) and 2018F MCQ #1",
+    "relatedCrimeIds": [
+      "RPC-229",
+      "RPC-230",
+      "RPC-226"
+    ]
+  },
+  {
+    "id": "PQ-034",
+    "level": 5,
+    "module": "Module 5 — Public Officers (Arts. 204, 210-212, 216, 217, 220, 229, 233)",
+    "topic": "Direct Assault (Art. 148) with Murder + Indirect Assault (Art. 149)",
+    "question": "Cheryl, a teacher in a public elementary school, was attacked with a knife by Albert while she was teaching. Albert stabbed her in full view of her students. She fled, fell down a flight of stairs, and was declared dead on arrival at the hospital. What is Albert's criminal liability?",
+    "choices": [
+      "A. Murder only",
+      "B. Direct Assault only",
+      "C. Complex crime of Direct Assault with Murder under Article 48, plus Indirect Assault under Article 149 for the persons who jumped on her as she fled",
+      "D. Homicide only"
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "answer": "1. ANSWER: C — Albert is liable for the complex crime of Direct Assault with Murder under Article 48, in relation to Articles 148 and 248; the uploaded model answer further charges Indirect Assault under Article 149 against the persons who jumped on her as she fled.",
+      "legalBasis": "2. LEGAL BASIS / THE RULE: Article 148: \"Any person or persons who, without a public uprising, shall employ force or intimidation for the attainment of any of the purposes enumerated in defining the crimes of rebellion and sedition, or shall attack, employ force, or seriously intimidate or resist any person in authority or any of his agents, while engaged in the performance of official duties, or on occasion of such performance\" commits Direct Assault. Article 149 (Indirect Assault) penalizes any person who, without public uprising, shall use force or intimidation upon a person in authority or his agent in the discharge of duties, without attaining the purpose of the offender. Where the assaultive act is a single act producing both the assault on the person in authority and the killing, Article 48 compounds them into Direct Assault with Murder.",
+      "elements": "3. EXACT ELEMENTS OF THE CRIME: Direct Assault (first mode, Art. 148) — (1) the offender employs force or intimidation on a person in authority or his agent; (2) the victim is in the actual performance of official duties or on the occasion thereof; (3) the offender knows the victim's identity; (4) there is no public uprising. Indirect Assault (Art. 149) — (1) the same as above; (2) the offender does not attain the purpose of the assault. Murder (Art. 248) — (1) a person is killed; (2) the offender caused the death; (3) attending qualifying circumstance (treachery, evident premeditation, etc.).",
+      "application": "4. APPLICATION OF THE RULE / ELEMENTS TO THE FACTS: Cheryl is a person in authority (a public school teacher, per R.A. 5789 and prevailing jurisprudence, is included as a person in authority in the performance of professional duties). Albert attacked her while she was teaching — in the actual performance of official duties. Albert knew her. There was no public uprising. The same single attack caused her death. Hence Direct Assault with Murder compounded under Article 48. Indirect Assault under Article 149 is separately charged against any persons who used force on her as she fled without attaining the purpose of the offender.",
+      "conclusion": "5. SHORT CONCLUSION: Albert is liable for the complex crime of Direct Assault with Murder under Article 48 in relation to Articles 148 and 248; the persons who jumped on the victim are liable for Indirect Assault under Article 149.",
+      "memoryAid": "6. MEMORY AID: \"Teacher attacked while teaching = 148; death from the same attack = compound with 248 under Art. 48.\""
+    },
+    "distractors": [
+      {
+        "choice": "A. Murder only",
+        "why": "Murder omits the specific direct assault on a person in authority in the performance of duties, which is an indispensable element of the charge."
+      },
+      {
+        "choice": "B. Direct Assault only",
+        "why": "The death resulting from the same attack is not absorbed by Direct Assault; it is compounded under Article 48."
+      },
+      {
+        "choice": "D. Homicide only",
+        "why": "Homicide omits both the Direct Assault element and the qualifying circumstance for murder."
+      }
+    ],
+    "oneFactVariation": {
+      "change": "Suppose the attack was prompted solely because Albert was Cheryl's jilted lover and the timing was purely coincidental to her teaching hours.",
+      "answer": "The Direct Assault element may fail because the offender's intent was not directed at the teacher as a person in authority and on the occasion of her duties.",
+      "why": "The one changed fact — the motive and its connection to her official duty — is the specific element of Article 148."
+    },
+    "tags": [
+      "Art. 148",
+      "Art. 149",
+      "Art. 48",
+      "Art. 248",
+      "Level 5"
+    ],
+    "sourceProvenance": "Actual Previous Exam Question — Vallente 2019F Q1 (Cheryl and Albert)",
+    "relatedCrimeIds": [
+      "RPC-148",
+      "RPC-149",
+      "RPC-248"
+    ]
+  }
+]

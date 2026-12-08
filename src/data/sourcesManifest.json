@@ -1,0 +1,169 @@
+{
+  "generated": "2026-12-08",
+  "totalDocuments": 12,
+  "totalPages": 879,
+  "totalOcrPages": 67,
+  "ingestionStatus": "All 12 uploaded documents processed — none omitted. 64 pages required OCR (scanned Vallente exam pages).",
+  "sourceHierarchy": [
+    "Applicable statutes and their amendments (RPC as amended by R.A. 10951, R.A. 11648, R.A. 10158, R.A. 10591, R.A. 11479, and the special penal laws)",
+    "Controlling Philippine Supreme Court decisions and established jurisprudence",
+    "Uploaded authoritative legal references (2025 Ateneo Blue Notes; KPB Crim II Vallente reviewer)",
+    "Bar examination suggested answers (UST QuAMTO 1987–2023)",
+    "Professor's class notes, transcripts and samplexes (maintained as a separate instructional perspective)",
+    "Other reviewers and supplementary materials"
+  ],
+  "documents": [
+    {
+      "index": 1,
+      "file": "(3) QUAMTO - CRIMINAL LAW.pdf",
+      "pages": 150,
+      "ocrPages": 3,
+      "characters": 568823,
+      "classification": "Bar Q&A compilation",
+      "title": "UST QuAMTO Criminal Law — previous Bar questions with suggested answers",
+      "usedFor": "150 Bar Q&A items extracted (1987–2023)"
+    },
+    {
+      "index": 2,
+      "file": "CRIM-HBB-2324 (1).pdf",
+      "pages": 9,
+      "ocrPages": 1,
+      "characters": 12940,
+      "classification": "Professor's exam / class material",
+      "title": "Criminal Law II HBB 2023–2024 (Dean Vallente)",
+      "usedFor": "Used for exam-pattern analysis"
+    },
+    {
+      "index": 3,
+      "file": "Crim2_Vallente_2017F.pdf",
+      "pages": 8,
+      "ocrPages": 8,
+      "characters": 18891,
+      "classification": "Professor's past examination",
+      "title": "Criminal Law II Finals, 03 June 2017",
+      "usedFor": "Essay items incl. Jun No escape, Cooper SUV, Las Vegas trip, suicide chatroom, Pakwan Estate"
+    },
+    {
+      "index": 4,
+      "file": "Crim2_Vallente_2018F.pdf",
+      "pages": 21,
+      "ocrPages": 21,
+      "characters": 30588,
+      "classification": "Professor's past examination",
+      "title": "Criminal Law II Finals, 2018",
+      "usedFor": "30 MCQ items + 7 essay items (Jacqueline/Tom, Jean/LTFRB, three-person wedding, bar pinch, Calida, WiFi, BGC brawl)"
+    },
+    {
+      "index": 5,
+      "file": "HBB-CRIM2-2425.pdf",
+      "pages": 7,
+      "ocrPages": 0,
+      "characters": 11281,
+      "classification": "Professor's exam / class material",
+      "title": "Criminal Law II HBB 2024–2025",
+      "usedFor": "Used for exam-pattern analysis"
+    },
+    {
+      "index": 6,
+      "file": "Vallente_Criminal%20Law%202%20Bautista%20F2024 (1).pdf",
+      "pages": 14,
+      "ocrPages": 8,
+      "characters": 21343,
+      "classification": "Student bluebook / graded exam",
+      "title": "Criminal Law II Finals 2024 (Bautista) with answers",
+      "usedFor": "10 essay items used for model answers and professor style"
+    },
+    {
+      "index": 7,
+      "file": "[2025 BLUE NOTES] Criminal Law.pdf",
+      "pages": 309,
+      "ocrPages": 0,
+      "characters": 1121921,
+      "classification": "Authoritative reviewer",
+      "title": "2025 Ateneo Central Bar Operations Blue Notes — Criminal Law",
+      "usedFor": "309 pages; statutory text, doctrine extracts, penalty notes"
+    },
+    {
+      "index": 8,
+      "file": "[CRIM II] 2017 MT (Questions) (1).pdf",
+      "pages": 8,
+      "ocrPages": 8,
+      "characters": 21069,
+      "classification": "Professor's past examination",
+      "title": "Criminal Law II Midterms 2017",
+      "usedFor": "Midterm items used for frequency analysis"
+    },
+    {
+      "index": 9,
+      "file": "[CRIM II] 2019 MT (Samplex) (1).pdf",
+      "pages": 18,
+      "ocrPages": 18,
+      "characters": 19655,
+      "classification": "Professor's past examination + handwritten notes",
+      "title": "Criminal Law II Finals 13 June 2019 with professor margin notes",
+      "usedFor": "Jolo bombing, Rini/Timothy, WellMed/NBI arrest, Rani cult, Katie/Brent, Nora/Isa, airport warrant"
+    },
+    {
+      "index": 10,
+      "file": "[CRIM2] Samplex (MT) Vallente - 1 (2).pdf",
+      "pages": 10,
+      "ocrPages": 0,
+      "characters": 28929,
+      "classification": "Professor's past examination",
+      "title": "Criminal Law II Midterm samplex (Vallente)",
+      "usedFor": "Midterm items and model answers"
+    },
+    {
+      "index": 11,
+      "file": "[CRIM2] Samplex Inferno Master Samplex (1).pdf",
+      "pages": 78,
+      "ocrPages": 0,
+      "characters": 208178,
+      "classification": "Professor's past examination + answers",
+      "title": "Master samplex — 2016 Finals and companion items",
+      "usedFor": "10 essay items with sample answers"
+    },
+    {
+      "index": 12,
+      "file": "[CRIM] KPB Comprehensive Reviewer – CRIM II (Vallente)_compressed.pdf",
+      "pages": 247,
+      "ocrPages": 0,
+      "characters": 1167770,
+      "classification": "Professor's reviewer",
+      "title": "KPB Comprehensive Reviewer — Criminal Law II (Dean G.F. Vallente)",
+      "usedFor": "Article-by-article elements, mnemonics, and class notes"
+    }
+  ],
+  "conflictsFlagged": [
+    {
+      "id": "CF-1",
+      "topic": "Art. 148 vs. Art. 149 (2019F Q1)",
+      "issue": "The 2019 samplex charges both Direct Assault with Murder and Indirect Assault for different participants in the same classroom attack.",
+      "handling": "Each participant's liability assessed on his own act and intent; the samplex conclusion is not applied mechanically. Flagged for verification."
+    },
+    {
+      "id": "CF-2",
+      "topic": "Art. 253 vs. Art. 246 (2019F Q10)",
+      "issue": "The samplex classifies the killing of a sister at her own request under Article 253 although the victim is a relative.",
+      "handling": "Article 253 is preserved as the professor's position; the concurrence of Article 246 is flagged for verification."
+    },
+    {
+      "id": "CF-3",
+      "topic": "Art. 266-A(1)(c) fraudulent machination (2022F Q1)",
+      "issue": "The samplex treats a lie about feelings as fraudulent machination sufficient for rape.",
+      "handling": "Practice question PQ-013 presents the conflicting positions and flags the narrow doctrinal reading."
+    },
+    {
+      "id": "CF-4",
+      "topic": "Art. 365 reckless vs. simple imprudence (2016F Q8, 2019F Q5)",
+      "issue": "The samplexes alternate between 'simple' and 'reckless' for failures involving manifest versus remote danger.",
+      "handling": "The controlling test (manifest and immediate danger = reckless) is applied and the discrepancy is flagged."
+    },
+    {
+      "id": "CF-5",
+      "topic": "Art. 308 vs. Art. 332 (2018F MCQ #27)",
+      "issue": "The model answer labels the taking of a brother's money as Theft without expressly addressing the Article 332 exemption.",
+      "handling": "Theft is preserved as the offense; the Article 332 requirement that the siblings be living together is flagged as a follow-up issue."
+    }
+  ]
+}
